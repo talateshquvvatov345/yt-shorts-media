@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-09T16:27:11Z",
+ "generated_at": "2026-11-21T06:18:59Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
-  "subs": 98,
-  "views": 103990,
-  "videos": 118
+  "subs": 101,
+  "views": 112473,
+  "videos": 131
  },
  "queue": [
   {
@@ -15,7 +15,7 @@
    "title": "How Long Can You Stay Awake?",
    "type": "SURVIVAL",
    "topic": "no-sleep-11-days",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-11-09T17:09:00.000Z",
    "video_id": "rzLhbBZjU2c",
    "description": "In 1963-64 a seventeen-year-old stayed awake for eleven days while a Stanford sleep researcher watched.\n\nSources: https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment, https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record\n\nDo not try this: going without sleep is dangerous.\n\n#shorts #science\n\nNew test every week on Stu Tests.",
@@ -54,21 +54,19 @@
      "mech": "jismoniy ijro + quruq hukm (ledger: pilot J4/J6 ✔ naqshi)"
     }
    ],
-   "dur": 24.2,
+   "dur": null,
    "claim": "Randy Gardner, 17: awake 264 hours (11 days 25 minutes), Dec 1963 - 8 Jan 1964, broke Tom Rounds' 260 h. William Dement (Stanford) monitored; on day ten Gardner beat him at pinball. Recovery sleep about 14 hours, normal sleep returned after several nights.",
-   "preview": "previews/sleep11.mp4",
-   "poster": "previews/sleep11.jpg",
    "size_mb": 1.4,
-   "privacy": "private",
-   "views": 0,
-   "avp": null
+   "privacy": "public",
+   "views": 1011,
+   "avp": 55.6
   },
   {
    "id": "bulls",
    "title": "Are Bulls Really Angry at the Color Red?",
    "type": "MYTH",
    "topic": "bulls-red",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-11-10T16:00:00.000Z",
    "video_id": "vu8eaJOQqow",
    "description": "Bullfighters wave a red cape. But bulls cannot see red the way we do.\n\nSources: https://www.scienceabc.com/nature/animals/do-bulls-really-hate-red-colour-blind, https://www.ripleys.com/stories/bulls-seeing-red\n\n#shorts #science\n\nNew test every week on Stu Tests.",
@@ -107,21 +105,19 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 25.8,
+   "dur": null,
    "claim": "Cattle are dichromats (cones near 445 nm blue and 555 nm yellow-green), red-green colorblind; a muleta is not vivid to them. The bull charges the cape's movement; the bigger capote works too; a 2007 MythBusters test found color made no difference, movement did. Cape is red by tradition and to hide blood.",
-   "preview": "previews/bulls.mp4",
-   "poster": "previews/bulls.jpg",
    "size_mb": 1.9,
-   "privacy": "private",
-   "views": 0,
-   "avp": null
+   "privacy": "public",
+   "views": 1269,
+   "avp": 92.2
   },
   {
    "id": "coldwater",
    "title": "Cold Water Shock: Can You Survive 60 Seconds?",
    "type": "SURVIVAL",
    "topic": "cold-water-shock",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-11-11T16:00:00.000Z",
    "video_id": "uZM2_V3IhD0",
    "description": "Falling into icy water is most dangerous in the first minute. Not from freezing. From what your body does first.\n\nSources: https://en.wikipedia.org/wiki/Cold_shock_response, https://www.mcgill.ca/oss/article/medical-did-you-know/professor-popsicles-physiological-proof\n\nCold water is dangerous. Always wear a life jacket near water.\n\n#shorts #science\n\nNew test every week on Stu Tests.",
@@ -160,23 +156,21 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 27.5,
+   "dur": null,
    "claim": "Gordon Giesbrecht's 1-10-1: about 1 min cold shock (sudden gasp, then breathing up to 6-10x normal; breath-hold drops from 60-90 s to a few seconds below ~15 C), ~10 min before arms and legs fail (3-7 min in near-freezing water), ~1 h before unconsciousness from hypothermia. Drowning mostly comes from the first two phases, not from hypothermia.",
-   "preview": "previews/coldwater.mp4",
-   "poster": "previews/coldwater.jpg",
    "size_mb": 1.7,
-   "privacy": "private",
-   "views": 0,
-   "avp": null
+   "privacy": "public",
+   "views": 82,
+   "avp": 54.8
   },
   {
    "id": "hotroom",
    "title": "Can You Survive a Room Hot Enough to Cook a Steak?",
    "type": "SURVIVAL",
    "topic": "hot-room",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "published",
+   "publish_at": "2026-11-12T16:00:00.000Z",
+   "video_id": "aFJebAN2hhA",
    "description": "In 1775 a scientist stood in a room hotter than 260 F (127 C), where a steak cooked. He lasted eight minutes.\n\nSources: Blagden, Philosophical Transactions 1775 (https://archive.org/details/philtrans02639423)\n\nDo not try this at home.\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "blagden",
@@ -212,20 +206,21 @@
     "https://royalsocietypublishing.org/doi/10.1098/rstl.1775.0048"
    ],
    "jokes": [],
-   "dur": 25.6,
+   "dur": null,
    "claim": "Charles Blagden, evening of 3 April 1775, heated room (Dr Fordyce's chamber, iron stove 'cockle'): thermometer 1-2 degrees above 260 F (127 C). He stayed 8 minutes, clothed (thick wool stockings, gloves, cloth between face and stove). Breathing fine for 7 minutes, then chest oppression/anxiety, so he left. Steak and eggs on a tin frame in the same room: eggs roasted hard ~20 min, steak dressed/almost dry 47 min, another overdone 33 min, third (hotter, bellows) done in 13 min. Body stayed far cooler than air; Blagden credited perspiration (and evaporation) with cooling the body. Later he and others went in shirtless many times at almost 260 F and bore it well.",
-   "preview": "previews/hotroom.mp4",
-   "poster": "previews/hotroom.jpg",
-   "size_mb": 1.8
+   "size_mb": 1.8,
+   "privacy": "public",
+   "views": 1409,
+   "avp": 73.6
   },
   {
    "id": "drain",
    "title": "Does Water Drain Backwards in Australia?",
    "type": "MYTH",
    "topic": "drain-coriolis",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "published",
+   "publish_at": "2026-11-13T16:00:00.000Z",
+   "video_id": "0fV4hCYjn8U",
    "description": "They say a sink drains one way in the north and the opposite way in the south.\n\nSources: https://www.loc.gov/everyday-mysteries/categories/physics/item/does-water-go-down-the-drain-counterclockwise-in-the-northern-hemisphere-and-clockwise-in-the-southern-hemisphere/, https://slate.com/technology/2015/06/coriolis-effect-proving-it-does-work-differently-in-different-hemispheres.html\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "coriolis effect sink",
@@ -261,20 +256,21 @@
      "mech": "jismoniy ijro + quruq natija"
     }
    ],
-   "dur": 23.3,
+   "dur": null,
    "claim": "The Coriolis effect is real and spins hurricanes (counter-clockwise north, clockwise south) but is far too weak at sink scale; drains turn both ways in both hemispheres (Library of Congress); starting motion and basin shape decide. Equator-line demos are tricks: the water spins whichever way you start it.",
-   "preview": "previews/drain.mp4",
-   "poster": "previews/drain.jpg",
-   "size_mb": 1.4
+   "size_mb": 1.4,
+   "privacy": "public",
+   "views": 355,
+   "avp": 71.6
   },
   {
    "id": "breath",
    "title": "How Long Can a Human Hold Their Breath?",
    "type": "SURVIVAL",
    "topic": "hold-breath-29",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "published",
+   "publish_at": "2026-11-14T16:00:00.000Z",
+   "video_id": "8afXif6ix6M",
    "description": "A man held his breath for twenty-nine minutes. But only after breathing pure oxygen first.\n\nSources: https://www.guinnessworldrecords.com/world-records/longest-time-breath-held-voluntarily-(male), https://theconversation.com/the-science-behind-a-freedivers-29-minute-breath-hold-world-record-264020\n\nNever hold your breath underwater alone: it can cause blackout and drowning.\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "how long can you hold your breath",
@@ -311,20 +307,21 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 25.4,
+   "dur": null,
    "claim": "Vitomir Maricic (Croatia): 29 min 3 s (29:03.07), Guinness oxygen-assisted record, 14 June 2025, Opatija, in a 3 m hotel pool, 10 min of 100% oxygen beforehand. Previous: Budimir Sobat 24:37 (2021). Without oxygen pre-breathing the record is Branko Petrovic 11:35 (static apnea, secondary source). Typical untrained: roughly 60-90 s.",
-   "preview": "previews/breath.mp4",
-   "poster": "previews/breath.jpg",
-   "size_mb": 1.5
+   "size_mb": 1.5,
+   "privacy": "public",
+   "views": 1383,
+   "avp": 69.0
   },
   {
    "id": "knuckles",
    "title": "Does Cracking Your Knuckles Cause Arthritis?",
    "type": "MYTH",
    "topic": "knuckle-cracking",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "published",
+   "publish_at": "2026-11-15T16:00:00.000Z",
+   "video_id": "KKS2mZHpeEg",
    "description": "A doctor cracked the knuckles of one hand for sixty years and never the other. Then he X-rayed both.\n\nSources: https://www.livescience.com/9729-knuckle-cracking-ig-nobel-prize.html, https://theconversation.com/mondays-medical-myth-cracking-your-knuckles-causes-arthritis-2749\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "knuckle cracking arthritis",
@@ -361,20 +358,21 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 23.2,
+   "dur": null,
    "claim": "Donald Unger (California physician) cracked the left-hand knuckles at least twice a day for 60+ years, never the right; X-rays showed no difference and no arthritis. Letter in Arthritis & Rheumatism 1998 (50-year report); 2009 Ig Nobel Prize in Medicine (>60 years). Larger studies also find no link.",
-   "preview": "previews/knuckles.mp4",
-   "poster": "previews/knuckles.jpg",
-   "size_mb": 1.4
+   "size_mb": 1.4,
+   "privacy": "public",
+   "views": 1238,
+   "avp": 82.0
   },
   {
    "id": "space",
    "title": "Can You Survive in Space Without a Spacesuit?",
    "type": "SURVIVAL",
    "topic": "space-no-suit",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "published",
+   "publish_at": "2026-11-16T16:00:00.000Z",
+   "video_id": "s9_hc28btvY",
    "description": "A NASA test subject's suit lost pressure in a vacuum chamber. He stayed conscious about fourteen seconds.\n\nSources: https://aerospaceweb.org/question/atmosphere/q0291.shtml, https://en.wikipedia.org/wiki/Effect_of_spaceflight_on_the_human_body\n\nDo not try this.\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "can you survive in space without a spacesuit",
@@ -412,20 +410,21 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 25.8,
+   "dur": null,
    "claim": "Jim LeBlanc, NASA test subject: pressurization hose came off a prototype suit in a Houston vacuum chamber; pressure fell from 3.8 psi to 0.1 psi in under 10 s; conscious ~14 s, felt saliva on tongue boil; colleague entered within ~25 s; chamber repressurized in about a minute (instead of ~30); he recovered with an earache, no lasting damage.",
-   "preview": "previews/space.mp4",
-   "poster": "previews/space.jpg",
-   "size_mb": 1.6
+   "size_mb": 1.6,
+   "privacy": "public",
+   "views": 217,
+   "avp": 76.5
   },
   {
    "id": "sugar",
    "title": "Does Sugar Make Kids Hyper?",
    "type": "MYTH",
    "topic": "sugar-hyper",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "published",
+   "publish_at": "2026-11-17T16:00:00.000Z",
+   "video_id": "FSMl3mlUCQQ",
    "description": "Scientists gave kids sugar and a fake. Nobody knew which was which. Then they compared behavior.\n\nSources: https://jamanetwork.com/journals/jama/fullarticle/397955, https://www.medicalnewstoday.com/articles/medical-myths-does-sugar-make-children-hyperactive\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "does sugar make kids hyper",
@@ -461,20 +460,21 @@
      "mech": "jismoniy ijro + quruq hukm (o'zi haqida)"
     }
    ],
-   "dur": 26.2,
+   "dur": null,
    "claim": "Wolraich, Wilson & White, JAMA 1995;274(20):1617-21: meta-analysis of 23 double-blind placebo-controlled studies (from 16 reports) found sugar does not affect children's behavior or cognition; authors suggest parental belief comes from expectancy.",
-   "preview": "previews/sugar.mp4",
-   "poster": "previews/sugar.jpg",
-   "size_mb": 1.6
+   "size_mb": 1.6,
+   "privacy": "public",
+   "views": 306,
+   "avp": 71.3
   },
   {
    "id": "quicksand",
    "title": "Can Quicksand Really Swallow You?",
    "type": "MYTH",
    "topic": "quicksand",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "published",
+   "publish_at": "2026-11-18T16:00:00.000Z",
+   "video_id": "BircGGlIBJE",
    "description": "Movies drown people in quicksand. A Nature study says it cannot even pull you under.\n\nSources: https://www.nature.com/articles/437635a, https://www.nature.com/articles/news050926-9\n\nNear a shoreline, always keep an eye on the tide.\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "can quicksand swallow you",
@@ -511,20 +511,21 @@
      "mech": "jismoniy ijro"
     }
    ],
-   "dur": 30.3,
+   "dur": null,
    "claim": "Khaldoun, Eiser, Wegdam & Bonn, Nature 437, 635 (2005): quicksand cannot suck a person under; density ~2 g/mL vs human ~1 g/mL, so you sink about halfway (to roughly the waist). It traps because it liquefies when disturbed and then collapses/compacts. Slow small circles with the limbs reintroduce water and help escape (Naked Scientists summary).",
-   "preview": "previews/quicksand.mp4",
-   "poster": "previews/quicksand.jpg",
-   "size_mb": 1.6
+   "size_mb": 1.6,
+   "privacy": "public",
+   "views": 529,
+   "avp": 41.5
   },
   {
    "id": "vulovic",
    "title": "Can You Survive a Fall From a Plane?",
    "type": "SURVIVAL",
    "topic": "vulovic-fall",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "published",
+   "publish_at": "2026-11-19T16:00:00.000Z",
+   "video_id": "0PLkk1JFhig",
    "description": "A flight attendant fell about ten kilometers without a parachute. She lived.\n\nSources: https://www.guinnessworldrecords.com/world-records/highest-fall-survived-without-parachute, https://migflug.com/jetflights/vesna-vulovic-stewardess-fell-10160-metres-jat-367-survived/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "vesna vulovic",
@@ -560,20 +561,21 @@
      "mech": "jismoniy ijro + quruq hukm (o'zi haqida)"
     }
    ],
-   "dur": 25.2,
+   "dur": null,
    "claim": "Vesna Vulovic, 26 Jan 1972, JAT Flight 367 broke apart over Czechoslovakia; Guinness: highest fall survived without a parachute, 10,160 m (33,333 ft). Only survivor.",
-   "preview": "previews/vulovic.mp4",
-   "poster": "previews/vulovic.jpg",
-   "size_mb": 1.6
+   "size_mb": 1.6,
+   "privacy": "public",
+   "views": 436,
+   "avp": null
   },
   {
    "id": "brain",
    "title": "Do We Only Use 10% of Our Brain?",
    "type": "MYTH",
    "topic": "ten-percent-brain",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "published",
+   "publish_at": "2026-11-20T16:00:00.000Z",
+   "video_id": "pOylxgq76K8",
    "description": "Your brain burns about a fifth of your energy. Would your body waste ninety percent of it?\n\nSources: https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/, https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "10 percent of brain myth",
@@ -609,20 +611,21 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 24.9,
+   "dur": null,
    "claim": "Scientific American / Johns Hopkins neurologist Barry Gordon: virtually every part of the brain is used and most is active almost all the time; brain scans show most regions active over 24 hours; the organ uses about 20% of the body's energy. Origin may be a 1907 William James remark about untapped potential.",
-   "preview": "previews/brain.mp4",
-   "poster": "previews/brain.jpg",
-   "size_mb": 1.6
+   "size_mb": 1.6,
+   "privacy": "public",
+   "views": 263,
+   "avp": null
   },
   {
    "id": "lightning",
    "title": "Can Lightning Strike the Same Person Twice?",
    "type": "MYTH",
    "topic": "lightning-seven",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-11-21T16:00:00.000Z",
+   "video_id": "-NNl87sckbY",
    "description": "A park ranger was struck by lightning seven times and lived.\n\nSources: https://en.wikipedia.org/wiki/Roy_Sullivan, https://www.theweathernetwork.com/en/news/weather/severe/this-day-in-weather-history-june-25-1977-human-lightning\n\nWhen thunder roars, go indoors. Tall, isolated objects are dangerous in a storm.\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "roy sullivan",
@@ -661,16 +664,19 @@
    "claim": "Roy Sullivan, Shenandoah National Park ranger, struck 7 times between 1942 and 1977 and survived; Guinness lists him for most lightning strikes survived.",
    "preview": "previews/lightning.mp4",
    "poster": "previews/lightning.jpg",
-   "size_mb": 1.5
+   "size_mb": 1.5,
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "goldfish",
    "title": "Do Goldfish Really Have a 3-Second Memory?",
    "type": "MYTH",
    "topic": "goldfish-memory",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-11-22T16:00:00.000Z",
+   "video_id": "bKKbFGZ-Klo",
    "description": "People say a goldfish forgets everything in three seconds. A fish scientist says it remembers for weeks and months.\n\nSources: https://www.livescience.com/goldfish-memory.html, https://scienceblog.com/m-goldfish-memory-myth-months-levers-colours/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "goldfish memory",
@@ -710,117 +716,809 @@
    "claim": "Culum Brown (Macquarie University, fish cognition): goldfish remember for weeks, months, even years; they learn to escape nets and navigate mazes and repeat it weeks/months later. Known since the 1950s-60s.",
    "preview": "previews/goldfish.mp4",
    "poster": "previews/goldfish.jpg",
+   "size_mb": 1.6,
+   "privacy": "private",
+   "views": 0,
+   "avp": null
+  },
+  {
+   "id": "poon-lim-133",
+   "title": "How Long Can You Survive Alone on a Raft?",
+   "type": "SURVIVAL",
+   "topic": "poon-lim-133",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "A sailor drifted alone on a small raft for 133 days in 1942-43.\n\nSources: https://en.wikipedia.org/wiki/Poon_Lim, https://www.warhistoryonline.com/instant-articles/poon-lim-survived-133-days-lost-at-sea.html\n\nDo not try this: sea survival is dangerous.\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "poon lim",
+    "how long can you survive at sea",
+    "survival test",
+    "raft survival",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
+   "notes": "",
+   "beats": [
+    "[dramatic] In nineteen forty-two, a sailor drifted alone for one hundred thirty-three days. How?",
+    "So I checked. Poon Lim. His ship was sunk. The raft held biscuits, chocolate, and one jug of water.",
+    "When the food ran out, he made a fishing hook from a flashlight spring. I tried fishing. [sigh] The fish won.",
+    "He caught rain in canvas, and dried his fish in the sun. Brazilian fishermen found him.",
+    "[dramatic] Verdict: survived. Rain, fish, and patience."
+   ],
+   "caveats": [
+    "Wikipedia-level sourcing (secondary); Guinness-type record - say 'a record' not 'the' unless cited",
+    "Do not show the U-boat attack or crew deaths",
+    "Seabird/shark details unneeded - skip",
+    "Sea survival is dangerous: 'do not try this'"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Poon_Lim",
+    "https://www.warhistoryonline.com/instant-articles/poon-lim-survived-133-days-lost-at-sea.html"
+   ],
+   "jokes": [
+    {
+     "id": "J1",
+     "text": "\"I tried fishing. The fish won.\" (Stu crouches with hook, fish appears then swims off, Stu slumps)",
+     "mech": "jismoniy ijro + quruq hukm"
+    }
+   ],
+   "dur": 27.1,
+   "claim": "Poon Lim, steward on SS Ben Lomond (torpedoed 23 Nov 1942), drifted ~133 days on an 8-ft raft with biscuits, chocolate, a water jug; rationed, then collected rainwater, caught fish (hook made from a flashlight spring), rescued by Brazilian fishermen 5 Apr 1943. Record for time adrift alone.",
+   "preview": "previews/poon-lim-133.mp4",
+   "poster": "previews/poon-lim-133.jpg",
+   "size_mb": 1.8
+  },
+  {
+   "id": "hammer-feather",
+   "title": "Hammer or Feather: Which Hits the Moon First?",
+   "type": "MYTH",
+   "topic": "hammer-feather",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "An astronaut dropped a hammer and a feather on the Moon on live TV.\n\nSources: https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html, https://solarsystem.nasa.gov/resources/329/the-apollo-15-hammer-feather-drop\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "apollo 15",
+    "hammer feather",
+    "moon experiment",
+    "which first",
+    "galileo",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
+   "notes": "",
+   "beats": [
+    "[dramatic] In nineteen seventy-one, an astronaut dropped a hammer and a feather on the Moon. Which hit first?",
+    "So I checked. Apollo fifteen. August second, nineteen seventy-one. Live on TV. The commander let go of both.",
+    "On Earth the feather floats. [sigh] I tried. The feather always loses. But why?",
+    "On the Moon there is no air to slow it down. Both fall the same.",
+    "[dramatic] Verdict: a tie."
+   ],
+   "caveats": [
+    "NASA report lists feather as 0.03 kg - likely a typo, do not state feather mass",
+    "Public domain NASA footage exists but we animate it - keep Stu as the tester"
+   ],
+   "sources": [
+    "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html",
+    "https://solarsystem.nasa.gov/resources/329/the-apollo-15-hammer-feather-drop"
+   ],
+   "jokes": [
+    {
+     "id": "J1",
+     "text": "\"The feather always loses.\" (Earth: hammer drops at once, feather drifts for seconds)",
+     "mech": "vizual kontrast + quruq hukm"
+    }
+   ],
+   "dur": 25.1,
+   "claim": "Apollo 15, Aug 2 1971, Commander David Scott, Hadley Rille: hammer (1.32 kg) and feather released together from ~1.6 m; they hit the surface at the same time (no air).",
+   "preview": "previews/hammer-feather.mp4",
+   "poster": "previews/hammer-feather.jpg",
+   "size_mb": 1.5
+  },
+  {
+   "id": "messner-no-oxygen",
+   "title": "Can You Climb Everest Without Oxygen?",
+   "type": "SURVIVAL",
+   "topic": "messner-no-oxygen",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "In 1978 doctors warned two climbers that Everest without bottled oxygen meant brain damage or death.\n\nSources: https://www.pbs.org/wgbh/nova/everest/history/firstwoo2.html, https://www.nationalgeographic.com/adventure/article/how-climbing-everest-without-oxygen-can-go-very-wrong\n\nDo not try this: climbing at extreme altitude without oxygen has killed people.\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "everest without oxygen",
+    "messner habeler",
+    "survival test",
+    "mount everest",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
+   "notes": "",
+   "beats": [
+    "[dramatic] Doctors said Everest without oxygen meant brain damage. Two climbers tried it anyway. What happened?",
+    "So I checked. Reinhold Messner and Peter Habeler. May eighth. The summit air is dangerously thin.",
+    "I held my breath to feel it. [gasp] Ten seconds. I quit.",
+    "They reached the top and came down alive. Doctors had to rethink what a body can do.",
+    "[dramatic] Verdict: survived. Long-term effects are still debated."
+   ],
+   "caveats": [
+    "They carried two emergency oxygen cylinders to Camp IV (not used above) - say 'without bottled oxygen on the summit push'",
+    "Long-term brain effects are debated - verdict must not say 'harmless'",
+    "Later climbers have died without oxygen - 'do not try this'",
+    "Do not claim 'first people to climb Everest'"
+   ],
+   "sources": [
+    "https://www.pbs.org/wgbh/nova/everest/history/firstwoo2.html",
+    "https://www.nationalgeographic.com/adventure/article/how-climbing-everest-without-oxygen-can-go-very-wrong",
+    "http://publications.americanalpineclub.org/articles/12198808300/Physiological-and-Neuropsychological-Characteristics-of-World-Class-Extreme-Altitude-Climbers"
+   ],
+   "jokes": [
+    {
+     "id": "J1",
+     "text": "\"I held my breath to feel it. Ten seconds. I quit.\" (Stu braces, face puffs, gasps)",
+     "mech": "jismoniy ijro + quruq hukm"
+    }
+   ],
+   "dur": 24.9,
+   "claim": "Reinhold Messner and Peter Habeler made the first ascent of Everest without supplemental oxygen on 8 May 1978; doctors had predicted brain damage or death; both survived; the long-term effects of extreme altitude are still debated (American Alpine Club).",
+   "preview": "previews/messner-no-oxygen.mp4",
+   "poster": "previews/messner-no-oxygen.jpg",
+   "size_mb": 2.0
+  },
+  {
+   "id": "lemmings-disney",
+   "title": "Do Lemmings Really Jump Off Cliffs?",
+   "type": "MYTH",
+   "topic": "lemmings-disney",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Disney's 1958 film White Wilderness showed lemmings leaping off a cliff - filmed in a place lemmings do not live.\n\nSources: https://en.wikipedia.org/wiki/White_Wilderness_(film), https://www.earth.com/animals/a-fabricated-documentary-scene-is-responsible-for-the-enduring-urban-legend-that-lemmings-willingly-throw-themselves-off-steep-cliffs/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "do lemmings jump off cliffs",
+    "lemming myth disney",
+    "myth test",
+    "lemming facts",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
+   "notes": "",
+   "beats": [
+    "[dramatic] In nineteen fifty-eight, Disney filmed lemmings leaping off a cliff. Where was it?",
+    "So I checked. White Wilderness. The scene was staged in Alberta, Canada. Lemmings don't even live there.",
+    "I stood on the cliff edge. [gasp] Nope. Not jumping.",
+    "Real lemmings can drown crossing water. But no mass suicide. A movie made that up.",
+    "[dramatic] Verdict: myth. A film invented it."
+   ],
+   "caveats": [
+    "Staging details (turntable, 25 cents) come from later accounts - omit",
+    "Do NOT depict animals being harmed; Stu stands at the cliff edge instead",
+    "Say 'staged', not 'Disney killed lemmings'"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/White_Wilderness_(film)",
+    "https://www.earth.com/animals/a-fabricated-documentary-scene-is-responsible-for-the-enduring-urban-legend-that-lemmings-willingly-throw-themselves-off-steep-cliffs/"
+   ],
+   "jokes": [
+    {
+     "id": "J1",
+     "text": "\"I stood on the cliff edge. Nope. Not jumping.\" (Stu at edge, recoils)",
+     "mech": "jismoniy ijro + quruq hukm"
+    }
+   ],
+   "dur": 23.0,
+   "claim": "The lemming 'mass suicide' scene in White Wilderness (1958, Oscar for Best Documentary Feature 1959) was staged near the Bow River, Alberta (CBC investigation); lemmings are not native there; real lemmings migrate and can drown crossing water, not suicide.",
+   "preview": "previews/lemmings-disney.mp4",
+   "poster": "previews/lemmings-disney.jpg",
+   "size_mb": 1.6
+  },
+  {
+   "id": "polyakov-437",
+   "title": "Can You Survive 437 Days in Space?",
+   "type": "SURVIVAL",
+   "topic": "polyakov-437",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "One cosmonaut spent 437 days in orbit and refused to be carried after landing.\n\nSources: https://en.wikipedia.org/wiki/Valeri_Polyakov, https://www.rocketstem.org/2015/02/09/russian-cosmonaut-valeri-polyakov-spent-record-breaking-14-months-aboard-mir-space-station-in-1990s/\n\nDo not try this.\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "polyakov 437 days",
+    "longest time in space",
+    "survival test",
+    "mir space station",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
+   "notes": "",
+   "beats": [
+    "[dramatic] Four hundred thirty-seven days in space. Then he refused to be carried. Why?",
+    "So I checked. Valeri Polyakov. A doctor. He wanted to prove people could survive a trip to Mars.",
+    "I floated for ten seconds. [sigh] Then I got dizzy.",
+    "He landed in nineteen ninety-five, and walked a few steps to a chair. It is still the longest single flight.",
+    "[dramatic] Verdict: survived. Walking was the proof."
+   ],
+   "caveats": [
+    "Some sources round to 438 days - say 'four hundred thirty-seven'",
+    "'walked unaided' is NOT confirmed - say 'walked a few steps instead of being carried'",
+    "Record status as of 2026 per sources - say 'still the record' only with that check",
+    "Do not claim no health effects: he had weakness, readaptation"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Valeri_Polyakov",
+    "https://www.rocketstem.org/2015/02/09/russian-cosmonaut-valeri-polyakov-spent-record-breaking-14-months-aboard-mir-space-station-in-1990s/",
+    "https://www.astronomy.com/space-exploration/valeri-polyakov-record-breaking-cosmonaut-dies-at-age-80/"
+   ],
+   "jokes": [
+    {
+     "id": "J1",
+     "text": "\"I floated for ten seconds. Then I got dizzy.\" (Stu floats, eyes spiral, slumps)",
+     "mech": "jismoniy ijro + quruq hukm"
+    }
+   ],
+   "dur": 25.2,
+   "claim": "Valeri Polyakov (physician) spent 437 d 17 h 58 min on Mir (8 Jan 1994 - 22 Mar 1995), the longest single spaceflight; he wanted to show people can endure a Mars-length trip; on landing he declined to be carried and walked a few feet to a chair.",
+   "preview": "previews/polyakov-437.mp4",
+   "poster": "previews/polyakov-437.jpg",
+   "size_mb": 1.5
+  },
+  {
+   "id": "great-wall-yang",
+   "title": "Can You See the Great Wall of China From Space?",
+   "type": "MYTH",
+   "topic": "great-wall-yang",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "China's first astronaut, Yang Liwei, said in 2003: 'I did not see the Great Wall from space.'\n\nSources: https://en.people.cn/200310/17/eng20031017_126232.shtml, https://www.skyatnightmagazine.com/space-science/can-you-see-great-wall-china-from-space\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "great wall of china visible from space",
+    "yang liwei great wall",
+    "myth test",
+    "space facts",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
+   "notes": "",
+   "beats": [
+    "[dramatic] China's first astronaut looked for the Great Wall from space. What did he see?",
+    "So I checked. Yang Liwei, Shenzhou five, October two thousand three. Fourteen orbits around Earth.",
+    "I squinted from a tall ladder. [sigh] Just a lot of ground.",
+    "He said it plainly: I did not see the Great Wall. It is far too narrow from that high up.",
+    "[dramatic] Verdict: myth. Too narrow to see."
+   ],
+   "caveats": [
+    "Direct quote belongs to Yang (People's Daily Oct 2003); NASA wording is a paraphrase from secondary sources",
+    "'Not visible to the naked eye' - telephoto photos exist (2004)",
+    "Do not claim it is visible from the Moon (Armstrong: no)"
+   ],
+   "sources": [
+    "https://en.people.cn/200310/17/eng20031017_126232.shtml",
+    "https://www.skyatnightmagazine.com/space-science/can-you-see-great-wall-china-from-space",
+    "https://www.universetoday.com/articles/great-wall-from-space"
+   ],
+   "jokes": [
+    {
+     "id": "J1",
+     "text": "\"I squinted from a tall ladder. Just a lot of ground.\" (Stu on ladder squints, shrugs)",
+     "mech": "jismoniy ijro + quruq hukm"
+    }
+   ],
+   "dur": 24.1,
+   "claim": "Shenzhou 5, Oct 2003, Yang Liwei (14 orbits) told CCTV he did not see the Great Wall; NASA JSC says it is not visible to the naked eye from orbit; walls ~9-10 m wide vs ISS ~400 km; a 2004 telephoto ISS photo exists (Leroy Chiao).",
+   "preview": "previews/great-wall-yang.mp4",
+   "poster": "previews/great-wall-yang.jpg",
+   "size_mb": 1.5
+  },
+  {
+   "id": "trieste-1960",
+   "title": "Can You Survive the Deepest Place in the Ocean?",
+   "type": "SURVIVAL",
+   "topic": "trieste-1960",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "In 1960 two men sank almost seven miles down in a steel ball, and a window cracked on the way.\n\nSources: https://deepseachallenge.com/the-team/1960-dive/, https://www.history.navy.mil/content/dam/museums/nmusn/PDFs/Education/NMUSN_Education_Trieste_60.pdf\n\nDo not try this.\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "challenger deep 1960",
+    "trieste bathyscaphe",
+    "survival test",
+    "deepest ocean",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
+   "notes": "",
+   "beats": [
+    "[dramatic] Two men sank nearly seven miles down in nineteen sixty. A window cracked. What did they do?",
+    "So I checked. Jacques Piccard and Don Walsh. Almost five hours down. The pressure at the bottom is over one thousand times the surface.",
+    "I climbed into a barrel to feel it. [gasp] Tight.",
+    "They stayed twenty minutes on the bottom, then rose for about three hours.",
+    "[dramatic] Verdict: survived. In a very strong ball."
+   ],
+   "caveats": [
+    "Depth varies 10,911-10,916 m by source - say 'almost seven miles'",
+    "The 'flatfish' sighting is disputed - do NOT mention a fish",
+    "Window crack: outer pane only (descent at ~9,000 m) - say 'a window cracked'",
+    "Do not claim they were the only humans there - Cameron 2012, Vescovo 2019 exist"
+   ],
+   "sources": [
+    "https://deepseachallenge.com/the-team/1960-dive/",
+    "https://www.history.navy.mil/content/dam/museums/nmusn/PDFs/Education/NMUSN_Education_Trieste_60.pdf",
+    "https://www.livescience.com/29534-the-first-and-last-voyage-to-the-bottom-of-the-sea.html"
+   ],
+   "jokes": [
+    {
+     "id": "J1",
+     "text": "\"I climbed into a barrel to feel it. Tight.\" (Stu huddles in a squeeze, wince)",
+     "mech": "jismoniy ijro + quruq hukm"
+    }
+   ],
+   "dur": 23.7,
+   "claim": "Jacques Piccard and Don Walsh reached the bottom of the Challenger Deep in the bathyscaphe Trieste on 23 Jan 1960 (10,911 m; original figure 10,916 m); descent 4 h 47 min, ~20 minutes on the bottom (planned 30), ascent 3 h 15 min; an outer window pane cracked during the descent.",
+   "preview": "previews/trieste-1960.mp4",
+   "poster": "previews/trieste-1960.jpg",
+   "size_mb": 1.3
+  },
+  {
+   "id": "shaving-1928",
+   "title": "Does Shaving Make Hair Grow Back Thicker?",
+   "type": "MYTH",
+   "topic": "shaving-1928",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "In 1928 an anatomist shaved part of four men's beards for months and measured the hair.\n\nSources: https://www.livescience.com/22462-does-shaving-really-cause-hair-to-grow-back-thicker-and-coarser.html, https://health.howstuffworks.com/skin-care/men/shaving-tips/does-shaving-make-hair-grow-back-thicker.htm\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "does shaving make hair thicker",
+    "shaving myth",
+    "myth test",
+    "shaving hair",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
+   "notes": "",
+   "beats": [
+    "[dramatic] In nineteen twenty-eight, a scientist shaved beards for months. Does hair grow back thicker?",
+    "So I checked. Mildred Trotter measured the hair. Color, texture, speed. Then she compared.",
+    "I tried a razor on one test patch. [gasp] Smooth.",
+    "No change. A nineteen seventy study agreed. Stubble just feels thick, because the cut end is blunt.",
+    "[dramatic] Verdict: myth. It only feels thicker."
+   ],
+   "caveats": [
+    "Trotter's study had only 4 men - verdict says 'small studies, same answer'",
+    "Secondary sources describe Trotter differently (anatomist/anthropologist) - say 'a scientist'",
+    "Same-razor/cream detail is from secondary sources - omit"
+   ],
+   "sources": [
+    "https://www.livescience.com/22462-does-shaving-really-cause-hair-to-grow-back-thicker-and-coarser.html",
+    "https://health.howstuffworks.com/skin-care/men/shaving-tips/does-shaving-make-hair-grow-back-thicker.htm"
+   ],
+   "jokes": [
+    {
+     "id": "J1",
+     "text": "\"I tried a razor on one test patch. Smooth.\" (Stu razors one spot, smug)",
+     "mech": "jismoniy ijro + quruq hukm"
+    }
+   ],
+   "dur": 24.7,
+   "claim": "Mildred Trotter, 'Hair growth and shaving', Anatomical Record 1928: shaving had no effect on the color, texture or growth of the hair (4 men); a 1970 J Invest Dermatol study (5 men, one leg shaved) agreed. It feels thicker because stubble is cut blunt and the shaft tapers.",
+   "preview": "previews/shaving-1928.mp4",
+   "poster": "previews/shaving-1928.jpg",
+   "size_mb": 1.4
+  },
+  {
+   "id": "avalanche-15",
+   "title": "Can You Survive Being Buried in an Avalanche?",
+   "type": "SURVIVAL",
+   "topic": "avalanche-15",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Buried by an avalanche, about nine in ten people live if dug out within 15 minutes; by 35 minutes it falls to about three in ten.\n\nSources: https://physoc.onlinelibrary.wiley.com/doi/10.1113/JP284607, https://www.slf.ch/fileadmin/user_upload/SLF/Lawinen/Unfaelle_Schadenlawinen/Unfallberichte_Publikationen/Englisch/2016_burial_duration_procter.pdf\n\nIn avalanche terrain, carry a beacon, probe and shovel, and never go alone.\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "avalanche survival",
+    "buried in avalanche",
+    "survival test",
+    "avalanche",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
+   "notes": "",
+   "beats": [
+    "[dramatic] Buried by an avalanche, you have fifteen minutes. After that, survival drops fast. Why?",
+    "So I checked. Swiss data from hundreds of victims. Nine in ten live if dug out in fifteen minutes. At thirty-five minutes, three in ten.",
+    "I pulled a blanket over my face. [gasp] Warm, and no air.",
+    "After that, suffocation takes over. Who digs, and how fast, decides everything.",
+    "[dramatic] Verdict: survivable. If someone is quick."
+   ],
+   "caveats": [
+    "Data are for completely buried victims in the Alps - say 'in Swiss data'",
+    "Do NOT give rescue instructions beyond 'speed decides it'",
+    "Exact % differ by study - say 'about nine in ten' and 'about three in ten'",
+    "No dramatic deaths shown"
+   ],
+   "sources": [
+    "https://physoc.onlinelibrary.wiley.com/doi/10.1113/JP284607",
+    "https://www.slf.ch/fileadmin/user_upload/SLF/Lawinen/Unfaelle_Schadenlawinen/Unfallberichte_Publikationen/Englisch/2016_burial_duration_procter.pdf",
+    "https://pistehors.com/backcountry/wiki/Avalanches/Avalanche-Survival-Curve"
+   ],
+   "jokes": [
+    {
+     "id": "J1",
+     "text": "\"I pulled a blanket over my face. Warm, and no air.\" (Stu huddles under blanket, gasps)",
+     "mech": "jismoniy ijro + quruq hukm"
+    }
+   ],
+   "dur": 27.8,
+   "claim": "Swiss avalanche data (Brugger/Falk; 2016 Procter et al. Austria+Switzerland): survival ~90-93% up to 15 min burial, dropping steeply to ~25-30% at 35 min, then levels off; burial depth and an air pocket matter.",
+   "preview": "previews/avalanche-15.mp4",
+   "poster": "previews/avalanche-15.jpg",
+   "size_mb": 2.0
+  },
+  {
+   "id": "sun-white",
+   "title": "Is the Sun Really Yellow?",
+   "type": "MYTH",
+   "topic": "sun-white",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "From space the Sun looks white; the yellow comes from our atmosphere.\n\nSources: https://sciencenotes.org/what-color-is-the-sun-hint-not-yellow/, https://ceee.colorado.edu/sites/default/files/2019-07/What_Color_is_the_Sun.pdf\n\nNever stare at the Sun: it can damage your eyes.\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "is the sun yellow",
+    "what color is the sun",
+    "myth test",
+    "color of the sun",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
+   "notes": "",
+   "beats": [
+    "[dramatic] Every kid draws the Sun yellow. Astronauts see it white. Who's right?",
+    "So I checked. From space, with no air in the way, the Sun looks white.",
+    "I tried to look at it. [gasp] Ow. Never do that.",
+    "Our air scatters blue light away. What's left looks yellow. At sunset, even more is scattered, so it turns orange.",
+    "[dramatic] Verdict: myth. The Sun is white."
+   ],
+   "caveats": [
+    "NEVER show or suggest looking at the Sun (gag = Stu looks away/Ow) - add 'never stare at the Sun'",
+    "Do not repeat the 'peaks in green' claim (disputed wording)",
+    "Camera filters change the Sun color in photos - say 'to the eye from orbit'",
+    "Do not call 'yellow dwarf' wrong - it is a class name"
+   ],
+   "sources": [
+    "https://sciencenotes.org/what-color-is-the-sun-hint-not-yellow/",
+    "https://ceee.colorado.edu/sites/default/files/2019-07/What_Color_is_the_Sun.pdf",
+    "https://www.scienceabc.com/nature/universe/whats-the-colour-of-the-sun-at-noon-in-space"
+   ],
+   "jokes": [
+    {
+     "id": "J1",
+     "text": "\"I tried to look at it. Ow. Never do that.\" (Stu looks up, wince, recoils; screen warning)",
+     "mech": "jismoniy ijro + quruq hukm"
+    }
+   ],
+   "dur": 23.3,
+   "claim": "Seen from space with no atmosphere (ISS, Apollo) the Sun is white; the atmosphere scatters blue light, shifting direct sunlight toward yellow, more at sunrise/sunset. 'Yellow dwarf' is a stellar class label (G2V), not a color claim.",
+   "preview": "previews/sun-white.mp4",
+   "poster": "previews/sun-white.jpg",
+   "size_mb": 1.6
+  },
+  {
+   "id": "gum-seven",
+   "title": "Does Swallowed Gum Really Stay 7 Years?",
+   "type": "MYTH",
+   "topic": "gum-seven",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "A Mayo Clinic gastroenterologist says swallowed gum does not stay for seven years.\n\nSources: https://www.mayoclinic.org/diseases-conditions/indigestion/expert-answers/digestive-system/faq-20058446, https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-does-gum-get-stuck-in-your-stomach/\n\nSwallowing large amounts of gum can cause blockages, especially in children.\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "swallowed gum seven years",
+    "does gum stay in your stomach",
+    "myth test",
+    "swallowing gum",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
+   "notes": "",
+   "beats": [
+    "[dramatic] Swallowed gum stays seven years, they say. A Mayo Clinic doctor disagrees. Where does it go?",
+    "So I checked. Your body can't digest gum. But it doesn't stay. It moves through, like everything else.",
+    "I swallowed one. [sigh] Then I waited. And waited.",
+    "Doctors say it passes in a few days. Not years. Don't swallow it on purpose, though.",
+    "[dramatic] Verdict: myth. Days, not years."
+   ],
+   "caveats": [
+    "Rare risk: large amounts of swallowed gum + constipation can block a child's intestines (bezoar) - tavsifda ayt; 'do not swallow gum on purpose'",
+    "Exact transit time varies - say 'a few days', not a number",
+    "Mayo FAQ + Mayo Minute are the primary sources"
+   ],
+   "sources": [
+    "https://www.mayoclinic.org/diseases-conditions/indigestion/expert-answers/digestive-system/faq-20058446",
+    "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-does-gum-get-stuck-in-your-stomach/",
+    "https://www.wtamu.edu/~cbaird/sq/2012/12/13/why-does-chewing-gum-take-seven-years-to-digest/"
+   ],
+   "jokes": [
+    {
+     "id": "J1",
+     "text": "\"I swallowed one. Then I waited. And waited.\" (Stu gulps, sits, waits; clocks pop)",
+     "mech": "jismoniy ijro + quruq hukm"
+    }
+   ],
+   "dur": 24.6,
+   "claim": "Mayo Clinic: gum can't be digested but it doesn't stay in the stomach; it moves through the digestive system and leaves in stool, typically within days (estimates vary 1-5 days); the 7-year story is folklore.",
+   "preview": "previews/gum-seven.mp4",
+   "poster": "previews/gum-seven.jpg",
+   "size_mb": 1.4
+  },
+  {
+   "id": "glass-flows",
+   "title": "Is Glass a Slow-Flowing Liquid?",
+   "type": "MYTH",
+   "topic": "glass-flows",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Old church windows are thicker at the bottom, so people say glass slowly flows; in 1998 a scientist did the math.\n\nSources: https://www.science.org/content/article/cathedral-glass-myth-shattered, https://ceramics.org/ceramic-tech-today/glass-viscosity-calculations-definitively-debunk-the-myth-of-observable-flow-in-medieval-windows/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "is glass a liquid",
+    "does glass flow",
+    "myth test",
+    "glass facts",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
+   "notes": "",
+   "beats": [
+    "[dramatic] Old windows are thicker at the bottom. Does glass flow? One scientist did the math.",
+    "So I checked. Edgar Zanotto, nineteen ninety-eight. For old glass to sag, it would take longer than the age of the universe.",
+    "I leaned on a window to speed it up. [sigh] Nothing happened.",
+    "Old panes were spun into discs, thick at the edge. Builders often set that edge down. Some are thick at the top.",
+    "[dramatic] Verdict: myth. Glass doesn't flow."
+   ],
+   "caveats": [
+    "'Amorphous solid' - don't argue 'solid vs liquid' beyond 'doesn't flow at room temperature'",
+    "Say 'a scientist calculated', not 'proved'",
+    "Don't dramatize with real church names"
+   ],
+   "sources": [
+    "https://www.science.org/content/article/cathedral-glass-myth-shattered",
+    "https://ceramics.org/ceramic-tech-today/glass-viscosity-calculations-definitively-debunk-the-myth-of-observable-flow-in-medieval-windows/",
+    "https://math.ucr.edu/home/baez/physics/General/Glass/glass.html"
+   ],
+   "jokes": [
+    {
+     "id": "J1",
+     "text": "\"I leaned on a window to speed it up. Nothing happened.\" (Stu leans, braces, shrugs)",
+     "mech": "jismoniy ijro + quruq hukm"
+    }
+   ],
+   "dur": 26.5,
+   "claim": "Zanotto 1998 (American Journal of Physics): for medieval glass to sag visibly would take longer than the age of the universe; uneven panes come from crown-glass spinning (thicker at the rim); many old panes are thicker at top or sides.",
+   "preview": "previews/glass-flows.mp4",
+   "poster": "previews/glass-flows.jpg",
+   "size_mb": 1.5
+  },
+  {
+   "id": "alcohol-warms",
+   "title": "Does Alcohol Really Warm You Up?",
+   "type": "MYTH",
+   "topic": "alcohol-warms",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Alcohol makes you feel warm in the cold, but it lowers your core temperature.\n\nSources: https://www.sciencedirect.com/science/article/abs/pii/S0741832905001503, https://pmc.ncbi.nlm.nih.gov/articles/PMC11391823/\n\nDo not drink alcohol to stay warm.\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "does alcohol warm you up",
+    "alcohol and cold",
+    "myth test",
+    "cold weather",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
+   "notes": "",
+   "beats": [
+    "[dramatic] Alcohol feels warm. Scientists tested it on eight men. Did it warm their bodies?",
+    "So I checked. Alcohol widens the blood vessels in your skin. Warm blood rushes to the surface. You feel warm.",
+    "I wrapped up in a blanket instead. [sigh] Much better.",
+    "But the heat leaves your core. In the test, their core temperature went down, not up.",
+    "[dramatic] Verdict: myth. It feels warm. It isn't."
+   ],
+   "caveats": [
+    "Yoda 2005 was in mild HEAT, not cold - do not quote 0.3 C as a cold result",
+    "Allison & Reger 1992 found no change in hypothermia rate at moderate doses - do not overclaim danger",
+    "Show NO drinking: Stu uses hot cocoa / blanket",
+    "'Do not drink to stay warm' is the safe closing note"
+   ],
+   "sources": [
+    "https://www.sciencedirect.com/science/article/abs/pii/S0741832905001503",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11391823/",
+    "https://www.researchgate.net/publication/223852765_Alcohol_ingestion_and_temperature_regulation_during_cold_exposure"
+   ],
+   "jokes": [
+    {
+     "id": "J1",
+     "text": "\"I wrapped up in a blanket instead. Much better.\" (Stu huddles cold, then relaxes)",
+     "mech": "jismoniy ijro + quruq hukm"
+    }
+   ],
+   "dur": 24.7,
+   "claim": "Alcohol dilates skin blood vessels (warm flush) and lowers core temperature; a 2005 study (Yoda et al., Alcohol) in eight men found core temp fell ~0.3 C below controls during mild heat exposure, attributed to a lowered set point; the warm feeling can mask hypothermia risk.",
+   "preview": "previews/alcohol-warms.mp4",
+   "poster": "previews/alcohol-warms.jpg",
+   "size_mb": 1.8
+  },
+  {
+   "id": "everest-tallest",
+   "title": "Is Mount Everest Really the Tallest Mountain?",
+   "type": "MYTH",
+   "topic": "everest-tallest",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Everest is the highest mountain above sea level, but two other mountains beat it by other measures.\n\nSources: https://oceanservice.noaa.gov/facts/highestpoint.html, https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "is everest the tallest mountain",
+    "tallest mountain in the world",
+    "myth test",
+    "mountain facts",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
+   "notes": "",
+   "beats": [
+    "[dramatic] Everest is the tallest mountain on Earth. But two other mountains beat it. How?",
+    "So I checked. Mauna Kea, in Hawaii, is taller from its base on the sea floor. Chimborazo, in Ecuador, has the summit farthest from Earth's center.",
+    "I stacked ladders to compete. [sigh] Short.",
+    "Everest wins one race. Height above sea level. About nine kilometers.",
+    "[dramatic] Verdict: myth. It only wins one race."
+   ],
+   "caveats": [
+    "Say 'about nine kilometers' for Everest",
+    "Mauna Kea base-to-summit is measured from the ocean floor - say 'from the sea floor'",
+    "Huascarán is a close second for 'farthest from center' - skip"
+   ],
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/highestpoint.html",
+    "https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth",
+    "https://en.wikipedia.org/wiki/Chimborazo"
+   ],
+   "jokes": [
+    {
+     "id": "J1",
+     "text": "\"I stacked ladders to compete. Short.\" (Stu reaches up, ladders stack, slumps)",
+     "mech": "jismoniy ijro + quruq hukm"
+    }
+   ],
+   "dur": 24.3,
+   "claim": "Everest: highest above sea level (8,848.86 m, 2020). Mauna Kea: tallest base to summit (>10,200 m; 4,207 m above sea level). Chimborazo: summit farthest from Earth's center (~2,072 m farther than Everest, NOAA).",
+   "preview": "previews/everest-tallest.mp4",
+   "poster": "previews/everest-tallest.jpg",
    "size_mb": 1.6
   }
  ],
  "recent": [
   {
-   "id": "VoGWf4Q6DLE",
-   "title": "What Happens to Your Body After 30 Days in a Coffin?",
-   "views": 18,
-   "likes": 0,
+   "id": "pOylxgq76K8",
+   "title": "Do We Only Use 10% of Our Brain?",
+   "views": 263,
+   "likes": 5,
    "comments": 1,
-   "published": "2026-10-29T12:04:59Z",
-   "avp": 23.3
+   "published": "2026-11-20T16:00:05Z",
+   "avp": null
   },
   {
-   "id": "kFv1mZYxov4",
-   "title": "Can You Survive Being Frozen Solid Like a Frog?",
-   "views": 1239,
-   "likes": 9,
-   "comments": 0,
-   "published": "2026-10-23T18:57:27Z",
-   "avp": 84.1
-  },
-  {
-   "id": "a0I3yFG7RoY",
-   "title": "The Chicken That Lived 18 Months Without a Head",
-   "views": 1140,
-   "likes": 1,
-   "comments": 0,
-   "published": "2026-10-17T09:53:49Z",
-   "avp": 37.5
-  },
-  {
-   "id": "3-y1b71IM08",
-   "title": "Can You Survive Space With No Suit?",
-   "views": 804,
-   "likes": 8,
-   "comments": 0,
-   "published": "2026-10-14T01:17:34Z",
-   "avp": 54.3
-  },
-  {
-   "id": "c57UEn5xzcU",
-   "title": "Please Give Us a Chance (Need Some Help)",
-   "views": 5,
-   "likes": 0,
-   "comments": 0,
-   "published": "2026-10-13T05:32:51Z",
-   "avp": 30.2
-  },
-  {
-   "id": "MtKO4pnEfC8",
-   "title": "Can you survive a free-falling elevator? 😱 #science #survival #shorts",
-   "views": 1025,
-   "likes": 10,
-   "comments": 0,
-   "published": "2026-10-13T00:18:53Z",
-   "avp": 58.6
-  },
-  {
-   "id": "mLnOERo0P5k",
-   "title": "What If the Moon Crashed Into Earth?",
-   "views": 2,
-   "likes": 0,
-   "comments": 0,
-   "published": "2026-10-12T21:39:55Z",
-   "avp": 5.9
-  },
-  {
-   "id": "dml_eJunfzQ",
-   "title": "This Spiral Will Make Your Hand Breathe",
-   "views": 1009,
+   "id": "0PLkk1JFhig",
+   "title": "Can You Survive a Fall From a Plane?",
+   "views": 436,
    "likes": 6,
    "comments": 0,
-   "published": "2026-10-12T02:10:56Z",
-   "avp": 75.1
+   "published": "2026-11-19T16:00:21Z",
+   "avp": null
   },
   {
-   "id": "VuAIs8jRKr8",
-   "title": "How Long Would You Survive in Each Prehistoric Era?",
-   "views": 17,
+   "id": "BircGGlIBJE",
+   "title": "Can Quicksand Really Swallow You?",
+   "views": 529,
+   "likes": 3,
+   "comments": 0,
+   "published": "2026-11-18T16:00:22Z",
+   "avp": 41.5
+  },
+  {
+   "id": "FSMl3mlUCQQ",
+   "title": "Does Sugar Make Kids Hyper?",
+   "views": 306,
+   "likes": 3,
+   "comments": 0,
+   "published": "2026-11-17T16:00:05Z",
+   "avp": 71.3
+  },
+  {
+   "id": "s9_hc28btvY",
+   "title": "Can You Survive in Space Without a Spacesuit?",
+   "views": 217,
+   "likes": 1,
+   "comments": 0,
+   "published": "2026-11-16T16:00:35Z",
+   "avp": 76.5
+  },
+  {
+   "id": "KKS2mZHpeEg",
+   "title": "Does Cracking Your Knuckles Cause Arthritis?",
+   "views": 1238,
+   "likes": 12,
+   "comments": 0,
+   "published": "2026-11-15T16:00:28Z",
+   "avp": 82.0
+  },
+  {
+   "id": "j54UMr5Pyvs",
+   "title": "If You Were 2 km From Hiroshima, This Is What You’d See",
+   "views": 5,
    "likes": 0,
-   "comments": 0,
-   "published": "2026-10-12T01:09:54Z",
-   "avp": 21.9
+   "comments": 1,
+   "published": "2026-11-15T05:06:40Z",
+   "avp": 64.5
   },
   {
-   "id": "FNnC4BgUDGs",
-   "title": "Can a Penny From the Empire State Building Kill You?",
-   "views": 1065,
-   "likes": 13,
+   "id": "8afXif6ix6M",
+   "title": "How Long Can a Human Hold Their Breath?",
+   "views": 1383,
+   "likes": 22,
    "comments": 0,
-   "published": "2026-10-11T08:48:27Z",
-   "avp": 55.1
+   "published": "2026-11-14T16:00:29Z",
+   "avp": 69.0
   },
   {
-   "id": "SYFgRLVzVME",
-   "title": "What Really Happens If You Swallow Gum? (Myth 3 of 7)",
-   "views": 1153,
-   "likes": 5,
-   "comments": 0,
-   "published": "2026-10-10T05:23:50Z",
-   "avp": 206.8
+   "id": "0fV4hCYjn8U",
+   "title": "Does Water Drain Backwards in Australia?",
+   "views": 355,
+   "likes": 4,
+   "comments": 1,
+   "published": "2026-11-13T16:00:39Z",
+   "avp": 71.6
   },
   {
-   "id": "dopi6y9-_M4",
-   "title": "7 \"Facts\" About Your Body That Are Totally Wrong",
-   "views": 17,
-   "likes": 0,
+   "id": "aFJebAN2hhA",
+   "title": "Can You Survive a Room Hot Enough to Cook a Steak?",
+   "views": 1409,
+   "likes": 32,
    "comments": 0,
-   "published": "2026-10-10T04:50:59Z",
-   "avp": 41.6
+   "published": "2026-11-12T16:00:34Z",
+   "avp": 73.6
+  },
+  {
+   "id": "uZM2_V3IhD0",
+   "title": "Cold Water Shock: Can You Survive 60 Seconds?",
+   "views": 82,
+   "likes": 2,
+   "comments": 0,
+   "published": "2026-11-11T16:00:26Z",
+   "avp": 54.8
+  },
+  {
+   "id": "vu8eaJOQqow",
+   "title": "Are Bulls Really Angry at the Color Red?",
+   "views": 1269,
+   "likes": 17,
+   "comments": 0,
+   "published": "2026-11-10T16:00:13Z",
+   "avp": 92.2
   }
  ]
 }
