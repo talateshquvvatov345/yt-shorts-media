@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T22:00:45Z",
+ "generated_at": "2026-12-10T03:05:03Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
@@ -59,7 +59,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 1011,
-   "avp": 60.4
+   "avp": 73.6
   },
   {
    "id": "bulls",
@@ -110,7 +110,7 @@
    "size_mb": 1.9,
    "privacy": "public",
    "views": 1273,
-   "avp": 173.5
+   "avp": 220.5
   },
   {
    "id": "coldwater",
@@ -161,7 +161,7 @@
    "size_mb": 1.7,
    "privacy": "public",
    "views": 83,
-   "avp": 54.8
+   "avp": 60.7
   },
   {
    "id": "hotroom",
@@ -1341,7 +1341,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 533,
+   "views": 896,
    "avp": null
   },
   {
@@ -1399,9 +1399,9 @@
    "title": "He Stopped From 632 MPH in 1.4 Seconds. How?",
    "type": "SURVIVAL",
    "topic": "stapp-632",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-12T16:00:00.000Z",
+   "video_id": "tG3g_f8ao6c",
    "description": "In 1954 Air Force doctor John Paul Stapp rode a rocket sled to 632 mph, then stopped in 1.4 seconds.\n\nSources: https://www.af.mil/News/Article-Display/Article/555822/60-years-later-earning-the-title-the-fastest-man-on-earth/, https://nmspacemuseum.org/inductee/john-p-stapp/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "john paul stapp",
@@ -1415,7 +1415,10 @@
     "science shorts"
    ],
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "sky-violet",
@@ -1633,8 +1636,8 @@
   {
    "id": "WG3Aerc8h-0",
    "title": "Chili Burns Your Mouth. So Why Is It Not Hot?",
-   "views": 533,
-   "likes": 14,
+   "views": 896,
+   "likes": 20,
    "comments": 0,
    "published": "2026-12-09T17:35:16Z",
    "avp": null
