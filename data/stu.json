@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-10T03:05:03Z",
+ "generated_at": "2026-12-10T22:48:33Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 103,
-  "views": 121615,
-  "videos": 149
+  "views": 122700,
+  "videos": 150
  },
  "queue": [
   {
@@ -58,7 +58,7 @@
    "claim": "Randy Gardner, 17: awake 264 hours (11 days 25 minutes), Dec 1963 - 8 Jan 1964, broke Tom Rounds' 260 h. William Dement (Stanford) monitored; on day ten Gardner beat him at pinball. Recovery sleep about 14 hours, normal sleep returned after several nights.",
    "size_mb": 1.4,
    "privacy": "public",
-   "views": 1011,
+   "views": 1012,
    "avp": 73.6
   },
   {
@@ -1341,7 +1341,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 896,
+   "views": 1082,
    "avp": null
   },
   {
@@ -1349,7 +1349,7 @@
    "title": "80 Minutes Under Ice, and She Lived. How?",
    "type": "SURVIVAL",
    "topic": "bagenholm-ice",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-10T16:00:00.000Z",
    "video_id": "e7aFWFRXoGI",
    "description": "In 1999 doctor Anna Bagenholm spent 80 minutes trapped under ice in Norway. Her body cooled to 13.7 C (56.7 F) and she survived.\n\nSources: https://doi.org/10.1016/S0140-6736(00)01021-7, https://en.wikipedia.org/wiki/Anna_B%C3%A5genholm\n\n#shorts #science\n\nNew test every week on Stu Tests.",
@@ -1366,8 +1366,8 @@
    ],
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 62,
    "avp": null
   },
   {
@@ -1425,9 +1425,9 @@
    "title": "Violet Scatters More. So Why Isn't the Sky Purple?",
    "type": "MYTH",
    "topic": "sky-violet",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-13T16:00:00.000Z",
+   "video_id": "VVGTPyZu3zA",
    "description": "Air scatters violet light even more than blue, yet the daytime sky looks blue.\n\nSources: https://math.ucr.edu/home/baez/physics/General/BlueSky/blue_sky.html, https://scienceinsights.org/why-is-the-sky-blue-and-why-not-violet/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "why is the sky blue and not violet",
@@ -1439,7 +1439,10 @@
     "science shorts"
    ],
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "alcohol-warms-v4",
@@ -1634,9 +1637,18 @@
  ],
  "recent": [
   {
+   "id": "e7aFWFRXoGI",
+   "title": "80 Minutes Under Ice, and She Lived. How?",
+   "views": 62,
+   "likes": 0,
+   "comments": 0,
+   "published": "2026-12-10T16:00:16Z",
+   "avp": null
+  },
+  {
    "id": "WG3Aerc8h-0",
    "title": "Chili Burns Your Mouth. So Why Is It Not Hot?",
-   "views": 896,
+   "views": 1082,
    "likes": 20,
    "comments": 0,
    "published": "2026-12-09T17:35:16Z",
@@ -1649,7 +1661,7 @@
    "likes": 0,
    "comments": 0,
    "published": "2026-12-04T23:00:31Z",
-   "avp": 23.0
+   "avp": 24.6
   },
   {
    "id": "s3rQ9J6UGBo",
@@ -1731,15 +1743,6 @@
    "comments": 0,
    "published": "2026-11-26T16:00:39Z",
    "avp": 45.3
-  },
-  {
-   "id": "QPrQ8qWB47E",
-   "title": "Do Lemmings Really Jump Off Cliffs?",
-   "views": 313,
-   "likes": 1,
-   "comments": 0,
-   "published": "2026-11-25T16:00:31Z",
-   "avp": 62.2
   }
  ]
 }
