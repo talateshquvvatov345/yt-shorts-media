@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-10T22:48:33Z",
+ "generated_at": "2026-12-11T15:09:46Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
-  "subs": 103,
-  "views": 122700,
+  "subs": 102,
+  "views": 122777,
   "videos": 150
  },
  "queue": [
@@ -59,7 +59,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 1012,
-   "avp": 73.6
+   "avp": 37.6
   },
   {
    "id": "bulls",
@@ -110,7 +110,7 @@
    "size_mb": 1.9,
    "privacy": "public",
    "views": 1273,
-   "avp": 220.5
+   "avp": 61.1
   },
   {
    "id": "coldwater",
@@ -161,7 +161,7 @@
    "size_mb": 1.7,
    "privacy": "public",
    "views": 83,
-   "avp": 60.7
+   "avp": 52.1
   },
   {
    "id": "hotroom",
@@ -211,7 +211,7 @@
    "size_mb": 1.8,
    "privacy": "public",
    "views": 1410,
-   "avp": 73.6
+   "avp": 54.2
   },
   {
    "id": "drain",
@@ -260,7 +260,7 @@
    "claim": "The Coriolis effect is real and spins hurricanes (counter-clockwise north, clockwise south) but is far too weak at sink scale; drains turn both ways in both hemispheres (Library of Congress); starting motion and basin shape decide. Equator-line demos are tricks: the water spins whichever way you start it.",
    "size_mb": 1.4,
    "privacy": "public",
-   "views": 363,
+   "views": 364,
    "avp": 71.5
   },
   {
@@ -1341,7 +1341,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1082,
+   "views": 1257,
    "avp": null
   },
   {
@@ -1367,7 +1367,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 62,
+   "views": 98,
    "avp": null
   },
   {
@@ -1639,7 +1639,7 @@
   {
    "id": "e7aFWFRXoGI",
    "title": "80 Minutes Under Ice, and She Lived. How?",
-   "views": 62,
+   "views": 98,
    "likes": 0,
    "comments": 0,
    "published": "2026-12-10T16:00:16Z",
@@ -1648,7 +1648,7 @@
   {
    "id": "WG3Aerc8h-0",
    "title": "Chili Burns Your Mouth. So Why Is It Not Hot?",
-   "views": 1082,
+   "views": 1257,
    "likes": 20,
    "comments": 0,
    "published": "2026-12-09T17:35:16Z",
