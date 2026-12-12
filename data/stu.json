@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-11T15:09:46Z",
+ "generated_at": "2026-12-12T09:37:31Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 102,
-  "views": 122777,
-  "videos": 150
+  "views": 124248,
+  "videos": 151
  },
  "queue": [
   {
@@ -59,7 +59,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 1012,
-   "avp": 37.6
+   "avp": 0.0
   },
   {
    "id": "bulls",
@@ -110,7 +110,7 @@
    "size_mb": 1.9,
    "privacy": "public",
    "views": 1273,
-   "avp": 61.1
+   "avp": 61.9
   },
   {
    "id": "coldwater",
@@ -161,7 +161,7 @@
    "size_mb": 1.7,
    "privacy": "public",
    "views": 83,
-   "avp": 52.1
+   "avp": 0.0
   },
   {
    "id": "hotroom",
@@ -211,7 +211,7 @@
    "size_mb": 1.8,
    "privacy": "public",
    "views": 1410,
-   "avp": 54.2
+   "avp": 63.6
   },
   {
    "id": "drain",
@@ -261,7 +261,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 364,
-   "avp": 71.5
+   "avp": 80.4
   },
   {
    "id": "breath",
@@ -1341,8 +1341,8 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1257,
-   "avp": null
+   "views": 1256,
+   "avp": 113.9
   },
   {
    "id": "bagenholm-ice-v4",
@@ -1367,7 +1367,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 98,
+   "views": 170,
    "avp": null
   },
   {
@@ -1375,7 +1375,7 @@
    "title": "Polar Bears Aren't White. Why Do They Look White?",
    "type": "MYTH",
    "topic": "polar-bear-black",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-11T16:00:00.000Z",
    "video_id": "2mf7d5SJvqQ",
    "description": "A polar bear's skin is black and its fur has no white pigment - each hair is clear and hollow.\n\nSources: https://scienceinsights.org/why-do-polar-bears-have-white-fur-they-dont/, https://www.scienceabc.com/nature/animals/whats-the-real-color-of-a-polar-bears-fur.html\n\n#shorts #science\n\nNew test every week on Stu Tests.",
@@ -1390,8 +1390,8 @@
    ],
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 1235,
    "avp": null
   },
   {
@@ -1449,9 +1449,9 @@
    "title": "Does Alcohol Really Warm You Up?",
    "type": "MYTH",
    "topic": "alcohol-warms",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-14T16:00:00.000Z",
+   "video_id": "sSmtcyUqToY",
    "description": "Alcohol makes you feel warm in the cold, but it lowers your core temperature.\n\nSources: https://www.sciencedirect.com/science/article/abs/pii/S0741832905001503, https://pmc.ncbi.nlm.nih.gov/articles/PMC11391823/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "does alcohol warm you up",
@@ -1462,7 +1462,10 @@
     "science shorts"
    ],
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "taller-morning",
@@ -1637,9 +1640,18 @@
  ],
  "recent": [
   {
+   "id": "2mf7d5SJvqQ",
+   "title": "Polar Bears Aren't White. Why Do They Look White?",
+   "views": 1235,
+   "likes": 8,
+   "comments": 0,
+   "published": "2026-12-11T16:00:19Z",
+   "avp": null
+  },
+  {
    "id": "e7aFWFRXoGI",
    "title": "80 Minutes Under Ice, and She Lived. How?",
-   "views": 98,
+   "views": 170,
    "likes": 0,
    "comments": 0,
    "published": "2026-12-10T16:00:16Z",
@@ -1648,11 +1660,11 @@
   {
    "id": "WG3Aerc8h-0",
    "title": "Chili Burns Your Mouth. So Why Is It Not Hot?",
-   "views": 1257,
+   "views": 1256,
    "likes": 20,
    "comments": 0,
    "published": "2026-12-09T17:35:16Z",
-   "avp": null
+   "avp": 113.9
   },
   {
    "id": "tNoDu_PEAn4",
@@ -1734,15 +1746,6 @@
    "comments": 0,
    "published": "2026-11-27T16:00:30Z",
    "avp": 48.4
-  },
-  {
-   "id": "mmhVprJVQG8",
-   "title": "Can You Survive 437 Days in Space?",
-   "views": 764,
-   "likes": 8,
-   "comments": 0,
-   "published": "2026-11-26T16:00:39Z",
-   "avp": 45.3
   }
  ]
 }
