@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-12T09:37:31Z",
+ "generated_at": "2026-12-13T04:29:26Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
-  "subs": 102,
-  "views": 124248,
-  "videos": 151
+  "subs": 103,
+  "views": 125693,
+  "videos": 152
  },
  "queue": [
   {
@@ -59,7 +59,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 1012,
-   "avp": 0.0
+   "avp": 90.6
   },
   {
    "id": "bulls",
@@ -110,7 +110,7 @@
    "size_mb": 1.9,
    "privacy": "public",
    "views": 1273,
-   "avp": 61.9
+   "avp": 42.5
   },
   {
    "id": "coldwater",
@@ -211,7 +211,7 @@
    "size_mb": 1.8,
    "privacy": "public",
    "views": 1410,
-   "avp": 63.6
+   "avp": 0.0
   },
   {
    "id": "drain",
@@ -261,7 +261,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 364,
-   "avp": 80.4
+   "avp": 42.8
   },
   {
    "id": "breath",
@@ -312,7 +312,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 1396,
-   "avp": 69.3
+   "avp": 86.9
   },
   {
    "id": "knuckles",
@@ -1341,8 +1341,8 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1256,
-   "avp": 113.9
+   "views": 1258,
+   "avp": 107.0
   },
   {
    "id": "bagenholm-ice-v4",
@@ -1367,8 +1367,8 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 170,
-   "avp": null
+   "views": 239,
+   "avp": 38.4
   },
   {
    "id": "polar-bear-black",
@@ -1391,7 +1391,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1235,
+   "views": 1241,
    "avp": null
   },
   {
@@ -1399,7 +1399,7 @@
    "title": "He Stopped From 632 MPH in 1.4 Seconds. How?",
    "type": "SURVIVAL",
    "topic": "stapp-632",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-12T16:00:00.000Z",
    "video_id": "tG3g_f8ao6c",
    "description": "In 1954 Air Force doctor John Paul Stapp rode a rocket sled to 632 mph, then stopped in 1.4 seconds.\n\nSources: https://www.af.mil/News/Article-Display/Article/555822/60-years-later-earning-the-title-the-fastest-man-on-earth/, https://nmspacemuseum.org/inductee/john-p-stapp/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
@@ -1416,8 +1416,8 @@
    ],
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 1323,
    "avp": null
   },
   {
@@ -1472,9 +1472,9 @@
    "title": "You Shrink Every Day. Then You Grow Back.",
    "type": "MYTH",
    "topic": "taller-morning",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-15T16:00:00.000Z",
+   "video_id": "3_g1bjsp6uA",
    "description": "People are about 1-2 cm (up to almost an inch) taller right after waking than in the evening, because spinal discs lose and regain water.\n\nSources: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7462995/, https://www.sciencedaily.com/releases/2013/01/130103090639.htm\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "are you taller in the morning",
@@ -1487,7 +1487,10 @@
     "science shorts"
    ],
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "banana-radioactive",
@@ -1640,9 +1643,18 @@
  ],
  "recent": [
   {
+   "id": "tG3g_f8ao6c",
+   "title": "He Stopped From 632 MPH in 1.4 Seconds. How?",
+   "views": 1323,
+   "likes": 13,
+   "comments": 0,
+   "published": "2026-12-12T16:00:21Z",
+   "avp": null
+  },
+  {
    "id": "2mf7d5SJvqQ",
    "title": "Polar Bears Aren't White. Why Do They Look White?",
-   "views": 1235,
+   "views": 1241,
    "likes": 8,
    "comments": 0,
    "published": "2026-12-11T16:00:19Z",
@@ -1651,20 +1663,20 @@
   {
    "id": "e7aFWFRXoGI",
    "title": "80 Minutes Under Ice, and She Lived. How?",
-   "views": 170,
-   "likes": 0,
+   "views": 239,
+   "likes": 1,
    "comments": 0,
    "published": "2026-12-10T16:00:16Z",
-   "avp": null
+   "avp": 38.4
   },
   {
    "id": "WG3Aerc8h-0",
    "title": "Chili Burns Your Mouth. So Why Is It Not Hot?",
-   "views": 1256,
+   "views": 1258,
    "likes": 20,
    "comments": 0,
    "published": "2026-12-09T17:35:16Z",
-   "avp": 113.9
+   "avp": 107.0
   },
   {
    "id": "tNoDu_PEAn4",
@@ -1737,15 +1749,6 @@
    "comments": 0,
    "published": "2026-11-28T16:00:07Z",
    "avp": 45.2
-  },
-  {
-   "id": "fIGXgHiLF_w",
-   "title": "Can You See the Great Wall of China From Space?",
-   "views": 105,
-   "likes": 1,
-   "comments": 0,
-   "published": "2026-11-27T16:00:30Z",
-   "avp": 48.4
   }
  ]
 }
