@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-13T21:40:51Z",
+ "generated_at": "2026-12-14T14:10:15Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 105,
-  "views": 125705,
+  "views": 126771,
   "videos": 153
  },
  "queue": [
@@ -110,7 +110,7 @@
    "size_mb": 1.9,
    "privacy": "public",
    "views": 1273,
-   "avp": 42.5
+   "avp": 41.6
   },
   {
    "id": "coldwater",
@@ -260,8 +260,8 @@
    "claim": "The Coriolis effect is real and spins hurricanes (counter-clockwise north, clockwise south) but is far too weak at sink scale; drains turn both ways in both hemispheres (Library of Congress); starting motion and basin shape decide. Equator-line demos are tricks: the water spins whichever way you start it.",
    "size_mb": 1.4,
    "privacy": "public",
-   "views": 366,
-   "avp": 42.8
+   "views": 367,
+   "avp": 44.5
   },
   {
    "id": "breath",
@@ -312,7 +312,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 1396,
-   "avp": 86.9
+   "avp": 109.8
   },
   {
    "id": "knuckles",
@@ -363,7 +363,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 1240,
-   "avp": 81.9
+   "avp": 83.6
   },
   {
    "id": "space",
@@ -1341,7 +1341,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1258,
+   "views": 1260,
    "avp": 107.0
   },
   {
@@ -1391,7 +1391,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1243,
+   "views": 1247,
    "avp": 52.7
   },
   {
@@ -1417,7 +1417,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1324,
+   "views": 1328,
    "avp": null
   },
   {
@@ -1441,7 +1441,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 837,
+   "views": 1073,
    "avp": null
   },
   {
@@ -1648,16 +1648,16 @@
   {
    "id": "VVGTPyZu3zA",
    "title": "Violet Scatters More. So Why Isn't the Sky Purple?",
-   "views": 837,
+   "views": 1073,
    "likes": 11,
-   "comments": 1,
+   "comments": 2,
    "published": "2026-12-13T16:00:31Z",
    "avp": null
   },
   {
    "id": "tG3g_f8ao6c",
    "title": "He Stopped From 632 MPH in 1.4 Seconds. How?",
-   "views": 1324,
+   "views": 1328,
    "likes": 13,
    "comments": 0,
    "published": "2026-12-12T16:00:21Z",
@@ -1666,7 +1666,7 @@
   {
    "id": "2mf7d5SJvqQ",
    "title": "Polar Bears Aren't White. Why Do They Look White?",
-   "views": 1243,
+   "views": 1247,
    "likes": 8,
    "comments": 0,
    "published": "2026-12-11T16:00:19Z",
@@ -1684,7 +1684,7 @@
   {
    "id": "WG3Aerc8h-0",
    "title": "Chili Burns Your Mouth. So Why Is It Not Hot?",
-   "views": 1258,
+   "views": 1260,
    "likes": 20,
    "comments": 0,
    "published": "2026-12-09T17:35:16Z",
