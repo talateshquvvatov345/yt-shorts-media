@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T20:04:05Z",
+ "generated_at": "2026-12-15T23:22:01Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
-  "subs": 106,
+  "subs": 107,
   "views": 128201,
   "videos": 156
  },
@@ -1417,7 +1417,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1330,
+   "views": 1331,
    "avp": 58.8
   },
   {
@@ -1464,7 +1464,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1263,
+   "views": 1261,
    "avp": null
   },
   {
@@ -1489,7 +1489,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 347,
+   "views": 806,
    "avp": null
   },
   {
@@ -1542,12 +1542,12 @@
   },
   {
    "id": "whale-packard",
-   "title": "Why This Diver Survived Inside a Whale",
+   "title": "Why Couldn't This Whale Swallow a Diver?",
    "type": "SURVIVAL",
    "topic": "whale-packard",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-16T00:17:00.000Z",
+   "video_id": "XUkdxhWCnbo",
    "description": "A real diver ended up inside a humpback whale's mouth. Here's why it couldn't swallow him. Your guess: A, B or C?\n\nJune 11, 2021, off Provincetown, Cape Cod: lobster diver Michael Packard, 56, was engulfed from behind by a feeding humpback whale. Everything went black; he first thought it was a great white, then felt around and found no teeth. His breathing gear was still in, so he could breathe, and he thought of his sons. After roughly 30-40 seconds (his estimate) the whale surfaced, shook its head and spat him out. He was badly bruised but survived.\n\nWhy it couldn't swallow him: humpbacks are filter feeders. The mouth is enormous, but the throat is narrow, roughly grapefruit-sized by common estimates (published figures vary). Whale researcher Jooke Robbins called it a rare accident, most likely a young whale lunging at a school of sand lance.\n\nSources: https://www.smithsonianmag.com/smart-news/cape-cod-lobster-diver-was-swallowed-whale-and-then-spat-back-out-180977998/, https://www.wcvb.com/article/cape-cod-massachusetts-lobster-diver-swallowed-humpback-whale/36702770, https://www.npr.org/2021/06/12/1005918788/humpback-whale-swallowed-lobster-diver-cape-cod-michael-packard\n\n#shorts #whale #survival\n\nNew test every week on Stu Tests.",
    "tags": [
     "man swallowed by whale",
@@ -1559,8 +1559,11 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "2026-12-16: gate PASS, kontakt-varaq ko'rildi, Gemini 4 raund (topilmalar tekshirilib qo'llandi); foydalanuvchi: 'kerakli vaqtda yukla'; Gemini tavsiyasi bilan 12-18 slotiga oldinga surildi",
-   "notes": ""
+   "approved_note": "2026-12-16 v4: qat'iy virality 84.3 (v2 qat'iy qayta baho 79.7); yangi matn (AI-klishelar olib tashlandi), S6 'could never' (can't -> CAN ASR xavfi), 199 wpm; ovoz: foydalanuvchi 'tanlovni o'zing qil' -> Whisper to'liq mos + ball + sekin temp S0=8 S1=3 S2=8 S3=2 S4=6 S5=6 S6=7; gate PASS, QA 16/16, kontakt-varaq ko'rildi; 2026-12-16 foydalanuvchi: 05:17 (UZT) da Public qilinsin -> slot_at 00:17 UTC",
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "stomach-acid",
@@ -1673,8 +1676,8 @@
   {
    "id": "3_g1bjsp6uA",
    "title": "You Shrink Every Day. Then You Grow Back.",
-   "views": 347,
-   "likes": 5,
+   "views": 806,
+   "likes": 16,
    "comments": 0,
    "published": "2026-12-15T16:00:07Z",
    "avp": null
@@ -1691,7 +1694,7 @@
   {
    "id": "sSmtcyUqToY",
    "title": "Alcohol Makes You Feel Warm. So Why Does Your Core Get Colder?",
-   "views": 1263,
+   "views": 1261,
    "likes": 18,
    "comments": 0,
    "published": "2026-12-14T16:00:23Z",
@@ -1709,7 +1712,7 @@
   {
    "id": "tG3g_f8ao6c",
    "title": "He Stopped From 632 MPH in 1.4 Seconds. How?",
-   "views": 1330,
+   "views": 1331,
    "likes": 13,
    "comments": 0,
    "published": "2026-12-12T16:00:21Z",
