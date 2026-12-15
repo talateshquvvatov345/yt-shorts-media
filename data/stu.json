@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-15T13:58:21Z",
+ "generated_at": "2026-12-15T20:04:05Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 106,
-  "views": 128023,
-  "videos": 155
+  "views": 128201,
+  "videos": 156
  },
  "queue": [
   {
@@ -261,7 +261,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 367,
-   "avp": 64.5
+   "avp": 49.4
   },
   {
    "id": "breath",
@@ -616,7 +616,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 446,
-   "avp": 56.9
+   "avp": 57.3
   },
   {
    "id": "lightning",
@@ -1342,7 +1342,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1262,
-   "avp": 106.9
+   "avp": 106.7
   },
   {
    "id": "bagenholm-ice-v4",
@@ -1441,8 +1441,8 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1199,
-   "avp": null
+   "views": 1201,
+   "avp": 71.8
   },
   {
    "id": "alcohol-warms-v4",
@@ -1464,7 +1464,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1250,
+   "views": 1263,
    "avp": null
   },
   {
@@ -1472,7 +1472,7 @@
    "title": "You Shrink Every Day. Then You Grow Back.",
    "type": "MYTH",
    "topic": "taller-morning",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-15T16:00:00.000Z",
    "video_id": "3_g1bjsp6uA",
    "description": "People are about 1-2 cm (up to almost an inch) taller right after waking than in the evening, because spinal discs lose and regain water.\n\nSources: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7462995/, https://www.sciencedaily.com/releases/2013/01/130103090639.htm\n\n#shorts #science\n\nNew test every week on Stu Tests.",
@@ -1488,8 +1488,8 @@
    ],
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 347,
    "avp": null
   },
   {
@@ -1539,6 +1539,28 @@
    "privacy": "private",
    "views": 0,
    "avp": null
+  },
+  {
+   "id": "whale-packard",
+   "title": "Why This Diver Survived Inside a Whale",
+   "type": "SURVIVAL",
+   "topic": "whale-packard",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "A real diver ended up inside a humpback whale's mouth. Here's why it couldn't swallow him. Your guess: A, B or C?\n\nJune 11, 2021, off Provincetown, Cape Cod: lobster diver Michael Packard, 56, was engulfed from behind by a feeding humpback whale. Everything went black; he first thought it was a great white, then felt around and found no teeth. His breathing gear was still in, so he could breathe, and he thought of his sons. After roughly 30-40 seconds (his estimate) the whale surfaced, shook its head and spat him out. He was badly bruised but survived.\n\nWhy it couldn't swallow him: humpbacks are filter feeders. The mouth is enormous, but the throat is narrow, roughly grapefruit-sized by common estimates (published figures vary). Whale researcher Jooke Robbins called it a rare accident, most likely a young whale lunging at a school of sand lance.\n\nSources: https://www.smithsonianmag.com/smart-news/cape-cod-lobster-diver-was-swallowed-whale-and-then-spat-back-out-180977998/, https://www.wcvb.com/article/cape-cod-massachusetts-lobster-diver-swallowed-humpback-whale/36702770, https://www.npr.org/2021/06/12/1005918788/humpback-whale-swallowed-lobster-diver-cape-cod-michael-packard\n\n#shorts #whale #survival\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "man swallowed by whale",
+    "michael packard whale",
+    "humpback whale swallowed diver",
+    "can a whale swallow a human",
+    "humpback whale throat size",
+    "cape cod whale diver",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "2026-12-16: gate PASS, kontakt-varaq ko'rildi, Gemini 4 raund (topilmalar tekshirilib qo'llandi); foydalanuvchi: 'kerakli vaqtda yukla'; Gemini tavsiyasi bilan 12-18 slotiga oldinga surildi",
+   "notes": ""
   },
   {
    "id": "stomach-acid",
@@ -1649,9 +1671,18 @@
  ],
  "recent": [
   {
+   "id": "3_g1bjsp6uA",
+   "title": "You Shrink Every Day. Then You Grow Back.",
+   "views": 347,
+   "likes": 5,
+   "comments": 0,
+   "published": "2026-12-15T16:00:07Z",
+   "avp": null
+  },
+  {
    "id": "qn-BfPsfNGU",
    "title": "What Happens If You Don't Eat for a Year? (Day by Day)",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 1,
    "published": "2026-12-15T02:06:23Z",
@@ -1660,7 +1691,7 @@
   {
    "id": "sSmtcyUqToY",
    "title": "Alcohol Makes You Feel Warm. So Why Does Your Core Get Colder?",
-   "views": 1250,
+   "views": 1263,
    "likes": 18,
    "comments": 0,
    "published": "2026-12-14T16:00:23Z",
@@ -1669,11 +1700,11 @@
   {
    "id": "VVGTPyZu3zA",
    "title": "Violet Scatters More. So Why Isn't the Sky Purple?",
-   "views": 1199,
+   "views": 1201,
    "likes": 13,
    "comments": 2,
    "published": "2026-12-13T16:00:31Z",
-   "avp": null
+   "avp": 71.8
   },
   {
    "id": "tG3g_f8ao6c",
@@ -1709,7 +1740,7 @@
    "likes": 20,
    "comments": 0,
    "published": "2026-12-09T17:35:16Z",
-   "avp": 106.9
+   "avp": 106.7
   },
   {
    "id": "tNoDu_PEAn4",
@@ -1746,15 +1777,6 @@
    "comments": 0,
    "published": "2026-12-02T13:39:18Z",
    "avp": 26.5
-  },
-  {
-   "id": "lcZs47MoJ9Y",
-   "title": "Is the Sun Really Yellow?",
-   "views": 1253,
-   "likes": 13,
-   "comments": 0,
-   "published": "2026-12-01T16:00:36Z",
-   "avp": 78.1
   }
  ]
 }
