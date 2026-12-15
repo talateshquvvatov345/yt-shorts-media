@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-14T14:10:15Z",
+ "generated_at": "2026-12-15T13:58:21Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
-  "subs": 105,
-  "views": 126771,
-  "videos": 153
+  "subs": 106,
+  "views": 128023,
+  "videos": 155
  },
  "queue": [
   {
@@ -110,7 +110,7 @@
    "size_mb": 1.9,
    "privacy": "public",
    "views": 1273,
-   "avp": 41.6
+   "avp": 49.7
   },
   {
    "id": "coldwater",
@@ -261,7 +261,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 367,
-   "avp": 44.5
+   "avp": 64.5
   },
   {
    "id": "breath",
@@ -312,7 +312,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 1396,
-   "avp": 109.8
+   "avp": 80.1
   },
   {
    "id": "knuckles",
@@ -363,7 +363,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 1240,
-   "avp": 83.6
+   "avp": 134.5
   },
   {
    "id": "space",
@@ -415,7 +415,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 218,
-   "avp": 77.2
+   "avp": 67.4
   },
   {
    "id": "sugar",
@@ -913,7 +913,7 @@
    "claim": "The lemming 'mass suicide' scene in White Wilderness (1958, Oscar for Best Documentary Feature 1959) was staged near the Bow River, Alberta (CBC investigation); lemmings are not native there; real lemmings migrate and can drown crossing water, not suicide.",
    "size_mb": 1.6,
    "privacy": "public",
-   "views": 313,
+   "views": 316,
    "avp": 62.2
   },
   {
@@ -1341,8 +1341,8 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1260,
-   "avp": 107.0
+   "views": 1262,
+   "avp": 106.9
   },
   {
    "id": "bagenholm-ice-v4",
@@ -1368,7 +1368,7 @@
    "notes": "",
    "privacy": "public",
    "views": 240,
-   "avp": 55.4
+   "avp": 56.6
   },
   {
    "id": "polar-bear-black",
@@ -1417,8 +1417,8 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1328,
-   "avp": null
+   "views": 1330,
+   "avp": 58.8
   },
   {
    "id": "sky-violet",
@@ -1441,7 +1441,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1073,
+   "views": 1199,
    "avp": null
   },
   {
@@ -1449,7 +1449,7 @@
    "title": "Does Alcohol Really Warm You Up?",
    "type": "MYTH",
    "topic": "alcohol-warms",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-14T16:00:00.000Z",
    "video_id": "sSmtcyUqToY",
    "description": "Alcohol makes you feel warm in the cold, but it lowers your core temperature.\n\nSources: https://www.sciencedirect.com/science/article/abs/pii/S0741832905001503, https://pmc.ncbi.nlm.nih.gov/articles/PMC11391823/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
@@ -1463,8 +1463,8 @@
    ],
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 1250,
    "avp": null
   },
   {
@@ -1521,9 +1521,9 @@
    "title": "Sharks or Trees: Which Came First?",
    "type": "WHICH FIRST",
    "topic": "sharks-trees",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-17T16:00:00.000Z",
+   "video_id": "i9iXVryKYkA",
    "description": "The earliest shark relatives (scales) date to about 450 million years ago; the first true trees to about 385 million years ago.\n\nSources: https://en.wikipedia.org/wiki/Archaeopteris, https://iere.org/are-sharks-actually-older-than-trees/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "are sharks older than trees",
@@ -1535,7 +1535,10 @@
     "science shorts"
    ],
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "stomach-acid",
@@ -1646,10 +1649,28 @@
  ],
  "recent": [
   {
+   "id": "qn-BfPsfNGU",
+   "title": "What Happens If You Don't Eat for a Year? (Day by Day)",
+   "views": 5,
+   "likes": 0,
+   "comments": 1,
+   "published": "2026-12-15T02:06:23Z",
+   "avp": null
+  },
+  {
+   "id": "sSmtcyUqToY",
+   "title": "Alcohol Makes You Feel Warm. So Why Does Your Core Get Colder?",
+   "views": 1250,
+   "likes": 18,
+   "comments": 0,
+   "published": "2026-12-14T16:00:23Z",
+   "avp": null
+  },
+  {
    "id": "VVGTPyZu3zA",
    "title": "Violet Scatters More. So Why Isn't the Sky Purple?",
-   "views": 1073,
-   "likes": 11,
+   "views": 1199,
+   "likes": 13,
    "comments": 2,
    "published": "2026-12-13T16:00:31Z",
    "avp": null
@@ -1657,11 +1678,11 @@
   {
    "id": "tG3g_f8ao6c",
    "title": "He Stopped From 632 MPH in 1.4 Seconds. How?",
-   "views": 1328,
+   "views": 1330,
    "likes": 13,
    "comments": 0,
    "published": "2026-12-12T16:00:21Z",
-   "avp": null
+   "avp": 58.8
   },
   {
    "id": "2mf7d5SJvqQ",
@@ -1679,16 +1700,16 @@
    "likes": 1,
    "comments": 0,
    "published": "2026-12-10T16:00:16Z",
-   "avp": 55.4
+   "avp": 56.6
   },
   {
    "id": "WG3Aerc8h-0",
    "title": "Chili Burns Your Mouth. So Why Is It Not Hot?",
-   "views": 1260,
+   "views": 1262,
    "likes": 20,
    "comments": 0,
    "published": "2026-12-09T17:35:16Z",
-   "avp": 107.0
+   "avp": 106.9
   },
   {
    "id": "tNoDu_PEAn4",
@@ -1734,24 +1755,6 @@
    "comments": 0,
    "published": "2026-12-01T16:00:36Z",
    "avp": 78.1
-  },
-  {
-   "id": "_9v1EzyuXhg",
-   "title": "Can You Survive Being Buried in an Avalanche?",
-   "views": 421,
-   "likes": 3,
-   "comments": 0,
-   "published": "2026-11-30T16:00:30Z",
-   "avp": 45.5
-  },
-  {
-   "id": "ScCUzxl6hvM",
-   "title": "Does Shaving Make Hair Grow Back Thicker?",
-   "views": 766,
-   "likes": 5,
-   "comments": 0,
-   "published": "2026-11-29T16:00:21Z",
-   "avp": 49.7
   }
  ]
 }
