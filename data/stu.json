@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-16T01:36:56Z",
+ "generated_at": "2026-12-16T08:36:35Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 108,
-  "views": 128201,
+  "views": 129040,
   "videos": 157
  },
  "queue": [
@@ -1065,7 +1065,7 @@
    "claim": "Jacques Piccard and Don Walsh reached the bottom of the Challenger Deep in the bathyscaphe Trieste on 23 Jan 1960 (10,911 m; original figure 10,916 m); descent 4 h 47 min, ~20 minutes on the bottom (planned 30), ascent 3 h 15 min; an outer window pane cracked during the descent.",
    "size_mb": 1.3,
    "privacy": "public",
-   "views": 293,
+   "views": 294,
    "avp": 45.2
   },
   {
@@ -1114,7 +1114,7 @@
    "claim": "Mildred Trotter, 'Hair growth and shaving', Anatomical Record 1928: shaving had no effect on the color, texture or growth of the hair (4 men); a 1970 J Invest Dermatol study (5 men, one leg shaved) agreed. It feels thicker because stubble is cut blunt and the shaft tapers.",
    "size_mb": 1.4,
    "privacy": "public",
-   "views": 766,
+   "views": 767,
    "avp": 49.7
   },
   {
@@ -1165,7 +1165,7 @@
    "claim": "Swiss avalanche data (Brugger/Falk; 2016 Procter et al. Austria+Switzerland): survival ~90-93% up to 15 min burial, dropping steeply to ~25-30% at 35 min, then levels off; burial depth and an air pocket matter.",
    "size_mb": 2.0,
    "privacy": "public",
-   "views": 421,
+   "views": 422,
    "avp": 45.5
   },
   {
@@ -1216,7 +1216,7 @@
    "claim": "Seen from space with no atmosphere (ISS, Apollo) the Sun is white; the atmosphere scatters blue light, shifting direct sunlight toward yellow, more at sunrise/sunset. 'Yellow dwarf' is a stellar class label (G2V), not a color claim.",
    "size_mb": 1.6,
    "privacy": "public",
-   "views": 1253,
+   "views": 1254,
    "avp": 78.1
   },
   {
@@ -1266,7 +1266,7 @@
    "claim": "Mayo Clinic: gum can't be digested but it doesn't stay in the stomach; it moves through the digestive system and leaves in stool, typically within days (estimates vary 1-5 days); the 7-year story is folklore.",
    "size_mb": 1.4,
    "privacy": "public",
-   "views": 770,
+   "views": 771,
    "avp": 60.0
   },
   {
@@ -1316,7 +1316,7 @@
    "claim": "Zanotto 1998 (American Journal of Physics): for medieval glass to sag visibly would take longer than the age of the universe; uneven panes come from crown-glass spinning (thicker at the rim); many old panes are thicker at top or sides.",
    "size_mb": 1.5,
    "privacy": "public",
-   "views": 612,
+   "views": 613,
    "avp": 44.4
   },
   {
@@ -1341,7 +1341,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1262,
+   "views": 1266,
    "avp": 106.7
   },
   {
@@ -1367,7 +1367,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 240,
+   "views": 242,
    "avp": 56.6
   },
   {
@@ -1391,7 +1391,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1247,
+   "views": 1248,
    "avp": 52.7
   },
   {
@@ -1417,7 +1417,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1331,
+   "views": 1332,
    "avp": 58.8
   },
   {
@@ -1441,7 +1441,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1201,
+   "views": 1202,
    "avp": 71.8
   },
   {
@@ -1464,7 +1464,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1262,
+   "views": 1276,
    "avp": null
   },
   {
@@ -1489,7 +1489,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1121,
+   "views": 1136,
    "avp": null
   },
   {
@@ -1562,28 +1562,99 @@
    "approved_note": "2026-12-16 v4: qat'iy virality 84.3 (v2 qat'iy qayta baho 79.7); yangi matn (AI-klishelar olib tashlandi), S6 'could never' (can't -> CAN ASR xavfi), 199 wpm; ovoz: foydalanuvchi 'tanlovni o'zing qil' -> Whisper to'liq mos + ball + sekin temp S0=8 S1=3 S2=8 S3=2 S4=6 S5=6 S6=7; gate PASS, QA 16/16, kontakt-varaq ko'rildi; 2026-12-16 foydalanuvchi: 05:17 (UZT) da Public qilinsin -> slot_at 00:17 UTC",
    "notes": "",
    "privacy": "public",
-   "views": 673,
+   "views": 1132,
    "avp": null
   },
   {
-   "id": "stomach-acid",
-   "title": "Your Stomach Digests Meat. Why Not Itself?",
+   "id": "kittinger-boil-v5",
+   "title": "Why Didn't His Hand Boil 19 Miles Up?",
+   "type": "SURVIVAL",
+   "topic": "kittinger-glove",
+   "status": "scheduled",
+   "publish_at": "2026-12-18T16:00:00.000Z",
+   "video_id": "98MCqmeRUGI",
+   "description": "In 1960 Joe Kittinger rode a balloon to about 102,800 feet (19.5 miles). On the way up, the pressure seal on his right glove failed, and he kept quiet so the jump would not be called off. Above the Armstrong limit (about 18-19 km), water boils at body temperature. His hand swelled to about twice its size. Guess in the comments how long it took to heal.\n\nSources: https://en.wikipedia.org/wiki/Project_Excelsior, https://en.wikipedia.org/wiki/Armstrong_limit, https://en.wikipedia.org/wiki/Ebullism, https://www.thisdayinaviation.com/16-august-1960/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "joe kittinger",
+    "excelsior",
+    "highest skydive",
+    "edge of space jump",
+    "pressure suit",
+    "stratosphere",
+    "survival test",
+    "stu tests",
+    "science shorts",
+    "ebullism",
+    "armstrong limit"
+   ],
+   "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
+  },
+  {
+   "id": "everest-races-v5",
+   "title": "Everest Is the Highest Mountain. 2 Others Beat It.",
    "type": "MYTH",
-   "topic": "stomach-acid",
+   "topic": "everest-tallest",
    "status": "ready",
    "publish_at": null,
    "video_id": null,
-   "description": "Stomach acid (about pH 2) digests meat, yet the stomach wall - also meat - survives because of a mucus-bicarbonate barrier and fast cell renewal.\n\nSources: https://biologyinsights.com/what-is-the-function-of-the-stomach-in-digestion/, https://sciencewatch.blog/how-often-stomach-lining-replaces-itself\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "description": "Everest is the highest mountain above sea level, at about 8.8 km. Measured from base to top, Mauna Kea in Hawaii is over 10 km. Measured from the center of the Earth, a third mountain wins, because Earth bulges at the equator. Guess which one in the comments.\n\nSources: https://oceanservice.noaa.gov/facts/highestpoint.html, https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth, https://en.wikipedia.org/wiki/Chimborazo\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
-    "why doesn't your stomach digest itself",
-    "stomach acid",
-    "stomach lining",
-    "how strong is stomach acid",
+    "is everest the tallest mountain",
+    "tallest mountain in the world",
+    "myth test",
+    "mountain facts",
+    "stu tests",
+    "science shorts",
+    "mauna kea",
+    "chimborazo"
+   ],
+   "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
+   "notes": ""
+  },
+  {
+   "id": "venus-west-v5",
+   "title": "On Venus, the Sun Rises in the West. Why?",
+   "type": "WHAT IF",
+   "topic": "venus-day",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Venus takes about 243 Earth days to spin once but only about 225 Earth days to orbit the Sun, and it spins backwards compared with most planets, so on Venus the Sun rises in the west (NASA). Guess in the comments how long it is from one sunrise to the next.\n\nSources: https://science.nasa.gov/venus/venus-facts/, https://spaceplace.nasa.gov/all-about-venus/en/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "venus day",
+    "how long is a day on venus",
+    "venus spins backwards",
+    "what if",
+    "stu tests",
+    "science shorts",
+    "sun rises in the west"
+   ],
+   "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
+   "notes": ""
+  },
+  {
+   "id": "flamingo-pellets-v5",
+   "title": "Zoo Flamingos Eat Dry Pellets. Why Are They Pink?",
+   "type": "MYTH",
+   "topic": "flamingo-gray",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Wild flamingos get their pink from carotenoid pigments in algae and tiny shrimp. New feathers grow in pale without them. So what keeps zoo flamingos pink on dry pellets? Guess in the comments, then check the label.\n\nSources: https://en.wikipedia.org/wiki/Flamingo, https://mazuri.com/products/mazuri-flamingo-complete-diet, https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfCFR/CFRSearch.cfm?fr=73.75\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "why are flamingos pink",
+    "flamingo color",
     "myth test",
     "stu tests",
-    "science shorts"
+    "science shorts",
+    "zoo flamingo",
+    "canthaxanthin"
    ],
-   "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
+   "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": ""
   }
  ],
@@ -1591,8 +1662,8 @@
   {
    "id": "XUkdxhWCnbo",
    "title": "Why Couldn't This Whale Swallow a Diver?",
-   "views": 673,
-   "likes": 10,
+   "views": 1132,
+   "likes": 11,
    "comments": 0,
    "published": "2026-12-15T23:22:47Z",
    "avp": null
@@ -1600,7 +1671,7 @@
   {
    "id": "3_g1bjsp6uA",
    "title": "You Shrink Every Day. Then You Grow Back.",
-   "views": 1121,
+   "views": 1136,
    "likes": 14,
    "comments": 0,
    "published": "2026-12-15T16:00:07Z",
@@ -1609,7 +1680,7 @@
   {
    "id": "qn-BfPsfNGU",
    "title": "What Happens If You Don't Eat for a Year? (Day by Day)",
-   "views": 6,
+   "views": 9,
    "likes": 0,
    "comments": 1,
    "published": "2026-12-15T02:06:23Z",
@@ -1618,7 +1689,7 @@
   {
    "id": "sSmtcyUqToY",
    "title": "Alcohol Makes You Feel Warm. So Why Does Your Core Get Colder?",
-   "views": 1262,
+   "views": 1276,
    "likes": 18,
    "comments": 0,
    "published": "2026-12-14T16:00:23Z",
@@ -1627,7 +1698,7 @@
   {
    "id": "VVGTPyZu3zA",
    "title": "Violet Scatters More. So Why Isn't the Sky Purple?",
-   "views": 1201,
+   "views": 1202,
    "likes": 13,
    "comments": 2,
    "published": "2026-12-13T16:00:31Z",
@@ -1636,7 +1707,7 @@
   {
    "id": "tG3g_f8ao6c",
    "title": "He Stopped From 632 MPH in 1.4 Seconds. How?",
-   "views": 1331,
+   "views": 1332,
    "likes": 13,
    "comments": 0,
    "published": "2026-12-12T16:00:21Z",
@@ -1645,7 +1716,7 @@
   {
    "id": "2mf7d5SJvqQ",
    "title": "Polar Bears Aren't White. Why Do They Look White?",
-   "views": 1247,
+   "views": 1248,
    "likes": 8,
    "comments": 0,
    "published": "2026-12-11T16:00:19Z",
@@ -1654,7 +1725,7 @@
   {
    "id": "e7aFWFRXoGI",
    "title": "80 Minutes Under Ice, and She Lived. How?",
-   "views": 240,
+   "views": 242,
    "likes": 1,
    "comments": 0,
    "published": "2026-12-10T16:00:16Z",
@@ -1663,7 +1734,7 @@
   {
    "id": "WG3Aerc8h-0",
    "title": "Chili Burns Your Mouth. So Why Is It Not Hot?",
-   "views": 1262,
+   "views": 1266,
    "likes": 20,
    "comments": 0,
    "published": "2026-12-09T17:35:16Z",
@@ -1681,7 +1752,7 @@
   {
    "id": "s3rQ9J6UGBo",
    "title": "Is Glass a Slow-Flowing Liquid?",
-   "views": 612,
+   "views": 613,
    "likes": 3,
    "comments": 0,
    "published": "2026-12-03T16:00:35Z",
@@ -1690,7 +1761,7 @@
   {
    "id": "cscC4fyJDRI",
    "title": "Does Swallowed Gum Really Stay 7 Years?",
-   "views": 770,
+   "views": 771,
    "likes": 5,
    "comments": 0,
    "published": "2026-12-02T16:00:04Z",
