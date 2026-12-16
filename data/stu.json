@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-15T23:22:01Z",
+ "generated_at": "2026-12-16T01:36:56Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
-  "subs": 107,
+  "subs": 108,
   "views": 128201,
-  "videos": 156
+  "videos": 157
  },
  "queue": [
   {
@@ -110,7 +110,7 @@
    "size_mb": 1.9,
    "privacy": "public",
    "views": 1273,
-   "avp": 49.7
+   "avp": 43.2
   },
   {
    "id": "coldwater",
@@ -312,7 +312,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 1396,
-   "avp": 80.1
+   "avp": 84.2
   },
   {
    "id": "knuckles",
@@ -363,7 +363,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 1240,
-   "avp": 134.5
+   "avp": 66.7
   },
   {
    "id": "space",
@@ -415,7 +415,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 218,
-   "avp": 67.4
+   "avp": 88.2
   },
   {
    "id": "sugar",
@@ -465,7 +465,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 307,
-   "avp": 70.2
+   "avp": 75.7
   },
   {
    "id": "quicksand",
@@ -1464,7 +1464,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1261,
+   "views": 1262,
    "avp": null
   },
   {
@@ -1489,7 +1489,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 806,
+   "views": 1121,
    "avp": null
   },
   {
@@ -1545,7 +1545,7 @@
    "title": "Why Couldn't This Whale Swallow a Diver?",
    "type": "SURVIVAL",
    "topic": "whale-packard",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-16T00:17:00.000Z",
    "video_id": "XUkdxhWCnbo",
    "description": "A real diver ended up inside a humpback whale's mouth. Here's why it couldn't swallow him. Your guess: A, B or C?\n\nJune 11, 2021, off Provincetown, Cape Cod: lobster diver Michael Packard, 56, was engulfed from behind by a feeding humpback whale. Everything went black; he first thought it was a great white, then felt around and found no teeth. His breathing gear was still in, so he could breathe, and he thought of his sons. After roughly 30-40 seconds (his estimate) the whale surfaced, shook its head and spat him out. He was badly bruised but survived.\n\nWhy it couldn't swallow him: humpbacks are filter feeders. The mouth is enormous, but the throat is narrow, roughly grapefruit-sized by common estimates (published figures vary). Whale researcher Jooke Robbins called it a rare accident, most likely a young whale lunging at a school of sand lance.\n\nSources: https://www.smithsonianmag.com/smart-news/cape-cod-lobster-diver-was-swallowed-whale-and-then-spat-back-out-180977998/, https://www.wcvb.com/article/cape-cod-massachusetts-lobster-diver-swallowed-humpback-whale/36702770, https://www.npr.org/2021/06/12/1005918788/humpback-whale-swallowed-lobster-diver-cape-cod-michael-packard\n\n#shorts #whale #survival\n\nNew test every week on Stu Tests.",
@@ -1561,8 +1561,8 @@
    ],
    "approved_note": "2026-12-16 v4: qat'iy virality 84.3 (v2 qat'iy qayta baho 79.7); yangi matn (AI-klishelar olib tashlandi), S6 'could never' (can't -> CAN ASR xavfi), 199 wpm; ovoz: foydalanuvchi 'tanlovni o'zing qil' -> Whisper to'liq mos + ball + sekin temp S0=8 S1=3 S2=8 S3=2 S4=6 S5=6 S6=7; gate PASS, QA 16/16, kontakt-varaq ko'rildi; 2026-12-16 foydalanuvchi: 05:17 (UZT) da Public qilinsin -> slot_at 00:17 UTC",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 673,
    "avp": null
   },
   {
@@ -1585,99 +1585,23 @@
    ],
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": ""
-  },
-  {
-   "id": "venus-day",
-   "title": "On Venus, a Day Is Longer Than a Year",
-   "type": "WHAT IF",
-   "topic": "venus-day",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
-   "description": "Venus takes about 243 Earth days to spin once but only about 225 Earth days to orbit the Sun (NASA).\n\nSources: https://spaceplace.nasa.gov/all-about-venus/en/, https://science.nasa.gov/venus/venus-facts/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
-   "tags": [
-    "day on venus longer than year",
-    "venus day",
-    "how long is a day on venus",
-    "venus spins backwards",
-    "what if",
-    "stu tests",
-    "science shorts"
-   ],
-   "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
-   "notes": ""
-  },
-  {
-   "id": "flamingo-gray",
-   "title": "Flamingos Hatch Gray. So What Turns Them Pink?",
-   "type": "MYTH",
-   "topic": "flamingo-gray",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
-   "description": "Flamingo chicks hatch gray or white; the pink comes later, from carotenoid pigments in their food.\n\nSources: https://en.wikipedia.org/wiki/American_flamingo, https://en.wikipedia.org/wiki/Chilean_flamingo\n\n#shorts #science\n\nNew test every week on Stu Tests.",
-   "tags": [
-    "why are flamingos pink",
-    "baby flamingo",
-    "flamingo color",
-    "flamingos born gray",
-    "myth test",
-    "stu tests",
-    "science shorts"
-   ],
-   "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
-   "notes": ""
-  },
-  {
-   "id": "everest-tallest-v4",
-   "title": "Is Mount Everest Really the Tallest Mountain?",
-   "type": "MYTH",
-   "topic": "everest-tallest",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
-   "description": "Everest is the highest mountain above sea level, but two other mountains beat it by other measures.\n\nSources: https://oceanservice.noaa.gov/facts/highestpoint.html, https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth\n\n#shorts #science\n\nNew test every week on Stu Tests.",
-   "tags": [
-    "is everest the tallest mountain",
-    "tallest mountain in the world",
-    "myth test",
-    "mountain facts",
-    "stu tests",
-    "science shorts"
-   ],
-   "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
-   "notes": ""
-  },
-  {
-   "id": "kittinger-glove-v4",
-   "title": "His Glove Failed 19 Miles Up. He Jumped Anyway.",
-   "type": "SURVIVAL",
-   "topic": "kittinger-glove",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
-   "description": "In 1960 Joe Kittinger's right glove lost pressure on the way to 102,800 feet. His hand swelled to about twice its size. He jumped anyway.\n\nSources: https://en.wikipedia.org/wiki/Project_Excelsior, https://stratocat.com.ar/artics/excelsior-e.htm\n\n#shorts #science\n\nNew test every week on Stu Tests.",
-   "tags": [
-    "joe kittinger",
-    "excelsior",
-    "highest skydive",
-    "edge of space jump",
-    "pressure suit",
-    "stratosphere",
-    "survival test",
-    "stu tests",
-    "science shorts"
-   ],
-   "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
-   "notes": ""
   }
  ],
  "recent": [
   {
+   "id": "XUkdxhWCnbo",
+   "title": "Why Couldn't This Whale Swallow a Diver?",
+   "views": 673,
+   "likes": 10,
+   "comments": 0,
+   "published": "2026-12-15T23:22:47Z",
+   "avp": null
+  },
+  {
    "id": "3_g1bjsp6uA",
    "title": "You Shrink Every Day. Then You Grow Back.",
-   "views": 806,
-   "likes": 16,
+   "views": 1121,
+   "likes": 14,
    "comments": 0,
    "published": "2026-12-15T16:00:07Z",
    "avp": null
@@ -1694,7 +1618,7 @@
   {
    "id": "sSmtcyUqToY",
    "title": "Alcohol Makes You Feel Warm. So Why Does Your Core Get Colder?",
-   "views": 1261,
+   "views": 1262,
    "likes": 18,
    "comments": 0,
    "published": "2026-12-14T16:00:23Z",
@@ -1771,15 +1695,6 @@
    "comments": 0,
    "published": "2026-12-02T16:00:04Z",
    "avp": 60.0
-  },
-  {
-   "id": "T_MfRDBGuwA",
-   "title": "What Happens If You Don't Sleep for 11 Days?",
-   "views": 26,
-   "likes": 0,
-   "comments": 0,
-   "published": "2026-12-02T13:39:18Z",
-   "avp": 26.5
   }
  ]
 }
