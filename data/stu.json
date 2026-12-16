@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16T08:36:35Z",
+ "generated_at": "2026-12-16T21:05:35Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 108,
-  "views": 129040,
-  "videos": 157
+  "views": 130533,
+  "videos": 158
  },
  "queue": [
   {
@@ -362,7 +362,7 @@
    "claim": "Donald Unger (California physician) cracked the left-hand knuckles at least twice a day for 60+ years, never the right; X-rays showed no difference and no arthritis. Letter in Arthritis & Rheumatism 1998 (50-year report); 2009 Ig Nobel Prize in Medicine (>60 years). Larger studies also find no link.",
    "size_mb": 1.4,
    "privacy": "public",
-   "views": 1240,
+   "views": 1241,
    "avp": 66.7
   },
   {
@@ -914,7 +914,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 316,
-   "avp": 62.2
+   "avp": 61.8
   },
   {
    "id": "polyakov-437",
@@ -1341,8 +1341,8 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1266,
-   "avp": 106.7
+   "views": 1267,
+   "avp": 106.6
   },
   {
    "id": "bagenholm-ice-v4",
@@ -1441,8 +1441,8 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1202,
-   "avp": 71.8
+   "views": 1203,
+   "avp": 70.8
   },
   {
    "id": "alcohol-warms-v4",
@@ -1464,8 +1464,8 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1276,
-   "avp": null
+   "views": 1288,
+   "avp": 55.6
   },
   {
    "id": "taller-morning",
@@ -1489,7 +1489,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1136,
+   "views": 1143,
    "avp": null
   },
   {
@@ -1497,7 +1497,7 @@
    "title": "Bananas Are Radioactive. Why Is Eating One Safe?",
    "type": "MYTH",
    "topic": "banana-radioactive",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-16T16:00:00.000Z",
    "video_id": "Ql_Y9vet85I",
    "description": "Bananas contain potassium-40, a naturally radioactive isotope, but eating them adds essentially no lasting dose.\n\nSources: https://en.wikipedia.org/wiki/Banana_equivalent_dose, https://biologyinsights.com/how-many-bananas-do-you-need-to-eat-to-die-of-radiation/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
@@ -1512,8 +1512,8 @@
    ],
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 1006,
    "avp": null
   },
   {
@@ -1562,7 +1562,7 @@
    "approved_note": "2026-12-16 v4: qat'iy virality 84.3 (v2 qat'iy qayta baho 79.7); yangi matn (AI-klishelar olib tashlandi), S6 'could never' (can't -> CAN ASR xavfi), 199 wpm; ovoz: foydalanuvchi 'tanlovni o'zing qil' -> Whisper to'liq mos + ball + sekin temp S0=8 S1=3 S2=8 S3=2 S4=6 S5=6 S6=7; gate PASS, QA 16/16, kontakt-varaq ko'rildi; 2026-12-16 foydalanuvchi: 05:17 (UZT) da Public qilinsin -> slot_at 00:17 UTC",
    "notes": "",
    "privacy": "public",
-   "views": 1132,
+   "views": 1142,
    "avp": null
   },
   {
@@ -1598,9 +1598,9 @@
    "title": "Everest Is the Highest Mountain. 2 Others Beat It.",
    "type": "MYTH",
    "topic": "everest-tallest",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-19T16:00:00.000Z",
+   "video_id": "z-XtkXGTiM4",
    "description": "Everest is the highest mountain above sea level, at about 8.8 km. Measured from base to top, Mauna Kea in Hawaii is over 10 km. Measured from the center of the Earth, a third mountain wins, because Earth bulges at the equator. Guess which one in the comments.\n\nSources: https://oceanservice.noaa.gov/facts/highestpoint.html, https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth, https://en.wikipedia.org/wiki/Chimborazo\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "is everest the tallest mountain",
@@ -1613,7 +1613,10 @@
     "chimborazo"
    ],
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "venus-west-v5",
@@ -1660,9 +1663,18 @@
  ],
  "recent": [
   {
+   "id": "Ql_Y9vet85I",
+   "title": "Bananas Are Radioactive. Why Is Eating One Safe?",
+   "views": 1006,
+   "likes": 5,
+   "comments": 1,
+   "published": "2026-12-16T16:00:10Z",
+   "avp": null
+  },
+  {
    "id": "XUkdxhWCnbo",
    "title": "Why Couldn't This Whale Swallow a Diver?",
-   "views": 1132,
+   "views": 1142,
    "likes": 11,
    "comments": 0,
    "published": "2026-12-15T23:22:47Z",
@@ -1671,7 +1683,7 @@
   {
    "id": "3_g1bjsp6uA",
    "title": "You Shrink Every Day. Then You Grow Back.",
-   "views": 1136,
+   "views": 1143,
    "likes": 14,
    "comments": 0,
    "published": "2026-12-15T16:00:07Z",
@@ -1680,29 +1692,29 @@
   {
    "id": "qn-BfPsfNGU",
    "title": "What Happens If You Don't Eat for a Year? (Day by Day)",
-   "views": 9,
+   "views": 10,
    "likes": 0,
    "comments": 1,
    "published": "2026-12-15T02:06:23Z",
-   "avp": null
+   "avp": 49.3
   },
   {
    "id": "sSmtcyUqToY",
    "title": "Alcohol Makes You Feel Warm. So Why Does Your Core Get Colder?",
-   "views": 1276,
+   "views": 1288,
    "likes": 18,
    "comments": 0,
    "published": "2026-12-14T16:00:23Z",
-   "avp": null
+   "avp": 55.6
   },
   {
    "id": "VVGTPyZu3zA",
    "title": "Violet Scatters More. So Why Isn't the Sky Purple?",
-   "views": 1202,
+   "views": 1203,
    "likes": 13,
    "comments": 2,
    "published": "2026-12-13T16:00:31Z",
-   "avp": 71.8
+   "avp": 70.8
   },
   {
    "id": "tG3g_f8ao6c",
@@ -1734,11 +1746,11 @@
   {
    "id": "WG3Aerc8h-0",
    "title": "Chili Burns Your Mouth. So Why Is It Not Hot?",
-   "views": 1266,
+   "views": 1267,
    "likes": 20,
    "comments": 0,
    "published": "2026-12-09T17:35:16Z",
-   "avp": 106.7
+   "avp": 106.6
   },
   {
    "id": "tNoDu_PEAn4",
@@ -1757,15 +1769,6 @@
    "comments": 0,
    "published": "2026-12-03T16:00:35Z",
    "avp": 44.4
-  },
-  {
-   "id": "cscC4fyJDRI",
-   "title": "Does Swallowed Gum Really Stay 7 Years?",
-   "views": 771,
-   "likes": 5,
-   "comments": 0,
-   "published": "2026-12-02T16:00:04Z",
-   "avp": 60.0
   }
  ]
 }
