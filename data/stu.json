@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-16T21:05:35Z",
+ "generated_at": "2026-12-17T05:54:53Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 108,
-  "views": 130533,
+  "views": 131595,
   "videos": 158
  },
  "queue": [
@@ -110,7 +110,7 @@
    "size_mb": 1.9,
    "privacy": "public",
    "views": 1273,
-   "avp": 43.2
+   "avp": 25.5
   },
   {
    "id": "coldwater",
@@ -312,7 +312,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 1396,
-   "avp": 84.2
+   "avp": 93.2
   },
   {
    "id": "knuckles",
@@ -415,7 +415,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 218,
-   "avp": 88.2
+   "avp": 106.5
   },
   {
    "id": "sugar",
@@ -465,7 +465,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 307,
-   "avp": 75.7
+   "avp": 61.3
   },
   {
    "id": "quicksand",
@@ -516,7 +516,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 527,
-   "avp": 49.7
+   "avp": 65.3
   },
   {
    "id": "vulovic",
@@ -1417,7 +1417,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1332,
+   "views": 1334,
    "avp": 58.8
   },
   {
@@ -1464,7 +1464,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1288,
+   "views": 1290,
    "avp": 55.6
   },
   {
@@ -1489,7 +1489,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1143,
+   "views": 1147,
    "avp": null
   },
   {
@@ -1513,7 +1513,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1006,
+   "views": 1050,
    "avp": null
   },
   {
@@ -1562,7 +1562,7 @@
    "approved_note": "2026-12-16 v4: qat'iy virality 84.3 (v2 qat'iy qayta baho 79.7); yangi matn (AI-klishelar olib tashlandi), S6 'could never' (can't -> CAN ASR xavfi), 199 wpm; ovoz: foydalanuvchi 'tanlovni o'zing qil' -> Whisper to'liq mos + ball + sekin temp S0=8 S1=3 S2=8 S3=2 S4=6 S5=6 S6=7; gate PASS, QA 16/16, kontakt-varaq ko'rildi; 2026-12-16 foydalanuvchi: 05:17 (UZT) da Public qilinsin -> slot_at 00:17 UTC",
    "notes": "",
    "privacy": "public",
-   "views": 1142,
+   "views": 1146,
    "avp": null
   },
   {
@@ -1665,7 +1665,7 @@
   {
    "id": "Ql_Y9vet85I",
    "title": "Bananas Are Radioactive. Why Is Eating One Safe?",
-   "views": 1006,
+   "views": 1050,
    "likes": 5,
    "comments": 1,
    "published": "2026-12-16T16:00:10Z",
@@ -1674,7 +1674,7 @@
   {
    "id": "XUkdxhWCnbo",
    "title": "Why Couldn't This Whale Swallow a Diver?",
-   "views": 1142,
+   "views": 1146,
    "likes": 11,
    "comments": 0,
    "published": "2026-12-15T23:22:47Z",
@@ -1683,8 +1683,8 @@
   {
    "id": "3_g1bjsp6uA",
    "title": "You Shrink Every Day. Then You Grow Back.",
-   "views": 1143,
-   "likes": 14,
+   "views": 1147,
+   "likes": 15,
    "comments": 0,
    "published": "2026-12-15T16:00:07Z",
    "avp": null
@@ -1701,7 +1701,7 @@
   {
    "id": "sSmtcyUqToY",
    "title": "Alcohol Makes You Feel Warm. So Why Does Your Core Get Colder?",
-   "views": 1288,
+   "views": 1290,
    "likes": 18,
    "comments": 0,
    "published": "2026-12-14T16:00:23Z",
@@ -1719,7 +1719,7 @@
   {
    "id": "tG3g_f8ao6c",
    "title": "He Stopped From 632 MPH in 1.4 Seconds. How?",
-   "views": 1332,
+   "views": 1334,
    "likes": 13,
    "comments": 0,
    "published": "2026-12-12T16:00:21Z",
