@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-17T13:09:05Z",
+ "generated_at": "2026-12-17T22:07:36Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 108,
-  "views": 131595,
-  "videos": 158
+  "views": 132095,
+  "videos": 161
  },
  "queue": [
   {
@@ -1317,7 +1317,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 613,
-   "avp": 44.4
+   "avp": 44.2
   },
   {
    "id": "chili-thermometer",
@@ -1418,7 +1418,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1337,
-   "avp": 58.8
+   "avp": 58.6
   },
   {
    "id": "sky-violet",
@@ -1442,7 +1442,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1203,
-   "avp": 70.8
+   "avp": 70.9
   },
   {
    "id": "alcohol-warms-v4",
@@ -1465,7 +1465,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1290,
-   "avp": 55.6
+   "avp": 56.2
   },
   {
    "id": "taller-morning",
@@ -1489,8 +1489,8 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1372,
-   "avp": null
+   "views": 1381,
+   "avp": 62.1
   },
   {
    "id": "banana-radioactive",
@@ -1513,7 +1513,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1065,
+   "views": 1071,
    "avp": null
   },
   {
@@ -1521,7 +1521,7 @@
    "title": "Sharks or Trees: Which Came First?",
    "type": "WHICH FIRST",
    "topic": "sharks-trees",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-17T16:00:00.000Z",
    "video_id": "i9iXVryKYkA",
    "description": "The earliest shark relatives (scales) date to about 450 million years ago; the first true trees to about 385 million years ago.\n\nSources: https://en.wikipedia.org/wiki/Archaeopteris, https://iere.org/are-sharks-actually-older-than-trees/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
@@ -1536,8 +1536,8 @@
    ],
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 993,
    "avp": null
   },
   {
@@ -1562,8 +1562,8 @@
    "approved_note": "2026-12-16 v4: qat'iy virality 84.3 (v2 qat'iy qayta baho 79.7); yangi matn (AI-klishelar olib tashlandi), S6 'could never' (can't -> CAN ASR xavfi), 199 wpm; ovoz: foydalanuvchi 'tanlovni o'zing qil' -> Whisper to'liq mos + ball + sekin temp S0=8 S1=3 S2=8 S3=2 S4=6 S5=6 S6=7; gate PASS, QA 16/16, kontakt-varaq ko'rildi; 2026-12-16 foydalanuvchi: 05:17 (UZT) da Public qilinsin -> slot_at 00:17 UTC",
    "notes": "",
    "privacy": "public",
-   "views": 1367,
-   "avp": null
+   "views": 1374,
+   "avp": 58.0
   },
   {
    "id": "kittinger-boil-v5",
@@ -1623,9 +1623,9 @@
    "title": "On Venus, the Sun Rises in the West. Why?",
    "type": "WHAT IF",
    "topic": "venus-day",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-20T16:00:00.000Z",
+   "video_id": "UyJsryXQ0mU",
    "description": "Venus takes about 243 Earth days to spin once but only about 225 Earth days to orbit the Sun, and it spins backwards compared with most planets, so on Venus the Sun rises in the west (NASA). Guess in the comments how long it is from one sunrise to the next.\n\nSources: https://science.nasa.gov/venus/venus-facts/, https://spaceplace.nasa.gov/all-about-venus/en/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "venus day",
@@ -1637,7 +1637,10 @@
     "sun rises in the west"
    ],
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "flamingo-pellets-v5",
@@ -1663,31 +1666,58 @@
  ],
  "recent": [
   {
+   "id": "o_VMCmcmfLA",
+   "title": "18 Days Without Water. Most People Last About 3.",
+   "views": 12,
+   "likes": 0,
+   "comments": 0,
+   "published": "2026-12-17T21:42:59Z",
+   "avp": null
+  },
+  {
+   "id": "wY8PqCtzcSc",
+   "title": "How Long Can You Survive Without Water? (Andreas Mihavecz)",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "published": "2026-12-17T20:44:18Z",
+   "avp": null
+  },
+  {
+   "id": "i9iXVryKYkA",
+   "title": "Sharks or Trees: Which Came First?",
+   "views": 993,
+   "likes": 7,
+   "comments": 0,
+   "published": "2026-12-17T16:00:00Z",
+   "avp": null
+  },
+  {
    "id": "Ql_Y9vet85I",
    "title": "Bananas Are Radioactive. Why Is Eating One Safe?",
-   "views": 1065,
+   "views": 1071,
    "likes": 5,
-   "comments": 1,
+   "comments": 2,
    "published": "2026-12-16T16:00:10Z",
    "avp": null
   },
   {
    "id": "XUkdxhWCnbo",
    "title": "Why Couldn't This Whale Swallow a Diver?",
-   "views": 1367,
+   "views": 1374,
    "likes": 11,
-   "comments": 1,
+   "comments": 2,
    "published": "2026-12-15T23:22:47Z",
-   "avp": null
+   "avp": 58.0
   },
   {
    "id": "3_g1bjsp6uA",
    "title": "You Shrink Every Day. Then You Grow Back.",
-   "views": 1372,
+   "views": 1381,
    "likes": 17,
    "comments": 0,
    "published": "2026-12-15T16:00:07Z",
-   "avp": null
+   "avp": 62.1
   },
   {
    "id": "qn-BfPsfNGU",
@@ -1696,7 +1726,7 @@
    "likes": 0,
    "comments": 1,
    "published": "2026-12-15T02:06:23Z",
-   "avp": 49.3
+   "avp": 21.5
   },
   {
    "id": "sSmtcyUqToY",
@@ -1705,7 +1735,7 @@
    "likes": 18,
    "comments": 0,
    "published": "2026-12-14T16:00:23Z",
-   "avp": 55.6
+   "avp": 56.2
   },
   {
    "id": "VVGTPyZu3zA",
@@ -1714,7 +1744,7 @@
    "likes": 13,
    "comments": 2,
    "published": "2026-12-13T16:00:31Z",
-   "avp": 70.8
+   "avp": 70.9
   },
   {
    "id": "tG3g_f8ao6c",
@@ -1723,7 +1753,7 @@
    "likes": 13,
    "comments": 0,
    "published": "2026-12-12T16:00:21Z",
-   "avp": 58.8
+   "avp": 58.6
   },
   {
    "id": "2mf7d5SJvqQ",
@@ -1742,33 +1772,6 @@
    "comments": 0,
    "published": "2026-12-10T16:00:16Z",
    "avp": 56.6
-  },
-  {
-   "id": "WG3Aerc8h-0",
-   "title": "Chili Burns Your Mouth. So Why Is It Not Hot?",
-   "views": 1267,
-   "likes": 20,
-   "comments": 0,
-   "published": "2026-12-09T17:35:16Z",
-   "avp": 106.6
-  },
-  {
-   "id": "tNoDu_PEAn4",
-   "title": "What If You Could Regenerate Like an Axolotl?",
-   "views": 28,
-   "likes": 0,
-   "comments": 0,
-   "published": "2026-12-04T23:00:31Z",
-   "avp": 24.6
-  },
-  {
-   "id": "s3rQ9J6UGBo",
-   "title": "Is Glass a Slow-Flowing Liquid?",
-   "views": 613,
-   "likes": 3,
-   "comments": 0,
-   "published": "2026-12-03T16:00:35Z",
-   "avp": 44.4
   }
  ]
 }
