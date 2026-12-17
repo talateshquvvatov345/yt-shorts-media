@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:54:53Z",
+ "generated_at": "2026-12-17T13:09:05Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
@@ -414,7 +414,7 @@
    "claim": "Jim LeBlanc, NASA test subject: pressurization hose came off a prototype suit in a Houston vacuum chamber; pressure fell from 3.8 psi to 0.1 psi in under 10 s; conscious ~14 s, felt saliva on tongue boil; colleague entered within ~25 s; chamber repressurized in about a minute (instead of ~30); he recovered with an earache, no lasting damage.",
    "size_mb": 1.6,
    "privacy": "public",
-   "views": 218,
+   "views": 223,
    "avp": 106.5
   },
   {
@@ -1417,7 +1417,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1334,
+   "views": 1337,
    "avp": 58.8
   },
   {
@@ -1489,7 +1489,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1147,
+   "views": 1372,
    "avp": null
   },
   {
@@ -1513,7 +1513,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1050,
+   "views": 1065,
    "avp": null
   },
   {
@@ -1562,7 +1562,7 @@
    "approved_note": "2026-12-16 v4: qat'iy virality 84.3 (v2 qat'iy qayta baho 79.7); yangi matn (AI-klishelar olib tashlandi), S6 'could never' (can't -> CAN ASR xavfi), 199 wpm; ovoz: foydalanuvchi 'tanlovni o'zing qil' -> Whisper to'liq mos + ball + sekin temp S0=8 S1=3 S2=8 S3=2 S4=6 S5=6 S6=7; gate PASS, QA 16/16, kontakt-varaq ko'rildi; 2026-12-16 foydalanuvchi: 05:17 (UZT) da Public qilinsin -> slot_at 00:17 UTC",
    "notes": "",
    "privacy": "public",
-   "views": 1146,
+   "views": 1367,
    "avp": null
   },
   {
@@ -1665,7 +1665,7 @@
   {
    "id": "Ql_Y9vet85I",
    "title": "Bananas Are Radioactive. Why Is Eating One Safe?",
-   "views": 1050,
+   "views": 1065,
    "likes": 5,
    "comments": 1,
    "published": "2026-12-16T16:00:10Z",
@@ -1674,17 +1674,17 @@
   {
    "id": "XUkdxhWCnbo",
    "title": "Why Couldn't This Whale Swallow a Diver?",
-   "views": 1146,
+   "views": 1367,
    "likes": 11,
-   "comments": 0,
+   "comments": 1,
    "published": "2026-12-15T23:22:47Z",
    "avp": null
   },
   {
    "id": "3_g1bjsp6uA",
    "title": "You Shrink Every Day. Then You Grow Back.",
-   "views": 1147,
-   "likes": 15,
+   "views": 1372,
+   "likes": 17,
    "comments": 0,
    "published": "2026-12-15T16:00:07Z",
    "avp": null
@@ -1719,7 +1719,7 @@
   {
    "id": "tG3g_f8ao6c",
    "title": "He Stopped From 632 MPH in 1.4 Seconds. How?",
-   "views": 1334,
+   "views": 1337,
    "likes": 13,
    "comments": 0,
    "published": "2026-12-12T16:00:21Z",
