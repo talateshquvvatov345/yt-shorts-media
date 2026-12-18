@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:47:12Z",
+ "generated_at": "2026-12-18T22:00:49Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
@@ -1478,7 +1478,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1338,
-   "avp": 58.6,
+   "avp": 58.7,
    "beats": [
     "[dramatic] Six hundred thirty-two miles an hour. Then a dead stop. Who survives that?",
     "John Paul Stapp. An Air Force doctor. Nineteen fifty-four. He stopped in one point four seconds.",
@@ -1522,7 +1522,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1202,
-   "avp": 70.9,
+   "avp": 71.0,
    "beats": [
     "[dramatic] Violet light scatters more than blue. So why isn't the sky purple?",
     "I checked the sunlight first. It carries less violet than blue, and some violet gets absorbed high up.",
@@ -1611,8 +1611,8 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1382,
-   "avp": 62.1,
+   "views": 1380,
+   "avp": 61.8,
    "beats": [
     "[dramatic] Every day, you shrink. Every night, you grow back. How?",
     "I measured myself at breakfast, then at bedtime. Bedtime me was almost two centimeters shorter.",
@@ -1657,7 +1657,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1073,
-   "avp": null,
+   "avp": 71.5,
    "beats": [
     "[dramatic] Bananas are radioactive. You eat them anyway. Why is that fine?",
     "I held a radiation counter over a pile of bananas. A few extra clicks. It's real.",
@@ -1700,7 +1700,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1016,
+   "views": 1020,
    "avp": null,
    "beats": [
     "[dramatic] Sharks or trees. Which came first?",
@@ -1745,7 +1745,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1376,
-   "avp": 58.0,
+   "avp": 56.0,
    "beats": [
     "A humpback can weigh forty tons. Why couldn't it swallow this diver?",
     "I'm Michael Packard for this one. Lobster diver, Cape Cod. I'm down there working, and a feeding whale comes up behind me.",
@@ -1802,7 +1802,7 @@
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
    "privacy": "public",
-   "views": 95,
+   "views": 358,
    "avp": null,
    "beats": [
     "Nineteen miles up, water boils at body temperature. So why didn't his hand boil?",
@@ -1925,9 +1925,9 @@
    "title": "Zoo Flamingos Eat Dry Pellets. Why Are They Pink?",
    "type": "MYTH",
    "topic": "flamingo-gray",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-21T16:00:00.000Z",
+   "video_id": "ZcJzCVNXxTE",
    "description": "Wild flamingos get their pink from carotenoid pigments in algae and tiny shrimp. New feathers grow in pale without them. So what keeps zoo flamingos pink on dry pellets? Guess in the comments, then check the label.\n\nSources: https://en.wikipedia.org/wiki/Flamingo, https://mazuri.com/products/mazuri-flamingo-complete-diet, https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfCFR/CFRSearch.cfm?fr=73.75\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "why are flamingos pink",
@@ -1963,7 +1963,10 @@
    "claim": "Flamingo chicks hatch with gray/white down; adults get pink from carotenoids (e.g. canthaxanthin) in algae and small invertebrates like brine shrimp, which they process and deposit in growing feathers. Full adult color takes about 2-3 years. Zoos add carotenoids to the diet, otherwise captive flamingos fade pale.",
    "preview": "previews/flamingo-pellets-v5.mp4",
    "poster": "previews/flamingo-pellets-v5.jpg",
-   "size_mb": 1.5
+   "size_mb": 1.5,
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "baumgartner-843-b5",
@@ -2122,8 +2125,8 @@
   {
    "id": "98MCqmeRUGI",
    "title": "Why Didn't His Hand Boil 19 Miles Up?",
-   "views": 95,
-   "likes": 0,
+   "views": 358,
+   "likes": 2,
    "comments": 0,
    "published": "2026-12-18T16:00:15Z",
    "avp": null
@@ -2131,8 +2134,8 @@
   {
    "id": "o_VMCmcmfLA",
    "title": "18 Days Without Water. Most People Last About 3.",
-   "views": 539,
-   "likes": 10,
+   "views": 667,
+   "likes": 11,
    "comments": 2,
    "published": "2026-12-17T21:42:59Z",
    "avp": null
@@ -2140,7 +2143,7 @@
   {
    "id": "wY8PqCtzcSc",
    "title": "How Long Can You Survive Without Water? (Andreas Mihavecz)",
-   "views": 8,
+   "views": 9,
    "likes": 0,
    "comments": 0,
    "published": "2026-12-17T20:44:18Z",
@@ -2149,7 +2152,7 @@
   {
    "id": "i9iXVryKYkA",
    "title": "Sharks or Trees: Which Came First?",
-   "views": 1016,
+   "views": 1020,
    "likes": 8,
    "comments": 0,
    "published": "2026-12-17T16:00:00Z",
@@ -2162,7 +2165,7 @@
    "likes": 5,
    "comments": 2,
    "published": "2026-12-16T16:00:10Z",
-   "avp": null
+   "avp": 71.5
   },
   {
    "id": "XUkdxhWCnbo",
@@ -2171,16 +2174,16 @@
    "likes": 11,
    "comments": 2,
    "published": "2026-12-15T23:22:47Z",
-   "avp": 58.0
+   "avp": 56.0
   },
   {
    "id": "3_g1bjsp6uA",
    "title": "You Shrink Every Day. Then You Grow Back.",
-   "views": 1382,
+   "views": 1380,
    "likes": 17,
    "comments": 0,
    "published": "2026-12-15T16:00:07Z",
-   "avp": 62.1
+   "avp": 61.8
   },
   {
    "id": "qn-BfPsfNGU",
@@ -2207,7 +2210,7 @@
    "likes": 13,
    "comments": 2,
    "published": "2026-12-13T16:00:31Z",
-   "avp": 70.9
+   "avp": 71.0
   },
   {
    "id": "tG3g_f8ao6c",
@@ -2216,7 +2219,7 @@
    "likes": 13,
    "comments": 0,
    "published": "2026-12-12T16:00:21Z",
-   "avp": 58.6
+   "avp": 58.7
   },
   {
    "id": "2mf7d5SJvqQ",
