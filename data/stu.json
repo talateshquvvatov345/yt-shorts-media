@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:26:10Z",
+ "generated_at": "2026-12-18T12:49:33Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
@@ -1537,7 +1537,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1011,
+   "views": 1016,
    "avp": null
   },
   {
@@ -1562,7 +1562,7 @@
    "approved_note": "2026-12-16 v4: qat'iy virality 84.3 (v2 qat'iy qayta baho 79.7); yangi matn (AI-klishelar olib tashlandi), S6 'could never' (can't -> CAN ASR xavfi), 199 wpm; ovoz: foydalanuvchi 'tanlovni o'zing qil' -> Whisper to'liq mos + ball + sekin temp S0=8 S1=3 S2=8 S3=2 S4=6 S5=6 S6=7; gate PASS, QA 16/16, kontakt-varaq ko'rildi; 2026-12-16 foydalanuvchi: 05:17 (UZT) da Public qilinsin -> slot_at 00:17 UTC",
    "notes": "",
    "privacy": "public",
-   "views": 1375,
+   "views": 1376,
    "avp": 58.0
   },
   {
@@ -1668,8 +1668,8 @@
   {
    "id": "o_VMCmcmfLA",
    "title": "18 Days Without Water. Most People Last About 3.",
-   "views": 319,
-   "likes": 7,
+   "views": 412,
+   "likes": 10,
    "comments": 2,
    "published": "2026-12-17T21:42:59Z",
    "avp": null
@@ -1677,7 +1677,7 @@
   {
    "id": "wY8PqCtzcSc",
    "title": "How Long Can You Survive Without Water? (Andreas Mihavecz)",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "published": "2026-12-17T20:44:18Z",
@@ -1686,7 +1686,7 @@
   {
    "id": "i9iXVryKYkA",
    "title": "Sharks or Trees: Which Came First?",
-   "views": 1011,
+   "views": 1016,
    "likes": 8,
    "comments": 0,
    "published": "2026-12-17T16:00:00Z",
@@ -1704,7 +1704,7 @@
   {
    "id": "XUkdxhWCnbo",
    "title": "Why Couldn't This Whale Swallow a Diver?",
-   "views": 1375,
+   "views": 1376,
    "likes": 11,
    "comments": 2,
    "published": "2026-12-15T23:22:47Z",
