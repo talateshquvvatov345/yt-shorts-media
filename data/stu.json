@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-18T12:49:33Z",
+ "generated_at": "2026-12-18T16:47:12Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 108,
-  "views": 133116,
-  "videos": 161
+  "views": 133554,
+  "videos": 162
  },
  "queue": [
   {
@@ -210,7 +210,7 @@
    "claim": "Charles Blagden, evening of 3 April 1775, heated room (Dr Fordyce's chamber, iron stove 'cockle'): thermometer 1-2 degrees above 260 F (127 C). He stayed 8 minutes, clothed (thick wool stockings, gloves, cloth between face and stove). Breathing fine for 7 minutes, then chest oppression/anxiety, so he left. Steak and eggs on a tin frame in the same room: eggs roasted hard ~20 min, steak dressed/almost dry 47 min, another overdone 33 min, third (hotter, bellows) done in 13 min. Body stayed far cooler than air; Blagden credited perspiration (and evaporation) with cooling the body. Later he and others went in shirtless many times at almost 260 F and bore it well.",
    "size_mb": 1.8,
    "privacy": "public",
-   "views": 1410,
+   "views": 1411,
    "avp": 0.0
   },
   {
@@ -311,7 +311,7 @@
    "claim": "Vitomir Maricic (Croatia): 29 min 3 s (29:03.07), Guinness oxygen-assisted record, 14 June 2025, Opatija, in a 3 m hotel pool, 10 min of 100% oxygen beforehand. Previous: Budimir Sobat 24:37 (2021). Without oxygen pre-breathing the record is Branko Petrovic 11:35 (static apnea, secondary source). Typical untrained: roughly 60-90 s.",
    "size_mb": 1.5,
    "privacy": "public",
-   "views": 1396,
+   "views": 1397,
    "avp": 109.5
   },
   {
@@ -660,7 +660,7 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 25.0,
+   "dur": null,
    "claim": "Roy Sullivan, Shenandoah National Park ranger, struck 7 times between 1942 and 1977 and survived; Guinness lists him for most lightning strikes survived.",
    "size_mb": 1.5,
    "privacy": "public",
@@ -710,7 +710,7 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 25.2,
+   "dur": null,
    "claim": "Culum Brown (Macquarie University, fish cognition): goldfish remember for weeks, months, even years; they learn to escape nets and navigate mazes and repeat it weeks/months later. Known since the 1950s-60s.",
    "size_mb": 1.6,
    "privacy": "public",
@@ -760,7 +760,7 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 27.1,
+   "dur": null,
    "claim": "Poon Lim, steward on SS Ben Lomond (torpedoed 23 Nov 1942), drifted ~133 days on an 8-ft raft with biscuits, chocolate, a water jug; rationed, then collected rainwater, caught fish (hook made from a flashlight spring), rescued by Brazilian fishermen 5 Apr 1943. Record for time adrift alone.",
    "size_mb": 1.8,
    "privacy": "public",
@@ -809,7 +809,7 @@
      "mech": "vizual kontrast + quruq hukm"
     }
    ],
-   "dur": 25.1,
+   "dur": null,
    "claim": "Apollo 15, Aug 2 1971, Commander David Scott, Hadley Rille: hammer (1.32 kg) and feather released together from ~1.6 m; they hit the surface at the same time (no air).",
    "size_mb": 1.5,
    "privacy": "public",
@@ -860,11 +860,11 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 24.9,
+   "dur": null,
    "claim": "Reinhold Messner and Peter Habeler made the first ascent of Everest without supplemental oxygen on 8 May 1978; doctors had predicted brain damage or death; both survived; the long-term effects of extreme altitude are still debated (American Alpine Club).",
    "size_mb": 2.0,
    "privacy": "public",
-   "views": 596,
+   "views": 597,
    "avp": 55.3
   },
   {
@@ -909,7 +909,7 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 23.0,
+   "dur": null,
    "claim": "The lemming 'mass suicide' scene in White Wilderness (1958, Oscar for Best Documentary Feature 1959) was staged near the Bow River, Alberta (CBC investigation); lemmings are not native there; real lemmings migrate and can drown crossing water, not suicide.",
    "size_mb": 1.6,
    "privacy": "public",
@@ -936,7 +936,7 @@
    "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
    "notes": "",
    "beats": [
-    "[dramatic] Four hundred thirty-seven days in space. Then he refused to be carried. Why?",
+    "[dramatic] Four hundred thirty-seven days in orbit. He refused a stretcher. Why?",
     "So I checked. Valeri Polyakov. A doctor. He wanted to prove people could survive a trip to Mars.",
     "I floated for ten seconds. [sigh] Then I got dizzy.",
     "He landed in nineteen ninety-five, and walked a few steps to a chair. It is still the longest single flight.",
@@ -960,7 +960,7 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 25.2,
+   "dur": null,
    "claim": "Valeri Polyakov (physician) spent 437 d 17 h 58 min on Mir (8 Jan 1994 - 22 Mar 1995), the longest single spaceflight; he wanted to show people can endure a Mars-length trip; on landing he declined to be carried and walked a few feet to a chair.",
    "size_mb": 1.5,
    "privacy": "public",
@@ -987,7 +987,7 @@
    "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
    "notes": "",
    "beats": [
-    "[dramatic] China's first astronaut looked for the Great Wall from space. What did he see?",
+    "[dramatic] China's first astronaut searched orbit for the Great Wall. Found it?",
     "So I checked. Yang Liwei, Shenzhou five, October two thousand three. Fourteen orbits around Earth.",
     "I squinted from a tall ladder. [sigh] Just a lot of ground.",
     "He said it plainly: I did not see the Great Wall. It is far too narrow from that high up.",
@@ -1010,7 +1010,7 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 24.1,
+   "dur": null,
    "claim": "Shenzhou 5, Oct 2003, Yang Liwei (14 orbits) told CCTV he did not see the Great Wall; NASA JSC says it is not visible to the naked eye from orbit; walls ~9-10 m wide vs ISS ~400 km; a 2004 telephoto ISS photo exists (Leroy Chiao).",
    "size_mb": 1.5,
    "privacy": "public",
@@ -1037,7 +1037,7 @@
    "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
    "notes": "",
    "beats": [
-    "[dramatic] Two men sank nearly seven miles down in nineteen sixty. A window cracked. What did they do?",
+    "[dramatic] Nearly seven miles down, a window cracked. What did they do?",
     "So I checked. Jacques Piccard and Don Walsh. Almost five hours down. The pressure at the bottom is over one thousand times the surface.",
     "I climbed into a barrel to feel it. [gasp] Tight.",
     "They stayed twenty minutes on the bottom, then rose for about three hours.",
@@ -1061,7 +1061,7 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 23.7,
+   "dur": null,
    "claim": "Jacques Piccard and Don Walsh reached the bottom of the Challenger Deep in the bathyscaphe Trieste on 23 Jan 1960 (10,911 m; original figure 10,916 m); descent 4 h 47 min, ~20 minutes on the bottom (planned 30), ascent 3 h 15 min; an outer window pane cracked during the descent.",
    "size_mb": 1.3,
    "privacy": "public",
@@ -1088,7 +1088,7 @@
    "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
    "notes": "",
    "beats": [
-    "[dramatic] In nineteen twenty-eight, a scientist shaved beards for months. Does hair grow back thicker?",
+    "[dramatic] Does shaving thicken hair? A scientist tested it in nineteen twenty-eight.",
     "So I checked. Mildred Trotter measured the hair. Color, texture, speed. Then she compared.",
     "I tried a razor on one test patch. [gasp] Smooth.",
     "No change. A nineteen seventy study agreed. Stubble just feels thick, because the cut end is blunt.",
@@ -1110,7 +1110,7 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 24.7,
+   "dur": null,
    "claim": "Mildred Trotter, 'Hair growth and shaving', Anatomical Record 1928: shaving had no effect on the color, texture or growth of the hair (4 men); a 1970 J Invest Dermatol study (5 men, one leg shaved) agreed. It feels thicker because stubble is cut blunt and the shaft tapers.",
    "size_mb": 1.4,
    "privacy": "public",
@@ -1137,7 +1137,7 @@
    "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
    "notes": "",
    "beats": [
-    "[dramatic] Buried by an avalanche, you have fifteen minutes. After that, survival drops fast. Why?",
+    "[dramatic] Buried in an avalanche, you have fifteen minutes. Why?",
     "So I checked. Swiss data from hundreds of victims. Nine in ten live if dug out in fifteen minutes. At thirty-five minutes, three in ten.",
     "I pulled a blanket over my face. [gasp] Warm, and no air.",
     "After that, suffocation takes over. Who digs, and how fast, decides everything.",
@@ -1161,7 +1161,7 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 27.8,
+   "dur": null,
    "claim": "Swiss avalanche data (Brugger/Falk; 2016 Procter et al. Austria+Switzerland): survival ~90-93% up to 15 min burial, dropping steeply to ~25-30% at 35 min, then levels off; burial depth and an air pocket matter.",
    "size_mb": 2.0,
    "privacy": "public",
@@ -1188,7 +1188,7 @@
    "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
    "notes": "",
    "beats": [
-    "[dramatic] Every kid draws the Sun yellow. Astronauts see it white. Who's right?",
+    "[dramatic] Kids draw the Sun yellow. Astronauts see white. Who's right?",
     "So I checked. From space, with no air in the way, the Sun looks white.",
     "I tried to look at it. [gasp] Ow. Never do that.",
     "Our air scatters blue light away. What's left looks yellow. At sunset, even more is scattered, so it turns orange.",
@@ -1212,7 +1212,7 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 23.3,
+   "dur": null,
    "claim": "Seen from space with no atmosphere (ISS, Apollo) the Sun is white; the atmosphere scatters blue light, shifting direct sunlight toward yellow, more at sunrise/sunset. 'Yellow dwarf' is a stellar class label (G2V), not a color claim.",
    "size_mb": 1.6,
    "privacy": "public",
@@ -1239,7 +1239,7 @@
    "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
    "notes": "",
    "beats": [
-    "[dramatic] Swallowed gum stays seven years, they say. A Mayo Clinic doctor disagrees. Where does it go?",
+    "[dramatic] Swallowed gum stays seven years? A doctor disagrees.",
     "So I checked. Your body can't digest gum. But it doesn't stay. It moves through, like everything else.",
     "I swallowed one. [sigh] Then I waited. And waited.",
     "Doctors say it passes in a few days. Not years. Don't swallow it on purpose, though.",
@@ -1262,7 +1262,7 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 24.6,
+   "dur": null,
    "claim": "Mayo Clinic: gum can't be digested but it doesn't stay in the stomach; it moves through the digestive system and leaves in stool, typically within days (estimates vary 1-5 days); the 7-year story is folklore.",
    "size_mb": 1.4,
    "privacy": "public",
@@ -1289,7 +1289,7 @@
    "approved_note": "2026-11-21 gate PASS, kontakt-varaq korildi, foydalanuvchi navbatga qoyishga ruxsat berdi",
    "notes": "",
    "beats": [
-    "[dramatic] Old windows are thicker at the bottom. Does glass flow? One scientist did the math.",
+    "[dramatic] Old windows are thicker at the bottom. Does glass flow?",
     "So I checked. Edgar Zanotto, nineteen ninety-eight. For old glass to sag, it would take longer than the age of the universe.",
     "I leaned on a window to speed it up. [sigh] Nothing happened.",
     "Old panes were spun into discs, thick at the edge. Builders often set that edge down. Some are thick at the top.",
@@ -1312,7 +1312,7 @@
      "mech": "jismoniy ijro + quruq hukm"
     }
    ],
-   "dur": 26.5,
+   "dur": null,
    "claim": "Zanotto 1998 (American Journal of Physics): for medieval glass to sag visibly would take longer than the age of the universe; uneven panes come from crown-glass spinning (thicker at the rim); many old panes are thicker at top or sides.",
    "size_mb": 1.5,
    "privacy": "public",
@@ -1342,7 +1342,27 @@
    "notes": "",
    "privacy": "public",
    "views": 1268,
-   "avp": 106.6
+   "avp": 106.6,
+   "beats": [
+    "[dramatic] Chili burns your mouth. But the pepper isn't even warm. How?",
+    "I put a thermometer in one. Room temperature. So where's the fire coming from?",
+    "Your mouth has a heat sensor. It opens above about one hundred ten degrees Fahrenheit. Chili's chemical, capsaicin, opens the same lock.",
+    "So your brain gets a fire alarm, with no fire. That discovery won a Nobel Prize in twenty twenty-one.",
+    "[dramatic] Verdict: fake fire. Real pain."
+   ],
+   "caveats": [
+    "Say 'the pepper is not hot', not 'your body temperature never changes' (flushing/sweating can occur)",
+    "TRPV1 is not the only heat sensor - say 'a heat sensor', not 'the heat sensor'",
+    "Nobel was shared with Ardem Patapoutian (touch) - say 'won a Nobel Prize', fine"
+   ],
+   "sources": [
+    "https://www.nobelprize.org/prizes/medicine/2021/press-release/",
+    "https://www.ucsf.edu/news/2021/09/421481/david-julius-wins-nobel-prize-work-pain-sensation",
+    "https://www.nature.com/articles/39807"
+   ],
+   "jokes": [],
+   "dur": null,
+   "claim": "Capsaicin activates TRPV1, a heat-activated ion channel in pain-sensing nerves, which also opens at painful temperatures (~43 C / 109 F). The brain receives a 'heat' signal though the food is not hot. Discovered by David Julius's lab (Caterina et al., Nature 1997); Nobel Prize in Physiology or Medicine 2021 (Julius and Patapoutian)."
   },
   {
    "id": "bagenholm-ice-v4",
@@ -1368,7 +1388,27 @@
    "notes": "",
    "privacy": "public",
    "views": 242,
-   "avp": 56.6
+   "avp": 56.6,
+   "beats": [
+    "[dramatic] Eighty minutes under the ice. Her heart stopped. She lived. How?",
+    "Anna Bogenholm, a doctor in Norway, nineteen ninety-nine. She fell through the ice into a stream and got trapped.",
+    "Cold kills, right? I put my hand in ice water. [gasp] Ten seconds. So how did cold save her?",
+    "She cooled down before her heart stopped. Her body reached fifty-seven degrees Fahrenheit. A brain that cold needs very little oxygen.",
+    "[dramatic] Verdict: cold almost killed her. Then saved her."
+   ],
+   "caveats": [
+    "Real person, near-death: no jokes about her, only Stu's own test",
+    "'Lowest survived' is for adults; a child later survived lower - do not say 'record'",
+    "Mechanism is the treating doctors' explanation"
+   ],
+   "sources": [
+    "https://doi.org/10.1016/S0140-6736(00)01021-7",
+    "https://en.wikipedia.org/wiki/Anna_B%C3%A5genholm",
+    "https://www.atlasobscura.com/articles/the-woman-who-survived-the-lowest-body-temperature-ever"
+   ],
+   "jokes": [],
+   "dur": null,
+   "claim": "20 May 1999, near Narvik, Norway: skiing fall headfirst through 20 cm ice into a stream; air pocket; circulatory arrest after ~40 min; 80 min in water; core temperature 13.7 C at Tromso University Hospital; survived (Gilbert et al., Lancet 2000;355:375-376). Doctors' explanation: she cooled before circulation stopped, so the brain needed little oxygen."
   },
   {
    "id": "polar-bear-black",
@@ -1392,7 +1432,27 @@
    "notes": "",
    "privacy": "public",
    "views": 1248,
-   "avp": 52.7
+   "avp": 52.7,
+   "beats": [
+    "[dramatic] Black skin. Clear fur. Yet polar bears look white. How?",
+    "I put one hair under a microscope. No white color at all. Just clear and hollow.",
+    "So does the fur pipe light down like a cable? That's the famous theory. Scientists tested it. It's wrong.",
+    "I crushed a clear ice cube. [gasp] The pieces turned white. Same trick. Millions of clear hairs bounce every color back.",
+    "[dramatic] Verdict: not white. Just great at bouncing light."
+   ],
+   "caveats": [
+    "Do NOT repeat the 'hairs are fiber-optic cables that pipe light to the skin' myth - tested and false (light transmittance <=3.5% in thick fur)",
+    "Do not claim we know why the skin is black - function not established",
+    "Keratin itself is slightly off-white/yellowish; say 'no white pigment', not 'perfectly invisible'"
+   ],
+   "sources": [
+    "https://scienceinsights.org/why-do-polar-bears-have-white-fur-they-dont/",
+    "https://www.scienceabc.com/nature/animals/whats-the-real-color-of-a-polar-bears-fur.html",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9358136/"
+   ],
+   "jokes": [],
+   "dur": null,
+   "claim": "Polar bear guard hairs are transparent, pigment-free and hollow; the coat looks white because millions of clear hairs scatter all visible wavelengths back (like snow vs clear ice, or crushed glass). The skin under the fur is black (melanin)."
   },
   {
    "id": "stapp-632-v4",
@@ -1417,8 +1477,28 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1337,
-   "avp": 58.6
+   "views": 1338,
+   "avp": 58.6,
+   "beats": [
+    "[dramatic] Six hundred thirty-two miles an hour. Then a dead stop. Who survives that?",
+    "John Paul Stapp. An Air Force doctor. Nineteen fifty-four. He stopped in one point four seconds.",
+    "That's forty-six g. Forty-six times his own weight, slamming forward. So why wasn't he crushed?",
+    "The stop was very short, and a tight harness spread the force across his whole body.",
+    "[dramatic] Verdict: survived. With two black eyes."
+   ],
+   "caveats": [
+    "Acceleration/thrust figures differ between sources - only state 632 mph, 1.4 s, 46.2 g",
+    "One source says lasting eye damage; most say sight recovered - say only 'black eyes'",
+    "Rank varies by year: say 'Air Force doctor'"
+   ],
+   "sources": [
+    "https://www.af.mil/News/Article-Display/Article/555822/60-years-later-earning-the-title-the-fastest-man-on-earth/",
+    "https://nmspacemuseum.org/inductee/john-p-stapp/",
+    "https://ejectionsite.com/stapp.htm"
+   ],
+   "jokes": [],
+   "dur": null,
+   "claim": "10 Dec 1954, Holloman AFB (New Mexico), Sonic Wind No. 1: 632 mph, stop in 1.4 s, peak 46.2 g deceleration; eyes filled with blood (salmon-colored vision), black eyes; sight returned. His 29th and last sled run."
   },
   {
    "id": "sky-violet",
@@ -1442,7 +1522,28 @@
    "notes": "",
    "privacy": "public",
    "views": 1202,
-   "avp": 70.9
+   "avp": 70.9,
+   "beats": [
+    "[dramatic] Violet light scatters more than blue. So why isn't the sky purple?",
+    "I checked the sunlight first. It carries less violet than blue, and some violet gets absorbed high up.",
+    "But that's not enough. There's still plenty of violet up there. So I tested my own eyes.",
+    "My blue sensors fire hard. My violet ones, barely. The sky is a violet and blue mix, and your eyes vote blue.",
+    "[dramatic] Verdict: a little purple. Your eyes hide it."
+   ],
+   "caveats": [
+    "Do not say 'our eyes cannot see violet' - they can, just weakly",
+    "Do not say 'ozone absorbs all violet' - only some",
+    "Never show or suggest looking at the Sun (same rule as sun-white)",
+    "Sequel to sun-white (best Short, 61% stayed) - can mention in description, not as an old-video reference in voice"
+   ],
+   "sources": [
+    "https://math.ucr.edu/home/baez/physics/General/BlueSky/blue_sky.html",
+    "https://scienceinsights.org/why-is-the-sky-blue-and-why-not-violet/",
+    "https://axiomscience.co.uk/why-is-the-sky-blue"
+   ],
+   "jokes": [],
+   "dur": null,
+   "claim": "Rayleigh scattering grows as 1/wavelength^4, so violet scatters more than blue. The sky still looks blue because sunlight contains less violet than blue, some violet is absorbed high in the atmosphere, and human eyes are much less sensitive to violet; the scattered blue-violet mix is perceived as blue."
   },
   {
    "id": "alcohol-warms-v4",
@@ -1465,7 +1566,28 @@
    "notes": "",
    "privacy": "public",
    "views": 1291,
-   "avp": 56.2
+   "avp": 56.2,
+   "beats": [
+    "[dramatic] Alcohol makes you feel warmer. Your core gets cooler. How?",
+    "So I checked. Alcohol opens the blood vessels in your skin. Warm blood rushes to the surface. You feel warm.",
+    "But that heat came from somewhere. So where?",
+    "From your core. The heat leaks out through your skin, and your core temperature drops. The warm feeling hides it.",
+    "[dramatic] Verdict: feels warm. Gets colder."
+   ],
+   "caveats": [
+    "Yoda 2005 was in mild HEAT, not cold - do not quote 0.3 C as a cold result",
+    "Allison & Reger 1992 found no change in hypothermia rate at moderate doses - do not overclaim danger",
+    "Show NO drinking: Stu uses hot cocoa / blanket",
+    "'Do not drink to stay warm' is the safe closing note"
+   ],
+   "sources": [
+    "https://www.sciencedirect.com/science/article/abs/pii/S0741832905001503",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11391823/",
+    "https://www.researchgate.net/publication/223852765_Alcohol_ingestion_and_temperature_regulation_during_cold_exposure"
+   ],
+   "jokes": [],
+   "dur": null,
+   "claim": "Alcohol dilates skin blood vessels (warm flush) and lowers core temperature; a 2005 study (Yoda et al., Alcohol) in eight men found core temp fell ~0.3 C below controls during mild heat exposure, attributed to a lowered set point; the warm feeling can mask hypothermia risk."
   },
   {
    "id": "taller-morning",
@@ -1490,7 +1612,28 @@
    "notes": "",
    "privacy": "public",
    "views": 1382,
-   "avp": 62.1
+   "avp": 62.1,
+   "beats": [
+    "[dramatic] Every day, you shrink. Every night, you grow back. How?",
+    "I measured myself at breakfast, then at bedtime. Bedtime me was almost two centimeters shorter.",
+    "Bones don't shrink. So what changed? The soft discs between your spine bones. They're full of water.",
+    "Standing all day squeezes water out. Lying down soaks it back in. In space, astronauts grow up to three percent.",
+    "Measure yourself tonight and tomorrow morning. Comment the difference.",
+    "[dramatic] Verdict: you're tallest at breakfast."
+   ],
+   "caveats": [
+    "Say 'about one to two centimeters' / 'up to almost an inch', not '2 inches'",
+    "Astronaut 3% is the upper end ('up to')",
+    "Do not give medical/posture advice"
+   ],
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7462995/",
+    "https://www.sciencedaily.com/releases/2013/01/130103090639.htm",
+    "https://scienceblog.com/measurably-taller-wake-go-bed-lose-again-nightfall/"
+   ],
+   "jokes": [],
+   "dur": null,
+   "claim": "Intervertebral discs make up about 25% of spinal height; daily loading squeezes fluid out, reducing stature by up to almost 2 cm (~1% of height) by evening; lying down overnight lets the discs rehydrate. In microgravity, astronauts grow up to 3% taller (NASA), returning to normal on Earth."
   },
   {
    "id": "banana-radioactive",
@@ -1514,7 +1657,27 @@
    "notes": "",
    "privacy": "public",
    "views": 1073,
-   "avp": null
+   "avp": null,
+   "beats": [
+    "[dramatic] Bananas are radioactive. You eat them anyway. Why is that fine?",
+    "I held a radiation counter over a pile of bananas. A few extra clicks. It's real.",
+    "Bananas are full of potassium, and a tiny bit of all potassium is radioactive. So more bananas, more radiation?",
+    "No. Your body keeps potassium level and flushes the extra in hours. And you already carry more of it than any banana.",
+    "[dramatic] Verdict: radioactive, yes. Dangerous, no."
+   ],
+   "caveats": [
+    "A Geiger counter barely tells one banana from background - say 'a pile of bananas' and 'a few extra clicks'",
+    "BED is an informal unit and not cumulative - do not say '100 bananas = X dose'",
+    "Zack D. Films covered this topic - different angle (Stu test + 'your body has more')"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Banana_equivalent_dose",
+    "https://biologyinsights.com/how-many-bananas-do-you-need-to-eat-to-die-of-radiation/",
+    "https://artwaste.land/field-notes/the-radioactive-fruit-bowl/"
+   ],
+   "jokes": [],
+   "dur": null,
+   "claim": "0.0117% of natural potassium is K-40; a banana (~0.5 g K) has about 15 Bq. The informal 'banana equivalent dose' is ~0.1 microsievert, but the body keeps potassium constant and excretes the excess within hours, so the dose does not build up. An adult body holds ~140 g of potassium - far more K-40 than any banana."
   },
   {
    "id": "sharks-trees",
@@ -1538,7 +1701,26 @@
    "notes": "",
    "privacy": "public",
    "views": 1016,
-   "avp": null
+   "avp": null,
+   "beats": [
+    "[dramatic] Sharks or trees. Which came first?",
+    "Most people pick trees. Plants came first, right? Small ones did. Moss. But no real trees yet.",
+    "The first shark scales show up about four hundred fifty million years ago.",
+    "The first real trees? About three hundred eighty-five million. Sharks were already old when the first forest grew.",
+    "[dramatic] Verdict: sharks. By sixty-five million years."
+   ],
+   "caveats": [
+    "The 450 Mya evidence is scales of early shark relatives, not modern sharks - say 'the first sharks' / 'shark ancestors'",
+    "Gap varies by definition (60-80 My) - say 'about sixty-five million years'"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Archaeopteris",
+    "https://iere.org/are-sharks-actually-older-than-trees/",
+    "https://biologyinsights.com/are-sharks-older-than-trees-the-surprising-answer/"
+   ],
+   "jokes": [],
+   "dur": null,
+   "claim": "Shark-like chondrichthyan scales appear in the Late Ordovician ~450 Mya; the earliest known trees (Wattieza, Archaeopteris) date to ~385 Mya in the Devonian. Before that, land plants were small (mosses, liverworts, small vascular plants). Gap ~65 million years."
   },
   {
    "id": "whale-packard",
@@ -1563,14 +1745,44 @@
    "notes": "",
    "privacy": "public",
    "views": 1376,
-   "avp": 58.0
+   "avp": 58.0,
+   "beats": [
+    "A humpback can weigh forty tons. Why couldn't it swallow this diver?",
+    "I'm Michael Packard for this one. Lobster diver, Cape Cod. I'm down there working, and a feeding whale comes up behind me.",
+    "Then a huge shove, and it's total darkness. I'm sure it's a great white. But I feel around, and there are no teeth.",
+    "My regulator's still in, so I can breathe. And I can't stop thinking about my sons.",
+    "Then it shakes its head, I see light, and it spits me out. Bruised all over, but I'm alive.",
+    "So why didn't it swallow me? Guess how wide its throat is. A life ring, a car tire, or a grapefruit? Comment A, B, or C.",
+    "It's C, about a grapefruit. Huge mouth, tiny throat. It could never swallow you."
+   ],
+   "caveats": [
+    "'thirty seconds' = lower end of his own 30-40 s estimate (Al Jazeera ~30); tag shows '~30 SEC'; depth not stated (reports 35/40/45 ft)",
+    "Stu PLAYS Packard ('I'm playing that diver') — first person is a re-enactment, not a claim Stu was there",
+    "Injuries: say 'bruised' only (dislocated knee / broken leg reports conflict)",
+    "Throat: 'about grapefruit size' with 'about' (estimates 4-15 in); quiz options life ring and car tire are both far larger than any estimate",
+    "Do not say the whale 'swallowed' him (it engulfed / held him in its mouth); 2026-12-16 hook/title say 'scooped up' + 'couldn't swallow'",
+    "Packard thought of his sons (and wife): say 'my sons' only",
+    "2026-12-16 v3 hook 'A humpback CAN weigh forty tons' = species maximum (NOAA: up to ~40 tons); Packard's whale was likely young — never say 'this whale weighs forty tons'",
+    "2026-12-16 v4 S6 'It could never swallow you' (can't -> Chatterbox 't' ni yutib 'it CAN swallow you' eshitildi 5/6 da) = humpback can't swallow a human (Robbins/AFP); never generalise to all whales (sperm whales differ)"
+   ],
+   "sources": [
+    "https://www.wcvb.com/article/cape-cod-massachusetts-lobster-diver-swallowed-humpback-whale/36702770",
+    "https://www.smithsonianmag.com/smart-news/cape-cod-lobster-diver-was-swallowed-whale-and-then-spat-back-out-180977998/",
+    "https://www.npr.org/2021/06/12/1005918788/humpback-whale-swallowed-lobster-diver-cape-cod-michael-packard",
+    "https://gulfnews.com/world/offbeat/whale-of-a-tale-us-fisherman-says-swallowed-by-humpback-1.1623492333945",
+    "https://en.wikipedia.org/wiki/Bubble-net_feeding",
+    "https://www.fisheries.noaa.gov/species/humpback-whale"
+   ],
+   "jokes": [],
+   "dur": null,
+   "claim": "Packard (56), commercial lobster diver, ~35-45 ft deep off Herring Cove/Provincetown, 11 June 2021. Whale took him from behind (boatmate Josiah Mayo); he felt a huge shove, everything went black, first thought a great white shark, felt around and found no teeth (WBZ via Smithsonian). Scuba gear/breathing apparatus still on, so he kept breathing (WCVB, Smithsonian). Thought of his sons and wife (WCVB). Whale moved its head side to side, surfaced and he was thrown out into white water after ~30-40 s (his estimate). Injuries: severe bruising, reports also of a dislocated knee / soft-tissue damage. Jooke Robbins (Center for Coastal Studies): a rare accident; humpbacks have large mouths but throats so narrow they could not swallow a human (AFP). Throat 'roughly the size of a grapefruit' (Wikipedia citing Kieckhefer 1992); published estimates vary ~4-15 inches."
   },
   {
    "id": "kittinger-boil-v5",
    "title": "Why Didn't His Hand Boil 19 Miles Up?",
    "type": "SURVIVAL",
    "topic": "kittinger-glove",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-18T16:00:00.000Z",
    "video_id": "98MCqmeRUGI",
    "description": "In 1960 Joe Kittinger rode a balloon to about 102,800 feet (19.5 miles). On the way up, the pressure seal on his right glove failed, and he kept quiet so the jump would not be called off. Above the Armstrong limit (about 18-19 km), water boils at body temperature. His hand swelled to about twice its size. Guess in the comments how long it took to heal.\n\nSources: https://en.wikipedia.org/wiki/Project_Excelsior, https://en.wikipedia.org/wiki/Armstrong_limit, https://en.wikipedia.org/wiki/Ebullism, https://www.thisdayinaviation.com/16-august-1960/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
@@ -1589,9 +1801,29 @@
    ],
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
-   "avp": null
+   "privacy": "public",
+   "views": 95,
+   "avp": null,
+   "beats": [
+    "Nineteen miles up, water boils at body temperature. So why didn't his hand boil?",
+    "Joe Kittinger, nineteen sixty. On the way up, the seal on his right glove failed. He told no one, so they wouldn't stop the jump.",
+    "His hand swelled to double. Did it boil? A little. Water in the tissue turned to vapor, but the skin held it in.",
+    "He still jumped. How long did his hand take to heal? Three hours, three weeks, or never? Comment A, B, or C.",
+    "It's A, three hours. The skin held."
+   ],
+   "caveats": [
+    "Top speed differs by source (614-714 mph) - do not state speed",
+    "Smithsonian says glove failed during jump; most say on ascent - say 'on the way up'",
+    "'about twice' not exact"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Project_Excelsior",
+    "https://stratocat.com.ar/artics/excelsior-e.htm",
+    "https://airandspace.si.edu/stories/editorial/long-lonely-leap"
+   ],
+   "jokes": [],
+   "dur": null,
+   "claim": "16 Aug 1960, Excelsior III, balloon to 102,800 ft (31.3 km, ~19.5 mi); right glove pressure seal failed on ascent, hand swelled to ~2x; he did not report it so the jump would not be cancelled; free fall ~4 min 36 s, chute at 18,000 ft; hand normal ~3 h after landing. Highest jump record until 2012."
   },
   {
    "id": "everest-races-v5",
@@ -1616,7 +1848,31 @@
    "notes": "",
    "privacy": "private",
    "views": 0,
-   "avp": null
+   "avp": null,
+   "beats": [
+    "Everest is the highest mountain. But two others beat it. How?",
+    "I raced all three. First race, sea level. Everest wins it, at about nine kilometers above the waves.",
+    "Second race, from the sea floor. Mauna Kea in Hawaii wins, over ten kilometers from base to top.",
+    "Third race, from the center of the Earth. Everest, Mauna Kea, or a volcano in Ecuador? Comment A, B, or C.",
+    "It's C, Chimborazo. Earth bulges at the equator, so its top sits farthest out.",
+    "Verdict: Everest wins one race of three."
+   ],
+   "caveats": [
+    "Say 'about nine kilometers' for Everest",
+    "Mauna Kea base-to-summit is measured from the ocean floor - say 'from the sea floor'",
+    "Huascarán is a close second for 'farthest from center' - skip"
+   ],
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/highestpoint.html",
+    "https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth",
+    "https://en.wikipedia.org/wiki/Chimborazo"
+   ],
+   "jokes": [],
+   "dur": 28.1,
+   "claim": "Everest: highest above sea level (8,848.86 m, 2020). Mauna Kea: tallest base to summit (>10,200 m; 4,207 m above sea level). Chimborazo: summit farthest from Earth's center (~2,072 m farther than Everest, NOAA).",
+   "preview": "previews/everest-races-v5.mp4",
+   "poster": "previews/everest-races-v5.jpg",
+   "size_mb": 1.6
   },
   {
    "id": "venus-west-v5",
@@ -1640,7 +1896,29 @@
    "notes": "",
    "privacy": "private",
    "views": 0,
-   "avp": null
+   "avp": null,
+   "beats": [
+    "The Sun rises in the west on Venus. Why?",
+    "I waited in a sealed lander for sunrise. And waited. One spin of Venus takes two hundred forty-three Earth days.",
+    "Its whole year is only two hundred twenty-five days. So a single spin outlasts the year.",
+    "Guess how long it is from one sunrise to the next. One week, one month, or four months? Comment A, B, or C.",
+    "It's C, about four months. And Venus spins backwards.",
+    "So the Sun comes up in the west."
+   ],
+   "caveats": [
+    "The 'day longer than year' refers to one full spin (sidereal day). Mention that sunrise-to-sunrise is ~117 days, or say 'one spin'",
+    "Venus surface is lethal - no 'standing on Venus' implication without saying so (Stu is in a sealed lander / 'imagine')"
+   ],
+   "sources": [
+    "https://spaceplace.nasa.gov/all-about-venus/en/",
+    "https://science.nasa.gov/venus/venus-facts/"
+   ],
+   "jokes": [],
+   "dur": 24.3,
+   "claim": "Venus's sidereal rotation is ~243 Earth days, longer than its ~225-day year; it rotates backwards (retrograde), so the Sun would rise in the west. Its solar day (sunrise to sunrise) is ~117 Earth days.",
+   "preview": "previews/venus-west-v5.mp4",
+   "poster": "previews/venus-west-v5.jpg",
+   "size_mb": 1.3
   },
   {
    "id": "flamingo-pellets-v5",
@@ -1661,14 +1939,199 @@
     "canthaxanthin"
    ],
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
-   "notes": ""
+   "notes": "",
+   "beats": [
+    "Zoo flamingos eat dry pellets. So why are they still pink?",
+    "In the wild, it's algae and tiny shrimp full of red-orange pigment. Without it, new feathers grow in pale.",
+    "Many zoo flamingos used to fade. So I read the label on their pellets.",
+    "Guess what keeps them pink. Beet juice, strawberries, or the shrimp pigment itself? Comment A, B, or C.",
+    "It's C. A pigment called canthaxanthin, the kind shrimp carry. Salmon farms put it in fish food too.",
+    "Verdict: pink comes from the bowl."
+   ],
+   "caveats": [
+    "Say 'gray or white' at hatching (species vary, some look peach)",
+    "Crop milk detail is secondary - skip it",
+    "Do not say humans turn pink from carrots; humans can turn slightly yellow-orange (carotenemia) - avoid the claim entirely"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/American_flamingo",
+    "https://en.wikipedia.org/wiki/Chilean_flamingo",
+    "https://www.birdfact.com/articles/baby-flamingos"
+   ],
+   "jokes": [],
+   "dur": 26.8,
+   "claim": "Flamingo chicks hatch with gray/white down; adults get pink from carotenoids (e.g. canthaxanthin) in algae and small invertebrates like brine shrimp, which they process and deposit in growing feathers. Full adult color takes about 2-3 years. Zoos add carotenoids to the diet, otherwise captive flamingos fade pale.",
+   "preview": "previews/flamingo-pellets-v5.mp4",
+   "poster": "previews/flamingo-pellets-v5.jpg",
+   "size_mb": 1.5
+  },
+  {
+   "id": "baumgartner-843-b5",
+   "title": "Skydivers Fall at 120 mph. He Hit 843. How?",
+   "type": "SURVIVAL",
+   "topic": "baumgartner",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "A typical skydiver falling belly-down tops out around 120 mph. On 14 October 2012, Felix Baumgartner stepped off a capsule 38,969 m (about 24 miles) above New Mexico and reached 1,357.6 km/h (843.6 mph, Mach 1.25), passing the speed of sound about 34 seconds into the fall. Up there the air is so thin that almost nothing slows you down; lower, thicker air slowed him again. (There were no lead weights in his suit.)\n\nSources:\nhttps://www.redbull.com/int-en/one-jump-eight-records-scientific-achievement\nhttps://en.wikipedia.org/wiki/Red_Bull_Stratos\nhttps://phys.org/news/2013-02-supersonic-skydiver-fell-faster-thought.html\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "felix baumgartner",
+    "red bull stratos",
+    "supersonic skydive",
+    "terminal velocity",
+    "highest skydive",
+    "stratosphere",
+    "stu tests",
+    "science shorts",
+    "physics"
+   ],
+   "approved_note": "partiya-5 (Gemini Orus, premium harakat), gate PASS, kontakt-varaq ko'rildi; foydalanuvchi 2026-12-18 'bajar'",
+   "notes": "",
+   "beats": [
+    "Skydivers fall at one hundred twenty miles per hour. He hit eight hundred forty-three. How?",
+    "I rode up with Felix Baumgartner, twenty-four miles above New Mexico. Up there, the air is almost gone.",
+    "He stepped off. Thirty-four seconds later, he was faster than sound. No engine, just gravity.",
+    "So what let him go that fast? A jet stream tailwind, lead weights in his suit, or thin air? Comment A, B, or C.",
+    "It's C, thin air. Almost nothing pushes back up there. Lower down, thicker air slowed him back down.",
+    "Verdict: air is the only brake on a fall."
+   ],
+   "caveats": [],
+   "sources": [],
+   "jokes": [],
+   "dur": 29.4,
+   "preview": "previews/baumgartner-843-b5.mp4",
+   "poster": "previews/baumgartner-843-b5.jpg",
+   "size_mb": 1.9
+  },
+  {
+   "id": "hodges-meteorite-b5",
+   "title": "Space Rocks Fall Daily. Only One Person Got Hurt.",
+   "type": "SURVIVAL",
+   "topic": "hodges",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "On 30 November 1954 in Sylacauga, Alabama, a meteorite about the size of a softball (about 8.5 lb) crashed through Ann Hodges' roof, bounced off a console radio and hit her side, leaving a huge bruise. She is the only person confirmed to have been injured by a direct meteorite hit (a 1992 fragment in Mbale, Uganda, hit a boy but caused no injury). Her landlady sued for the rock; the Hodgeses settled by paying $500 to keep it. It is now at the Alabama Museum of Natural History.\n\nSources:\nhttps://www.smithsonianmag.com/smithsonian-institution/1954-extraterrestrial-bruiser-shocked-alabama-woman-180973646/\nhttps://encyclopediaofalabama.org/article/hodges-meteorite-strike-sylacauga-aerolite/\nhttps://en.wikipedia.org/wiki/Sylacauga_(meteorite)\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "ann hodges",
+    "sylacauga meteorite",
+    "meteorite hit person",
+    "space rocks",
+    "meteorite",
+    "alabama 1954",
+    "stu tests",
+    "science shorts",
+    "space"
+   ],
+   "approved_note": "partiya-5 (Gemini Orus, premium harakat), gate PASS, kontakt-varaq ko'rildi; foydalanuvchi 2026-12-18 'bajar'",
+   "notes": "",
+   "beats": [
+    "Space rocks hit Earth every day. Only one person on record was hurt by one. How did she walk away?",
+    "A rock the size of a softball crashed through a roof in Alabama. Ann Hodges was napping on the couch below.",
+    "It bounced off something first. A lamp, the radio, or the ceiling fan? Comment A, B, or C.",
+    "It's B, the radio. It slowed the rock down. It still hit her side and left a bruise shaped like a pineapple.",
+    "Then her landlady sued for the rock. Ann paid five hundred dollars to keep it.",
+    "Verdict: the radio took the hit. She took the bruise."
+   ],
+   "caveats": [],
+   "sources": [],
+   "jokes": [],
+   "dur": 30.5,
+   "preview": "previews/hodges-meteorite-b5.mp4",
+   "poster": "previews/hodges-meteorite-b5.jpg",
+   "size_mb": 1.7
+  },
+  {
+   "id": "tardigrade-space-b5",
+   "title": "Space Kills in Seconds. These Animals Survived.",
+   "type": "SURVIVAL",
+   "topic": "tardigrade",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "In September 2007, about 3,000 dried-out tardigrades (water bears, under 1 mm long) rode on the outside of the FOTON-M3 capsule, exposed to open space at about 270 km for 10 days (Jönsson et al., Current Biology, 2008; ESA). Back on Earth they were rehydrated with water. Most of those exposed only to the vacuum came back to life; with full solar UV on top of the vacuum, only a few survived. (A person in a vacuum loses consciousness in about 15 seconds.)\n\nSources:\nhttps://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space\nhttps://www.cell.com/current-biology/pdf/S0960-9822(08)00805-1.pdf\nhttps://en.wikipedia.org/wiki/Tardigrades_in_space\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "tardigrades",
+    "water bears",
+    "tardigrades in space",
+    "foton-m3",
+    "survive space vacuum",
+    "extremophiles",
+    "stu tests",
+    "science shorts",
+    "biology"
+   ],
+   "approved_note": "partiya-5 (Gemini Orus, premium harakat), gate PASS, kontakt-varaq ko'rildi; foydalanuvchi 2026-12-18 'bajar'",
+   "notes": "",
+   "beats": [
+    "Open space knocks you out in seconds. These tiny animals sat out there for days, and lived. How?",
+    "Water bears, less than a millimeter long. Thousands of them rode on the outside of a space capsule.",
+    "They went up dried out, curled into a tiny barrel. Almost no water, almost no life.",
+    "Back on Earth, I added one thing to wake them up. Heat, light, or water? Comment A, B, or C.",
+    "It's C, just water. Most of them woke up and walked. Only the ones in full sunlight mostly died.",
+    "Verdict: space vacuum, fine. Sunlight, deadly."
+   ],
+   "caveats": [],
+   "sources": [],
+   "jokes": [],
+   "dur": 29.9,
+   "preview": "previews/tardigrade-space-b5.mp4",
+   "poster": "previews/tardigrade-space-b5.jpg",
+   "size_mb": 1.8
+  },
+  {
+   "id": "wombat-cubes-b5",
+   "title": "Wombats Are Round. Their Poop Is Cubes. How?",
+   "type": "MYTH",
+   "topic": "wombat",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Wombats produce cube-shaped droppings. Yang et al. (Soft Matter, 2021) studied wombat intestines: in the last part of the gut, the wall has stiffer and more flexible regions around its circumference. Uneven contractions press flat faces and corners while the feces dry out inside the intestine, before they leave the body. A round, soft tube squeezing evenly (like a toothpaste tube) gives round shapes instead.\n\nSources:\nhttps://doi.org/10.1039/D0SM01230K\nhttps://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/\nhttps://phys.org/news/2021-02-wombats-excrete-poop-cubes.html\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "wombat",
+    "wombat poop",
+    "cube poop",
+    "why is wombat poop cube shaped",
+    "australian animals",
+    "animal facts",
+    "stu tests",
+    "science shorts",
+    "biology"
+   ],
+   "approved_note": "partiya-5 (Gemini Orus, premium harakat), gate PASS, kontakt-varaq ko'rildi; foydalanuvchi 2026-12-18 'bajar'",
+   "notes": "",
+   "beats": [
+    "Wombats are round animals. Their poop comes out as cubes. How?",
+    "Scientists opened up a wombat's gut to find out. I held the flashlight. Early on, the poop is soft and round.",
+    "Near the end, the gut wall has stiff stripes and stretchy stripes, all the way around.",
+    "So where do the corners form? At the exit, inside the gut, or after it hits the air? Comment A, B, or C.",
+    "It's B, inside the gut. The stiff and stretchy parts squeeze unevenly and press flat faces and corners.",
+    "I tried it with toothpaste. Round, every time. Verdict: the gut makes the cubes."
+   ],
+   "caveats": [],
+   "sources": [],
+   "jokes": [],
+   "dur": 29.1,
+   "preview": "previews/wombat-cubes-b5.mp4",
+   "poster": "previews/wombat-cubes-b5.jpg",
+   "size_mb": 1.5
   }
  ],
  "recent": [
   {
+   "id": "98MCqmeRUGI",
+   "title": "Why Didn't His Hand Boil 19 Miles Up?",
+   "views": 95,
+   "likes": 0,
+   "comments": 0,
+   "published": "2026-12-18T16:00:15Z",
+   "avp": null
+  },
+  {
    "id": "o_VMCmcmfLA",
    "title": "18 Days Without Water. Most People Last About 3.",
-   "views": 412,
+   "views": 539,
    "likes": 10,
    "comments": 2,
    "published": "2026-12-17T21:42:59Z",
@@ -1677,7 +2140,7 @@
   {
    "id": "wY8PqCtzcSc",
    "title": "How Long Can You Survive Without Water? (Andreas Mihavecz)",
-   "views": 6,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "published": "2026-12-17T20:44:18Z",
@@ -1749,7 +2212,7 @@
   {
    "id": "tG3g_f8ao6c",
    "title": "He Stopped From 632 MPH in 1.4 Seconds. How?",
-   "views": 1337,
+   "views": 1338,
    "likes": 13,
    "comments": 0,
    "published": "2026-12-12T16:00:21Z",
@@ -1763,15 +2226,6 @@
    "comments": 0,
    "published": "2026-12-11T16:00:19Z",
    "avp": 52.7
-  },
-  {
-   "id": "e7aFWFRXoGI",
-   "title": "80 Minutes Under Ice, and She Lived. How?",
-   "views": 242,
-   "likes": 1,
-   "comments": 0,
-   "published": "2026-12-10T16:00:16Z",
-   "avp": 56.6
   }
  ]
 }
