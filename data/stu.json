@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-17T22:07:36Z",
+ "generated_at": "2026-12-18T05:26:10Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 108,
-  "views": 132095,
+  "views": 133116,
   "videos": 161
  },
  "queue": [
@@ -312,7 +312,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 1396,
-   "avp": 93.2
+   "avp": 109.5
   },
   {
    "id": "knuckles",
@@ -415,7 +415,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 223,
-   "avp": 106.5
+   "avp": 0.0
   },
   {
    "id": "sugar",
@@ -465,7 +465,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 307,
-   "avp": 61.3
+   "avp": 0.0
   },
   {
    "id": "quicksand",
@@ -516,7 +516,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 527,
-   "avp": 65.3
+   "avp": 29.1
   },
   {
    "id": "vulovic",
@@ -566,7 +566,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 444,
-   "avp": 49.2
+   "avp": 71.5
   },
   {
    "id": "brain",
@@ -1341,7 +1341,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1267,
+   "views": 1268,
    "avp": 106.6
   },
   {
@@ -1441,7 +1441,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1203,
+   "views": 1202,
    "avp": 70.9
   },
   {
@@ -1464,7 +1464,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1290,
+   "views": 1291,
    "avp": 56.2
   },
   {
@@ -1489,7 +1489,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1381,
+   "views": 1382,
    "avp": 62.1
   },
   {
@@ -1513,7 +1513,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1071,
+   "views": 1073,
    "avp": null
   },
   {
@@ -1537,7 +1537,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 993,
+   "views": 1011,
    "avp": null
   },
   {
@@ -1562,7 +1562,7 @@
    "approved_note": "2026-12-16 v4: qat'iy virality 84.3 (v2 qat'iy qayta baho 79.7); yangi matn (AI-klishelar olib tashlandi), S6 'could never' (can't -> CAN ASR xavfi), 199 wpm; ovoz: foydalanuvchi 'tanlovni o'zing qil' -> Whisper to'liq mos + ball + sekin temp S0=8 S1=3 S2=8 S3=2 S4=6 S5=6 S6=7; gate PASS, QA 16/16, kontakt-varaq ko'rildi; 2026-12-16 foydalanuvchi: 05:17 (UZT) da Public qilinsin -> slot_at 00:17 UTC",
    "notes": "",
    "privacy": "public",
-   "views": 1374,
+   "views": 1375,
    "avp": 58.0
   },
   {
@@ -1668,16 +1668,16 @@
   {
    "id": "o_VMCmcmfLA",
    "title": "18 Days Without Water. Most People Last About 3.",
-   "views": 12,
-   "likes": 0,
-   "comments": 0,
+   "views": 319,
+   "likes": 7,
+   "comments": 2,
    "published": "2026-12-17T21:42:59Z",
    "avp": null
   },
   {
    "id": "wY8PqCtzcSc",
    "title": "How Long Can You Survive Without Water? (Andreas Mihavecz)",
-   "views": 0,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "published": "2026-12-17T20:44:18Z",
@@ -1686,8 +1686,8 @@
   {
    "id": "i9iXVryKYkA",
    "title": "Sharks or Trees: Which Came First?",
-   "views": 993,
-   "likes": 7,
+   "views": 1011,
+   "likes": 8,
    "comments": 0,
    "published": "2026-12-17T16:00:00Z",
    "avp": null
@@ -1695,7 +1695,7 @@
   {
    "id": "Ql_Y9vet85I",
    "title": "Bananas Are Radioactive. Why Is Eating One Safe?",
-   "views": 1071,
+   "views": 1073,
    "likes": 5,
    "comments": 2,
    "published": "2026-12-16T16:00:10Z",
@@ -1704,7 +1704,7 @@
   {
    "id": "XUkdxhWCnbo",
    "title": "Why Couldn't This Whale Swallow a Diver?",
-   "views": 1374,
+   "views": 1375,
    "likes": 11,
    "comments": 2,
    "published": "2026-12-15T23:22:47Z",
@@ -1713,7 +1713,7 @@
   {
    "id": "3_g1bjsp6uA",
    "title": "You Shrink Every Day. Then You Grow Back.",
-   "views": 1381,
+   "views": 1382,
    "likes": 17,
    "comments": 0,
    "published": "2026-12-15T16:00:07Z",
@@ -1731,7 +1731,7 @@
   {
    "id": "sSmtcyUqToY",
    "title": "Alcohol Makes You Feel Warm. So Why Does Your Core Get Colder?",
-   "views": 1290,
+   "views": 1291,
    "likes": 18,
    "comments": 0,
    "published": "2026-12-14T16:00:23Z",
@@ -1740,7 +1740,7 @@
   {
    "id": "VVGTPyZu3zA",
    "title": "Violet Scatters More. So Why Isn't the Sky Purple?",
-   "views": 1203,
+   "views": 1202,
    "likes": 13,
    "comments": 2,
    "published": "2026-12-13T16:00:31Z",
