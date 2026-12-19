@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:08:21Z",
+ "generated_at": "2026-12-19T21:20:44Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
@@ -1612,7 +1612,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1381,
-   "avp": 61.8,
+   "avp": 61.1,
    "beats": [
     "[dramatic] Every day, you shrink. Every night, you grow back. How?",
     "I measured myself at breakfast, then at bedtime. Bedtime me was almost two centimeters shorter.",
@@ -1657,7 +1657,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1073,
-   "avp": 71.5,
+   "avp": 71.7,
    "beats": [
     "[dramatic] Bananas are radioactive. You eat them anyway. Why is that fine?",
     "I held a radiation counter over a pile of bananas. A few extra clicks. It's real.",
@@ -1701,7 +1701,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1020,
-   "avp": null,
+   "avp": 116.9,
    "beats": [
     "[dramatic] Sharks or trees. Which came first?",
     "Most people pick trees. Plants came first, right? Small ones did. Moss. But no real trees yet.",
@@ -1847,7 +1847,7 @@
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
    "privacy": "public",
-   "views": 726,
+   "views": 944,
    "avp": null,
    "beats": [
     "Everest is the highest mountain. But two others beat it. How?",
@@ -2126,8 +2126,8 @@
   {
    "id": "z-XtkXGTiM4",
    "title": "Everest Is the Highest Mountain. 2 Others Beat It.",
-   "views": 726,
-   "likes": 6,
+   "views": 944,
+   "likes": 5,
    "comments": 0,
    "published": "2026-12-19T16:00:03Z",
    "avp": null
@@ -2144,11 +2144,11 @@
   {
    "id": "o_VMCmcmfLA",
    "title": "18 Days Without Water. Most People Last About 3.",
-   "views": 1195,
+   "views": 1194,
    "likes": 15,
    "comments": 2,
    "published": "2026-12-17T21:42:59Z",
-   "avp": null
+   "avp": 57.6
   },
   {
    "id": "wY8PqCtzcSc",
@@ -2157,7 +2157,7 @@
    "likes": 0,
    "comments": 0,
    "published": "2026-12-17T20:44:18Z",
-   "avp": null
+   "avp": 44.0
   },
   {
    "id": "i9iXVryKYkA",
@@ -2166,7 +2166,7 @@
    "likes": 8,
    "comments": 0,
    "published": "2026-12-17T16:00:00Z",
-   "avp": null
+   "avp": 116.9
   },
   {
    "id": "Ql_Y9vet85I",
@@ -2175,7 +2175,7 @@
    "likes": 5,
    "comments": 2,
    "published": "2026-12-16T16:00:10Z",
-   "avp": 71.5
+   "avp": 71.7
   },
   {
    "id": "XUkdxhWCnbo",
@@ -2193,7 +2193,7 @@
    "likes": 17,
    "comments": 0,
    "published": "2026-12-15T16:00:07Z",
-   "avp": 61.8
+   "avp": 61.1
   },
   {
    "id": "qn-BfPsfNGU",
