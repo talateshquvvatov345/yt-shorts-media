@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:00:49Z",
+ "generated_at": "2026-12-19T05:15:54Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
@@ -261,7 +261,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 367,
-   "avp": 49.4
+   "avp": 41.8
   },
   {
    "id": "breath",
@@ -516,7 +516,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 527,
-   "avp": 29.1
+   "avp": 36.1
   },
   {
    "id": "vulovic",
@@ -566,7 +566,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 444,
-   "avp": 71.5
+   "avp": 62.4
   },
   {
    "id": "brain",
@@ -616,7 +616,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 446,
-   "avp": 57.3
+   "avp": 54.4
   },
   {
    "id": "lightning",
@@ -1802,7 +1802,7 @@
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
    "privacy": "public",
-   "views": 358,
+   "views": 619,
    "avp": null,
    "beats": [
     "Nineteen miles up, water boils at body temperature. So why didn't his hand boil?",
@@ -2125,8 +2125,8 @@
   {
    "id": "98MCqmeRUGI",
    "title": "Why Didn't His Hand Boil 19 Miles Up?",
-   "views": 358,
-   "likes": 2,
+   "views": 619,
+   "likes": 7,
    "comments": 0,
    "published": "2026-12-18T16:00:15Z",
    "avp": null
@@ -2134,8 +2134,8 @@
   {
    "id": "o_VMCmcmfLA",
    "title": "18 Days Without Water. Most People Last About 3.",
-   "views": 667,
-   "likes": 11,
+   "views": 725,
+   "likes": 10,
    "comments": 2,
    "published": "2026-12-17T21:42:59Z",
    "avp": null
