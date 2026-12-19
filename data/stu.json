@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-19T05:15:54Z",
+ "generated_at": "2026-12-19T12:12:43Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
-  "subs": 108,
-  "views": 133554,
+  "subs": 109,
+  "views": 133868,
   "videos": 162
  },
  "queue": [
@@ -1611,7 +1611,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1380,
+   "views": 1381,
    "avp": 61.8,
    "beats": [
     "[dramatic] Every day, you shrink. Every night, you grow back. How?",
@@ -1802,7 +1802,7 @@
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
    "privacy": "public",
-   "views": 619,
+   "views": 751,
    "avp": null,
    "beats": [
     "Nineteen miles up, water boils at body temperature. So why didn't his hand boil?",
@@ -2125,7 +2125,7 @@
   {
    "id": "98MCqmeRUGI",
    "title": "Why Didn't His Hand Boil 19 Miles Up?",
-   "views": 619,
+   "views": 751,
    "likes": 7,
    "comments": 0,
    "published": "2026-12-18T16:00:15Z",
@@ -2134,8 +2134,8 @@
   {
    "id": "o_VMCmcmfLA",
    "title": "18 Days Without Water. Most People Last About 3.",
-   "views": 725,
-   "likes": 10,
+   "views": 873,
+   "likes": 14,
    "comments": 2,
    "published": "2026-12-17T21:42:59Z",
    "avp": null
@@ -2179,7 +2179,7 @@
   {
    "id": "3_g1bjsp6uA",
    "title": "You Shrink Every Day. Then You Grow Back.",
-   "views": 1380,
+   "views": 1381,
    "likes": 17,
    "comments": 0,
    "published": "2026-12-15T16:00:07Z",
