@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-20T05:04:25Z",
+ "generated_at": "2026-12-20T12:20:36Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 109,
-  "views": 135073,
+  "views": 136081,
   "videos": 163
  },
  "queue": [
@@ -1656,7 +1656,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1073,
+   "views": 1074,
    "avp": 71.7,
    "beats": [
     "[dramatic] Bananas are radioactive. You eat them anyway. Why is that fine?",
@@ -1847,7 +1847,7 @@
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
    "privacy": "public",
-   "views": 969,
+   "views": 971,
    "avp": null,
    "beats": [
     "Everest is the highest mountain. But two others beat it. How?",
@@ -2126,7 +2126,7 @@
   {
    "id": "z-XtkXGTiM4",
    "title": "Everest Is the Highest Mountain. 2 Others Beat It.",
-   "views": 969,
+   "views": 971,
    "likes": 5,
    "comments": 0,
    "published": "2026-12-19T16:00:03Z",
@@ -2171,7 +2171,7 @@
   {
    "id": "Ql_Y9vet85I",
    "title": "Bananas Are Radioactive. Why Is Eating One Safe?",
-   "views": 1073,
+   "views": 1074,
    "likes": 5,
    "comments": 2,
    "published": "2026-12-16T16:00:10Z",
