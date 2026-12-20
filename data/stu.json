@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:20:44Z",
+ "generated_at": "2026-12-20T05:04:25Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
@@ -312,7 +312,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 1397,
-   "avp": 109.5
+   "avp": 112.0
   },
   {
    "id": "knuckles",
@@ -363,7 +363,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 1241,
-   "avp": 66.7
+   "avp": 0.0
   },
   {
    "id": "space",
@@ -516,7 +516,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 527,
-   "avp": 36.1
+   "avp": null
   },
   {
    "id": "vulovic",
@@ -566,7 +566,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 444,
-   "avp": 62.4
+   "avp": 76.8
   },
   {
    "id": "brain",
@@ -616,7 +616,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 446,
-   "avp": 54.4
+   "avp": 58.0
   },
   {
    "id": "lightning",
@@ -665,7 +665,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 585,
-   "avp": 122.8
+   "avp": 67.3
   },
   {
    "id": "goldfish",
@@ -765,7 +765,7 @@
    "size_mb": 1.8,
    "privacy": "public",
    "views": 378,
-   "avp": 50.5
+   "avp": 31.1
   },
   {
    "id": "hammer-feather",
@@ -1521,7 +1521,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1202,
+   "views": 1203,
    "avp": 71.0,
    "beats": [
     "[dramatic] Violet light scatters more than blue. So why isn't the sky purple?",
@@ -1847,7 +1847,7 @@
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
    "privacy": "public",
-   "views": 944,
+   "views": 969,
    "avp": null,
    "beats": [
     "Everest is the highest mountain. But two others beat it. How?",
@@ -2126,7 +2126,7 @@
   {
    "id": "z-XtkXGTiM4",
    "title": "Everest Is the Highest Mountain. 2 Others Beat It.",
-   "views": 944,
+   "views": 969,
    "likes": 5,
    "comments": 0,
    "published": "2026-12-19T16:00:03Z",
@@ -2153,7 +2153,7 @@
   {
    "id": "wY8PqCtzcSc",
    "title": "How Long Can You Survive Without Water? (Andreas Mihavecz)",
-   "views": 9,
+   "views": 10,
    "likes": 0,
    "comments": 0,
    "published": "2026-12-17T20:44:18Z",
@@ -2216,7 +2216,7 @@
   {
    "id": "VVGTPyZu3zA",
    "title": "Violet Scatters More. So Why Isn't the Sky Purple?",
-   "views": 1202,
+   "views": 1203,
    "likes": 13,
    "comments": 2,
    "published": "2026-12-13T16:00:31Z",
