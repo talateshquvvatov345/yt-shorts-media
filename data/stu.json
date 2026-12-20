@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-20T12:20:36Z",
+ "generated_at": "2026-12-20T21:38:28Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 109,
-  "views": 136081,
-  "videos": 163
+  "views": 136091,
+  "videos": 164
  },
  "queue": [
   {
@@ -211,7 +211,7 @@
    "size_mb": 1.8,
    "privacy": "public",
    "views": 1411,
-   "avp": 0.0
+   "avp": 98.8
   },
   {
    "id": "drain",
@@ -1565,7 +1565,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1293,
+   "views": 1294,
    "avp": 56.2,
    "beats": [
     "[dramatic] Alcohol makes you feel warmer. Your core gets cooler. How?",
@@ -1701,7 +1701,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1020,
-   "avp": 116.9,
+   "avp": 116.6,
    "beats": [
     "[dramatic] Sharks or trees. Which came first?",
     "Most people pick trees. Plants came first, right? Small ones did. Moss. But no real trees yet.",
@@ -1803,7 +1803,7 @@
    "notes": "",
    "privacy": "public",
    "views": 758,
-   "avp": null,
+   "avp": 48.1,
    "beats": [
     "Nineteen miles up, water boils at body temperature. So why didn't his hand boil?",
     "Joe Kittinger, nineteen sixty. On the way up, the seal on his right glove failed. He told no one, so they wouldn't stop the jump.",
@@ -1847,7 +1847,7 @@
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
    "privacy": "public",
-   "views": 971,
+   "views": 975,
    "avp": null,
    "beats": [
     "Everest is the highest mountain. But two others beat it. How?",
@@ -1878,7 +1878,7 @@
    "type": "WHAT IF",
    "topic": "venus-day",
    "status": "scheduled",
-   "publish_at": "2026-12-20T16:00:00.000Z",
+   "publish_at": "2026-12-21T16:00:00.000Z",
    "video_id": "UyJsryXQ0mU",
    "description": "Venus takes about 243 Earth days to spin once but only about 225 Earth days to orbit the Sun, and it spins backwards compared with most planets, so on Venus the Sun rises in the west (NASA). Guess in the comments how long it is from one sunrise to the next.\n\nSources: https://science.nasa.gov/venus/venus-facts/, https://spaceplace.nasa.gov/all-about-venus/en/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
@@ -1924,7 +1924,7 @@
    "type": "MYTH",
    "topic": "flamingo-gray",
    "status": "scheduled",
-   "publish_at": "2026-12-21T16:00:00.000Z",
+   "publish_at": "2026-12-22T16:00:00.000Z",
    "video_id": "ZcJzCVNXxTE",
    "description": "Wild flamingos get their pink from carotenoid pigments in algae and tiny shrimp. New feathers grow in pale without them. So what keeps zoo flamingos pink on dry pellets? Guess in the comments, then check the label.\n\nSources: https://en.wikipedia.org/wiki/Flamingo, https://mazuri.com/products/mazuri-flamingo-complete-diet, https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfCFR/CFRSearch.cfm?fr=73.75\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
@@ -1972,7 +1972,7 @@
    "type": "SURVIVAL",
    "topic": "baumgartner",
    "status": "scheduled",
-   "publish_at": "2026-12-22T16:00:00.000Z",
+   "publish_at": "2026-12-23T16:00:00.000Z",
    "video_id": "C2JSkvloT0E",
    "description": "A typical skydiver falling belly-down tops out around 120 mph. On 14 October 2012, Felix Baumgartner stepped off a capsule 38,969 m (about 24 miles) above New Mexico and reached 1,357.6 km/h (843.6 mph, Mach 1.25), passing the speed of sound about 34 seconds into the fall. Up there the air is so thin that almost nothing slows you down; lower, thicker air slowed him again. (There were no lead weights in his suit.)\n\nSources:\nhttps://www.redbull.com/int-en/one-jump-eight-records-scientific-achievement\nhttps://en.wikipedia.org/wiki/Red_Bull_Stratos\nhttps://phys.org/news/2013-02-supersonic-skydiver-fell-faster-thought.html\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
@@ -2124,9 +2124,18 @@
  ],
  "recent": [
   {
+   "id": "h2q0PsjGJ1o",
+   "title": "What If One Man Knew How the Titanic Sinks?",
+   "views": 22,
+   "likes": 0,
+   "comments": 1,
+   "published": "2026-12-20T21:29:42Z",
+   "avp": null
+  },
+  {
    "id": "z-XtkXGTiM4",
    "title": "Everest Is the Highest Mountain. 2 Others Beat It.",
-   "views": 971,
+   "views": 975,
    "likes": 5,
    "comments": 0,
    "published": "2026-12-19T16:00:03Z",
@@ -2139,16 +2148,16 @@
    "likes": 7,
    "comments": 0,
    "published": "2026-12-18T16:00:15Z",
-   "avp": null
+   "avp": 48.1
   },
   {
    "id": "o_VMCmcmfLA",
    "title": "18 Days Without Water. Most People Last About 3.",
-   "views": 1194,
+   "views": 1193,
    "likes": 15,
    "comments": 2,
    "published": "2026-12-17T21:42:59Z",
-   "avp": 57.6
+   "avp": 58.4
   },
   {
    "id": "wY8PqCtzcSc",
@@ -2157,7 +2166,7 @@
    "likes": 0,
    "comments": 0,
    "published": "2026-12-17T20:44:18Z",
-   "avp": 44.0
+   "avp": 38.1
   },
   {
    "id": "i9iXVryKYkA",
@@ -2166,7 +2175,7 @@
    "likes": 8,
    "comments": 0,
    "published": "2026-12-17T16:00:00Z",
-   "avp": 116.9
+   "avp": 116.6
   },
   {
    "id": "Ql_Y9vet85I",
@@ -2207,7 +2216,7 @@
   {
    "id": "sSmtcyUqToY",
    "title": "Alcohol Makes You Feel Warm. So Why Does Your Core Get Colder?",
-   "views": 1293,
+   "views": 1294,
    "likes": 18,
    "comments": 0,
    "published": "2026-12-14T16:00:23Z",
@@ -2221,15 +2230,6 @@
    "comments": 2,
    "published": "2026-12-13T16:00:31Z",
    "avp": 71.0
-  },
-  {
-   "id": "tG3g_f8ao6c",
-   "title": "He Stopped From 632 MPH in 1.4 Seconds. How?",
-   "views": 1338,
-   "likes": 13,
-   "comments": 0,
-   "published": "2026-12-12T16:00:21Z",
-   "avp": 58.7
   }
  ]
 }
