@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-20T21:38:28Z",
+ "generated_at": "2026-12-21T05:43:12Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
-  "subs": 109,
-  "views": 136091,
+  "subs": 110,
+  "views": 136104,
   "videos": 164
  },
  "queue": [
@@ -312,7 +312,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 1397,
-   "avp": 112.0
+   "avp": 148.9
   },
   {
    "id": "knuckles",
@@ -616,7 +616,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 446,
-   "avp": 58.0
+   "avp": 95.5
   },
   {
    "id": "lightning",
@@ -665,7 +665,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 585,
-   "avp": 67.3
+   "avp": 56.6
   },
   {
    "id": "goldfish",
@@ -715,7 +715,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 274,
-   "avp": 62.5
+   "avp": 43.0
   },
   {
    "id": "poon-lim-133",
@@ -765,7 +765,7 @@
    "size_mb": 1.8,
    "privacy": "public",
    "views": 378,
-   "avp": 31.1
+   "avp": 25.4
   },
   {
    "id": "hammer-feather",
@@ -1565,7 +1565,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1294,
+   "views": 1296,
    "avp": 56.2,
    "beats": [
     "[dramatic] Alcohol makes you feel warmer. Your core gets cooler. How?",
@@ -1847,7 +1847,7 @@
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
    "privacy": "public",
-   "views": 975,
+   "views": 1024,
    "avp": null,
    "beats": [
     "Everest is the highest mountain. But two others beat it. How?",
@@ -2126,8 +2126,8 @@
   {
    "id": "h2q0PsjGJ1o",
    "title": "What If One Man Knew How the Titanic Sinks?",
-   "views": 22,
-   "likes": 0,
+   "views": 1110,
+   "likes": 14,
    "comments": 1,
    "published": "2026-12-20T21:29:42Z",
    "avp": null
@@ -2135,8 +2135,8 @@
   {
    "id": "z-XtkXGTiM4",
    "title": "Everest Is the Highest Mountain. 2 Others Beat It.",
-   "views": 975,
-   "likes": 5,
+   "views": 1024,
+   "likes": 6,
    "comments": 0,
    "published": "2026-12-19T16:00:03Z",
    "avp": null
@@ -2216,7 +2216,7 @@
   {
    "id": "sSmtcyUqToY",
    "title": "Alcohol Makes You Feel Warm. So Why Does Your Core Get Colder?",
-   "views": 1294,
+   "views": 1296,
    "likes": 18,
    "comments": 0,
    "published": "2026-12-14T16:00:23Z",
