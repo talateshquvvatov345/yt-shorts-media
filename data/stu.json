@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T05:43:12Z",
+ "generated_at": "2026-12-21T15:27:22Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
@@ -1341,7 +1341,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1268,
+   "views": 1269,
    "avp": 106.6,
    "beats": [
     "[dramatic] Chili burns your mouth. But the pepper isn't even warm. How?",
@@ -1847,7 +1847,7 @@
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
    "privacy": "public",
-   "views": 1024,
+   "views": 1041,
    "avp": null,
    "beats": [
     "Everest is the highest mountain. But two others beat it. How?",
@@ -2126,7 +2126,7 @@
   {
    "id": "h2q0PsjGJ1o",
    "title": "What If One Man Knew How the Titanic Sinks?",
-   "views": 1110,
+   "views": 1152,
    "likes": 14,
    "comments": 1,
    "published": "2026-12-20T21:29:42Z",
@@ -2135,7 +2135,7 @@
   {
    "id": "z-XtkXGTiM4",
    "title": "Everest Is the Highest Mountain. 2 Others Beat It.",
-   "views": 1024,
+   "views": 1041,
    "likes": 6,
    "comments": 0,
    "published": "2026-12-19T16:00:03Z",
