@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-22T14:04:50Z",
+ "generated_at": "2026-12-22T23:10:03Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 110,
-  "views": 138039,
-  "videos": 166
+  "views": 139325,
+  "videos": 169
  },
  "queue": [
   {
@@ -1847,8 +1847,8 @@
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
    "privacy": "public",
-   "views": 1041,
-   "avp": 66.3,
+   "views": 1042,
+   "avp": 68.6,
    "beats": [
     "Everest is the highest mountain. But two others beat it. How?",
     "I raced all three. First race, sea level. Everest wins it, at about nine kilometers above the waves.",
@@ -1893,7 +1893,7 @@
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
    "privacy": "public",
-   "views": 759,
+   "views": 762,
    "avp": null,
    "beats": [
     "The Sun rises in the west on Venus. Why?",
@@ -1921,7 +1921,7 @@
    "title": "Zoo Flamingos Eat Dry Pellets. Why Are They Pink?",
    "type": "MYTH",
    "topic": "flamingo-gray",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-22T16:00:00.000Z",
    "video_id": "wWsdWQvA9po",
    "description": "Wild flamingos get their pink from carotenoid pigments in algae and tiny shrimp. New feathers grow in pale without them. So what keeps zoo flamingos pink on dry pellets? Guess in the comments, then check the label.\n\nSources: https://en.wikipedia.org/wiki/Flamingo, https://mazuri.com/products/mazuri-flamingo-complete-diet, https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfCFR/CFRSearch.cfm?fr=73.75\n\n#shorts #science\n\nNew test every week on Stu Tests.",
@@ -1957,11 +1957,9 @@
    "jokes": [],
    "dur": 26.8,
    "claim": "Flamingo chicks hatch with gray/white down; adults get pink from carotenoids (e.g. canthaxanthin) in algae and small invertebrates like brine shrimp, which they process and deposit in growing feathers. Full adult color takes about 2-3 years. Zoos add carotenoids to the diet, otherwise captive flamingos fade pale.",
-   "preview": "previews/flamingo-pellets-v5.mp4",
-   "poster": "previews/flamingo-pellets-v5.jpg",
    "size_mb": 1.5,
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 889,
    "avp": null
   },
   {
@@ -2051,9 +2049,9 @@
    "title": "Space Kills in Seconds. These Animals Survived.",
    "type": "SURVIVAL",
    "topic": "tardigrade",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-25T16:00:00.000Z",
+   "video_id": "yiyO8KpTu8w",
    "description": "In September 2007, about 3,000 dried-out tardigrades (water bears, under 1 mm long) rode on the outside of the FOTON-M3 capsule, exposed to open space at about 270 km for 10 days (Jönsson et al., Current Biology, 2008; ESA). Back on Earth they were rehydrated with water. Most of those exposed only to the vacuum came back to life; with full solar UV on top of the vacuum, only a few survived. (A person in a vacuum loses consciousness in about 15 seconds.)\n\nSources:\nhttps://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space\nhttps://www.cell.com/current-biology/pdf/S0960-9822(08)00805-1.pdf\nhttps://en.wikipedia.org/wiki/Tardigrades_in_space\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "tardigrades",
@@ -2082,7 +2080,10 @@
    "dur": 29.9,
    "preview": "previews/tardigrade-space-b5.mp4",
    "poster": "previews/tardigrade-space-b5.jpg",
-   "size_mb": 1.8
+   "size_mb": 1.8,
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "wombat-cubes-b5",
@@ -2176,9 +2177,36 @@
  ],
  "recent": [
   {
+   "id": "WoCVsayuIfE",
+   "title": "Doctors Found 27 Contact Lenses in One Woman's Eye",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "published": "2026-12-22T23:08:28Z",
+   "avp": null
+  },
+  {
+   "id": "tPqHImwN3S4",
+   "title": "12 People Who Survived the Impossible",
+   "views": 7,
+   "likes": 0,
+   "comments": 1,
+   "published": "2026-12-22T16:21:42Z",
+   "avp": null
+  },
+  {
+   "id": "wWsdWQvA9po",
+   "title": "Zoo Flamingos Eat Dry Pellets. Why Are They Pink?",
+   "views": 889,
+   "likes": 10,
+   "comments": 0,
+   "published": "2026-12-22T16:00:14Z",
+   "avp": null
+  },
+  {
    "id": "_ljkh0bYR4c",
    "title": "You're Not Cleaning Your Ear. You're Plugging It.",
-   "views": 1179,
+   "views": 1235,
    "likes": 7,
    "comments": 0,
    "published": "2026-12-22T00:24:25Z",
@@ -2187,7 +2215,7 @@
   {
    "id": "UyJsryXQ0mU",
    "title": "On Venus, the Sun Rises in the West. Why?",
-   "views": 759,
+   "views": 762,
    "likes": 5,
    "comments": 0,
    "published": "2026-12-21T16:00:24Z",
@@ -2196,20 +2224,20 @@
   {
    "id": "h2q0PsjGJ1o",
    "title": "What If One Man Knew How the Titanic Sinks?",
-   "views": 1218,
+   "views": 1221,
    "likes": 14,
    "comments": 1,
    "published": "2026-12-20T21:29:42Z",
-   "avp": null
+   "avp": 66.9
   },
   {
    "id": "z-XtkXGTiM4",
    "title": "Everest Is the Highest Mountain. 2 Others Beat It.",
-   "views": 1041,
+   "views": 1042,
    "likes": 6,
    "comments": 0,
    "published": "2026-12-19T16:00:03Z",
-   "avp": 66.3
+   "avp": 68.6
   },
   {
    "id": "98MCqmeRUGI",
@@ -2255,33 +2283,6 @@
    "comments": 2,
    "published": "2026-12-16T16:00:10Z",
    "avp": 71.8
-  },
-  {
-   "id": "XUkdxhWCnbo",
-   "title": "Why Couldn't This Whale Swallow a Diver?",
-   "views": 1377,
-   "likes": 11,
-   "comments": 2,
-   "published": "2026-12-15T23:22:47Z",
-   "avp": 55.9
-  },
-  {
-   "id": "3_g1bjsp6uA",
-   "title": "You Shrink Every Day. Then You Grow Back.",
-   "views": 1381,
-   "likes": 17,
-   "comments": 0,
-   "published": "2026-12-15T16:00:07Z",
-   "avp": 61.1
-  },
-  {
-   "id": "qn-BfPsfNGU",
-   "title": "What Happens If You Don't Eat for a Year? (Day by Day)",
-   "views": 11,
-   "likes": 0,
-   "comments": 1,
-   "published": "2026-12-15T02:06:23Z",
-   "avp": 21.5
   }
  ]
 }
