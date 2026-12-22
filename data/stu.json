@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-22T00:38:40Z",
+ "generated_at": "2026-12-22T09:50:31Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 110,
-  "views": 137314,
+  "views": 138039,
   "videos": 166
  },
  "queue": [
@@ -1893,7 +1893,7 @@
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
    "privacy": "public",
-   "views": 646,
+   "views": 756,
    "avp": null,
    "beats": [
     "The Sun rises in the west on Venus. Why?",
@@ -1921,9 +1921,9 @@
    "title": "Zoo Flamingos Eat Dry Pellets. Why Are They Pink?",
    "type": "MYTH",
    "topic": "flamingo-gray",
-   "status": "scheduled",
-   "publish_at": "2026-12-22T16:00:00.000Z",
-   "video_id": "ZcJzCVNXxTE",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
    "description": "Wild flamingos get their pink from carotenoid pigments in algae and tiny shrimp. New feathers grow in pale without them. So what keeps zoo flamingos pink on dry pellets? Guess in the comments, then check the label.\n\nSources: https://en.wikipedia.org/wiki/Flamingo, https://mazuri.com/products/mazuri-flamingo-complete-diet, https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfCFR/CFRSearch.cfm?fr=73.75\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "why are flamingos pink",
@@ -1934,7 +1934,7 @@
     "zoo flamingo",
     "canthaxanthin"
    ],
-   "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
+   "approved_note": "subtitr xavfsiz zonada qayta render (2026-12-22 audit): gate PASS, kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-22",
    "notes": "",
    "beats": [
     "Zoo flamingos eat dry pellets. So why are they still pink?",
@@ -1969,9 +1969,9 @@
    "title": "Skydivers Fall at 120 mph. He Hit 843. How?",
    "type": "SURVIVAL",
    "topic": "baumgartner",
-   "status": "scheduled",
-   "publish_at": "2026-12-23T16:00:00.000Z",
-   "video_id": "C2JSkvloT0E",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
    "description": "A typical skydiver falling belly-down tops out around 120 mph. On 14 October 2012, Felix Baumgartner stepped off a capsule 38,969 m (about 24 miles) above New Mexico and reached 1,357.6 km/h (843.6 mph, Mach 1.25), passing the speed of sound about 34 seconds into the fall. Up there the air is so thin that almost nothing slows you down; lower, thicker air slowed him again. (There were no lead weights in his suit.)\n\nSources:\nhttps://www.redbull.com/int-en/one-jump-eight-records-scientific-achievement\nhttps://en.wikipedia.org/wiki/Red_Bull_Stratos\nhttps://phys.org/news/2013-02-supersonic-skydiver-fell-faster-thought.html\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "felix baumgartner",
@@ -1984,7 +1984,7 @@
     "science shorts",
     "physics"
    ],
-   "approved_note": "partiya-5 (Gemini Orus, premium harakat), gate PASS, kontakt-varaq ko'rildi; foydalanuvchi 2026-12-18 'bajar'",
+   "approved_note": "subtitr xavfsiz zonada qayta render (2026-12-22 audit): gate PASS, kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-22",
    "notes": "",
    "beats": [
     "Skydivers fall at one hundred twenty miles per hour. He hit eight hundred forty-three. How?",
@@ -2007,12 +2007,12 @@
   },
   {
    "id": "hodges-meteorite-b5",
-   "title": "Space Rocks Fall Daily. Only One Person Got Hurt.",
+   "title": "A Space Rock Hit Her at Home. How Did She Live?",
    "type": "SURVIVAL",
    "topic": "hodges",
-   "status": "scheduled",
-   "publish_at": "2026-12-24T16:00:00.000Z",
-   "video_id": "jKO9HX6OLMM",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
    "description": "On 30 November 1954 in Sylacauga, Alabama, a meteorite about the size of a softball (about 8.5 lb) crashed through Ann Hodges' roof, bounced off a console radio and hit her side, leaving a huge bruise. She is the only person confirmed to have been injured by a direct meteorite hit (a 1992 fragment in Mbale, Uganda, hit a boy but caused no injury). Her landlady sued for the rock; the Hodgeses settled by paying $500 to keep it. It is now at the Alabama Museum of Natural History.\n\nSources:\nhttps://www.smithsonianmag.com/smithsonian-institution/1954-extraterrestrial-bruiser-shocked-alabama-woman-180973646/\nhttps://encyclopediaofalabama.org/article/hodges-meteorite-strike-sylacauga-aerolite/\nhttps://en.wikipedia.org/wiki/Sylacauga_(meteorite)\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "ann hodges",
@@ -2025,7 +2025,7 @@
     "science shorts",
     "space"
    ],
-   "approved_note": "partiya-5 (Gemini Orus, premium harakat), gate PASS, kontakt-varaq ko'rildi; foydalanuvchi 2026-12-18 'bajar'",
+   "approved_note": "subtitr xavfsiz zonada qayta render (2026-12-22 audit): gate PASS, kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-22",
    "notes": "",
    "beats": [
     "Space rocks hit Earth every day. Only one person on record was hurt by one. How did she walk away?",
@@ -2066,7 +2066,7 @@
     "science shorts",
     "biology"
    ],
-   "approved_note": "partiya-5 (Gemini Orus, premium harakat), gate PASS, kontakt-varaq ko'rildi; foydalanuvchi 2026-12-18 'bajar'",
+   "approved_note": "subtitr xavfsiz zonada qayta render (2026-12-22 audit): gate PASS, kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-22",
    "notes": "",
    "beats": [
     "Open space knocks you out in seconds. These tiny animals sat out there for days, and lived. How?",
@@ -2104,7 +2104,7 @@
     "science shorts",
     "biology"
    ],
-   "approved_note": "partiya-5 (Gemini Orus, premium harakat), gate PASS, kontakt-varaq ko'rildi; foydalanuvchi 2026-12-18 'bajar'",
+   "approved_note": "subtitr xavfsiz zonada qayta render (2026-12-22 audit): gate PASS, kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-22",
    "notes": "",
    "beats": [
     "Wombats are round animals. Their poop comes out as cubes. How?",
@@ -2127,8 +2127,8 @@
   {
    "id": "_ljkh0bYR4c",
    "title": "You're Not Cleaning Your Ear. You're Plugging It.",
-   "views": 88,
-   "likes": 0,
+   "views": 1155,
+   "likes": 6,
    "comments": 0,
    "published": "2026-12-22T00:24:25Z",
    "avp": null
@@ -2136,7 +2136,7 @@
   {
    "id": "UyJsryXQ0mU",
    "title": "On Venus, the Sun Rises in the West. Why?",
-   "views": 646,
+   "views": 756,
    "likes": 5,
    "comments": 0,
    "published": "2026-12-21T16:00:24Z",
@@ -2145,7 +2145,7 @@
   {
    "id": "h2q0PsjGJ1o",
    "title": "What If One Man Knew How the Titanic Sinks?",
-   "views": 1202,
+   "views": 1215,
    "likes": 14,
    "comments": 1,
    "published": "2026-12-20T21:29:42Z",
