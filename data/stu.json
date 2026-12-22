@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-21T15:27:22Z",
+ "generated_at": "2026-12-22T00:38:40Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 110,
-  "views": 136104,
-  "videos": 164
+  "views": 137314,
+  "videos": 166
  },
  "queue": [
   {
@@ -110,7 +110,7 @@
    "size_mb": 1.9,
    "privacy": "public",
    "views": 1273,
-   "avp": 25.5
+   "avp": 20.3
   },
   {
    "id": "coldwater",
@@ -161,7 +161,7 @@
    "size_mb": 1.7,
    "privacy": "public",
    "views": 83,
-   "avp": 0.0
+   "avp": null
   },
   {
    "id": "hotroom",
@@ -465,7 +465,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 307,
-   "avp": 0.0
+   "avp": null
   },
   {
    "id": "quicksand",
@@ -665,7 +665,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 585,
-   "avp": 56.6
+   "avp": 0.0
   },
   {
    "id": "goldfish",
@@ -715,7 +715,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 274,
-   "avp": 43.0
+   "avp": 44.3
   },
   {
    "id": "poon-lim-133",
@@ -765,7 +765,7 @@
    "size_mb": 1.8,
    "privacy": "public",
    "views": 378,
-   "avp": 25.4
+   "avp": null
   },
   {
    "id": "hammer-feather",
@@ -814,7 +814,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 1326,
-   "avp": 69.5
+   "avp": 63.4
   },
   {
    "id": "messner-no-oxygen",
@@ -1657,7 +1657,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1074,
-   "avp": 71.7,
+   "avp": 71.8,
    "beats": [
     "[dramatic] Bananas are radioactive. You eat them anyway. Why is that fine?",
     "I held a radiation counter over a pile of bananas. A few extra clicks. It's real.",
@@ -1745,7 +1745,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1377,
-   "avp": 56.0,
+   "avp": 55.9,
    "beats": [
     "A humpback can weigh forty tons. Why couldn't it swallow this diver?",
     "I'm Michael Packard for this one. Lobster diver, Cape Cod. I'm down there working, and a feeding whale comes up behind me.",
@@ -1802,8 +1802,8 @@
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
    "privacy": "public",
-   "views": 758,
-   "avp": 48.1,
+   "views": 759,
+   "avp": 48.5,
    "beats": [
     "Nineteen miles up, water boils at body temperature. So why didn't his hand boil?",
     "Joe Kittinger, nineteen sixty. On the way up, the seal on his right glove failed. He told no one, so they wouldn't stop the jump.",
@@ -1848,7 +1848,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1041,
-   "avp": null,
+   "avp": 66.3,
    "beats": [
     "Everest is the highest mountain. But two others beat it. How?",
     "I raced all three. First race, sea level. Everest wins it, at about nine kilometers above the waves.",
@@ -1877,7 +1877,7 @@
    "title": "On Venus, the Sun Rises in the West. Why?",
    "type": "WHAT IF",
    "topic": "venus-day",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-21T16:00:00.000Z",
    "video_id": "UyJsryXQ0mU",
    "description": "Venus takes about 243 Earth days to spin once but only about 225 Earth days to orbit the Sun, and it spins backwards compared with most planets, so on Venus the Sun rises in the west (NASA). Guess in the comments how long it is from one sunrise to the next.\n\nSources: https://science.nasa.gov/venus/venus-facts/, https://spaceplace.nasa.gov/all-about-venus/en/\n\n#shorts #science\n\nNew test every week on Stu Tests.",
@@ -1892,8 +1892,8 @@
    ],
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 646,
    "avp": null,
    "beats": [
     "The Sun rises in the west on Venus. Why?",
@@ -1914,8 +1914,6 @@
    "jokes": [],
    "dur": 24.3,
    "claim": "Venus's sidereal rotation is ~243 Earth days, longer than its ~225-day year; it rotates backwards (retrograde), so the Sun would rise in the west. Its solar day (sunrise to sunrise) is ~117 Earth days.",
-   "preview": "previews/venus-west-v5.mp4",
-   "poster": "previews/venus-west-v5.jpg",
    "size_mb": 1.3
   },
   {
@@ -2012,9 +2010,9 @@
    "title": "Space Rocks Fall Daily. Only One Person Got Hurt.",
    "type": "SURVIVAL",
    "topic": "hodges",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-24T16:00:00.000Z",
+   "video_id": "jKO9HX6OLMM",
    "description": "On 30 November 1954 in Sylacauga, Alabama, a meteorite about the size of a softball (about 8.5 lb) crashed through Ann Hodges' roof, bounced off a console radio and hit her side, leaving a huge bruise. She is the only person confirmed to have been injured by a direct meteorite hit (a 1992 fragment in Mbale, Uganda, hit a boy but caused no injury). Her landlady sued for the rock; the Hodgeses settled by paying $500 to keep it. It is now at the Alabama Museum of Natural History.\n\nSources:\nhttps://www.smithsonianmag.com/smithsonian-institution/1954-extraterrestrial-bruiser-shocked-alabama-woman-180973646/\nhttps://encyclopediaofalabama.org/article/hodges-meteorite-strike-sylacauga-aerolite/\nhttps://en.wikipedia.org/wiki/Sylacauga_(meteorite)\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "ann hodges",
@@ -2043,7 +2041,10 @@
    "dur": 30.5,
    "preview": "previews/hodges-meteorite-b5.mp4",
    "poster": "previews/hodges-meteorite-b5.jpg",
-   "size_mb": 1.7
+   "size_mb": 1.7,
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "tardigrade-space-b5",
@@ -2124,9 +2125,27 @@
  ],
  "recent": [
   {
+   "id": "_ljkh0bYR4c",
+   "title": "You're Not Cleaning Your Ear. You're Plugging It.",
+   "views": 88,
+   "likes": 0,
+   "comments": 0,
+   "published": "2026-12-22T00:24:25Z",
+   "avp": null
+  },
+  {
+   "id": "UyJsryXQ0mU",
+   "title": "On Venus, the Sun Rises in the West. Why?",
+   "views": 646,
+   "likes": 5,
+   "comments": 0,
+   "published": "2026-12-21T16:00:24Z",
+   "avp": null
+  },
+  {
    "id": "h2q0PsjGJ1o",
    "title": "What If One Man Knew How the Titanic Sinks?",
-   "views": 1152,
+   "views": 1202,
    "likes": 14,
    "comments": 1,
    "published": "2026-12-20T21:29:42Z",
@@ -2139,30 +2158,30 @@
    "likes": 6,
    "comments": 0,
    "published": "2026-12-19T16:00:03Z",
-   "avp": null
+   "avp": 66.3
   },
   {
    "id": "98MCqmeRUGI",
    "title": "Why Didn't His Hand Boil 19 Miles Up?",
-   "views": 758,
+   "views": 759,
    "likes": 7,
    "comments": 0,
    "published": "2026-12-18T16:00:15Z",
-   "avp": 48.1
+   "avp": 48.5
   },
   {
    "id": "o_VMCmcmfLA",
    "title": "18 Days Without Water. Most People Last About 3.",
-   "views": 1193,
+   "views": 1194,
    "likes": 15,
    "comments": 2,
    "published": "2026-12-17T21:42:59Z",
-   "avp": 58.4
+   "avp": 56.8
   },
   {
    "id": "wY8PqCtzcSc",
    "title": "How Long Can You Survive Without Water? (Andreas Mihavecz)",
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "comments": 0,
    "published": "2026-12-17T20:44:18Z",
@@ -2184,7 +2203,7 @@
    "likes": 5,
    "comments": 2,
    "published": "2026-12-16T16:00:10Z",
-   "avp": 71.7
+   "avp": 71.8
   },
   {
    "id": "XUkdxhWCnbo",
@@ -2193,7 +2212,7 @@
    "likes": 11,
    "comments": 2,
    "published": "2026-12-15T23:22:47Z",
-   "avp": 56.0
+   "avp": 55.9
   },
   {
    "id": "3_g1bjsp6uA",
@@ -2207,29 +2226,11 @@
   {
    "id": "qn-BfPsfNGU",
    "title": "What Happens If You Don't Eat for a Year? (Day by Day)",
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "comments": 1,
    "published": "2026-12-15T02:06:23Z",
    "avp": 21.5
-  },
-  {
-   "id": "sSmtcyUqToY",
-   "title": "Alcohol Makes You Feel Warm. So Why Does Your Core Get Colder?",
-   "views": 1296,
-   "likes": 18,
-   "comments": 0,
-   "published": "2026-12-14T16:00:23Z",
-   "avp": 56.2
-  },
-  {
-   "id": "VVGTPyZu3zA",
-   "title": "Violet Scatters More. So Why Isn't the Sky Purple?",
-   "views": 1203,
-   "likes": 13,
-   "comments": 2,
-   "published": "2026-12-13T16:00:31Z",
-   "avp": 71.0
   }
  ]
 }
