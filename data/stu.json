@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-22T23:10:03Z",
+ "generated_at": "2026-12-23T06:03:19Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
-  "subs": 110,
-  "views": 139325,
+  "subs": 111,
+  "views": 140339,
   "videos": 169
  },
  "queue": [
@@ -566,7 +566,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 444,
-   "avp": 76.8
+   "avp": 21.2
   },
   {
    "id": "brain",
@@ -715,7 +715,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 274,
-   "avp": 44.3
+   "avp": 0.0
   },
   {
    "id": "poon-lim-133",
@@ -814,7 +814,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 1326,
-   "avp": 63.4
+   "avp": 63.7
   },
   {
    "id": "messner-no-oxygen",
@@ -865,7 +865,7 @@
    "size_mb": 2.0,
    "privacy": "public",
    "views": 597,
-   "avp": 55.3
+   "avp": 56.0
   },
   {
    "id": "lemmings-disney",
@@ -1959,7 +1959,7 @@
    "claim": "Flamingo chicks hatch with gray/white down; adults get pink from carotenoids (e.g. canthaxanthin) in algae and small invertebrates like brine shrimp, which they process and deposit in growing feathers. Full adult color takes about 2-3 years. Zoos add carotenoids to the diet, otherwise captive flamingos fade pale.",
    "size_mb": 1.5,
    "privacy": "public",
-   "views": 889,
+   "views": 907,
    "avp": null
   },
   {
@@ -2179,8 +2179,8 @@
   {
    "id": "WoCVsayuIfE",
    "title": "Doctors Found 27 Contact Lenses in One Woman's Eye",
-   "views": 0,
-   "likes": 0,
+   "views": 1285,
+   "likes": 4,
    "comments": 0,
    "published": "2026-12-22T23:08:28Z",
    "avp": null
@@ -2188,7 +2188,7 @@
   {
    "id": "tPqHImwN3S4",
    "title": "12 People Who Survived the Impossible",
-   "views": 7,
+   "views": 16,
    "likes": 0,
    "comments": 1,
    "published": "2026-12-22T16:21:42Z",
@@ -2197,7 +2197,7 @@
   {
    "id": "wWsdWQvA9po",
    "title": "Zoo Flamingos Eat Dry Pellets. Why Are They Pink?",
-   "views": 889,
+   "views": 907,
    "likes": 10,
    "comments": 0,
    "published": "2026-12-22T16:00:14Z",
@@ -2206,7 +2206,7 @@
   {
    "id": "_ljkh0bYR4c",
    "title": "You're Not Cleaning Your Ear. You're Plugging It.",
-   "views": 1235,
+   "views": 1299,
    "likes": 7,
    "comments": 0,
    "published": "2026-12-22T00:24:25Z",
