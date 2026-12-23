@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T06:03:19Z",
+ "generated_at": "2026-12-23T11:22:12Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
@@ -1893,7 +1893,7 @@
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
    "privacy": "public",
-   "views": 762,
+   "views": 763,
    "avp": null,
    "beats": [
     "The Sun rises in the west on Venus. Why?",
@@ -1959,7 +1959,7 @@
    "claim": "Flamingo chicks hatch with gray/white down; adults get pink from carotenoids (e.g. canthaxanthin) in algae and small invertebrates like brine shrimp, which they process and deposit in growing feathers. Full adult color takes about 2-3 years. Zoos add carotenoids to the diet, otherwise captive flamingos fade pale.",
    "size_mb": 1.5,
    "privacy": "public",
-   "views": 907,
+   "views": 926,
    "avp": null
   },
   {
@@ -2045,83 +2045,55 @@
    "avp": null
   },
   {
-   "id": "tardigrade-space-b5",
-   "title": "Space Kills in Seconds. These Animals Survived.",
+   "id": "tardi-space",
+   "title": "This Animal Survived 10 Days in Open Space",
    "type": "SURVIVAL",
    "topic": "tardigrade",
    "status": "scheduled",
    "publish_at": "2026-12-25T16:00:00.000Z",
-   "video_id": "yiyO8KpTu8w",
-   "description": "In September 2007, about 3,000 dried-out tardigrades (water bears, under 1 mm long) rode on the outside of the FOTON-M3 capsule, exposed to open space at about 270 km for 10 days (Jönsson et al., Current Biology, 2008; ESA). Back on Earth they were rehydrated with water. Most of those exposed only to the vacuum came back to life; with full solar UV on top of the vacuum, only a few survived. (A person in a vacuum loses consciousness in about 15 seconds.)\n\nSources:\nhttps://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space\nhttps://www.cell.com/current-biology/pdf/S0960-9822(08)00805-1.pdf\nhttps://en.wikipedia.org/wiki/Tardigrades_in_space\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "video_id": "fFM_VQjIXcw",
+   "description": "In September 2007, tardigrades (water bears) flew on the outside of the FOTON-M3 capsule and were exposed to open space in low Earth orbit for 10 days. They were dried out first, in a state called a tun. Back on Earth, scientists added water. Animals exposed only to the vacuum survived about as well as the ones that stayed home. With the full ultraviolet light of the Sun on top, only a few survived. A person in a vacuum passes out in roughly 10 to 15 seconds.\n\nCould anything else survive out there? What's your guess?\n\nSources:\nJönsson et al., Current Biology (2008): https://doi.org/10.1016/j.cub.2008.06.048\nESA: https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space\n\n#shorts #tardigrade #space\n\nNew test every week on Stu Tests.",
    "tags": [
-    "tardigrades",
-    "water bears",
+    "tardigrade",
+    "water bear",
     "tardigrades in space",
     "foton-m3",
-    "survive space vacuum",
-    "extremophiles",
+    "can tardigrades survive in space",
+    "vacuum of space",
+    "tun state",
+    "space facts",
     "stu tests",
-    "science shorts",
-    "biology"
+    "science shorts"
    ],
-   "approved_note": "emoji -> haqiqiy model, qayta render 2026-12-22: gate PASS, kontakt-varaq ko'rildi, foydalanuvchi ruxsati",
+   "approved_note": "gate PASS 0 FAIL, A1=14 B2=7; kontakt-varaq ko'rildi 2026-12-23; tardigrade-space-b5 o'rniga",
    "notes": "",
-   "beats": [
-    "Open space knocks you out in seconds. These tiny animals sat out there for days, and lived. How?",
-    "Water bears, less than a millimeter long. Thousands of them rode on the outside of a space capsule.",
-    "They went up dried out, curled into a tiny barrel. Almost no water, almost no life.",
-    "Back on Earth, I added one thing to wake them up. Heat, light, or water? Comment A, B, or C.",
-    "It's C, just water. Most of them woke up and walked. Only the ones in full sunlight mostly died.",
-    "Verdict: space vacuum, fine. Sunlight, deadly."
-   ],
-   "caveats": [],
-   "sources": [],
-   "jokes": [],
-   "dur": 29.9,
-   "preview": "previews/tardigrade-space-b5.mp4",
-   "poster": "previews/tardigrade-space-b5.jpg",
-   "size_mb": 1.8,
    "privacy": "private",
    "views": 0,
    "avp": null
   },
   {
-   "id": "wombat-cubes-b5",
+   "id": "wombat-inside",
    "title": "Wombats Are Round. Their Poop Is Cubes. How?",
    "type": "MYTH",
-   "topic": "wombat",
+   "topic": "wombat-cubes",
    "status": "ready",
    "publish_at": null,
    "video_id": null,
-   "description": "Wombats produce cube-shaped droppings. Yang et al. (Soft Matter, 2021) studied wombat intestines: in the last part of the gut, the wall has stiffer and more flexible regions around its circumference. Uneven contractions press flat faces and corners while the feces dry out inside the intestine, before they leave the body. A round, soft tube squeezing evenly (like a toothpaste tube) gives round shapes instead.\n\nSources:\nhttps://doi.org/10.1039/D0SM01230K\nhttps://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/\nhttps://phys.org/news/2021-02-wombats-excrete-poop-cubes.html\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "description": "Wombats produce cube-shaped droppings. Researchers studied wombat intestines and found that near the end, the gut wall is not the same all the way around: two regions are stiff and two are flexible. The stiff parts contract quickly, the flexible parts lag behind. Over many uneven contractions, while the contents dry out, flat faces and corners form inside the gut, not at the exit.\n\nWhy cubes? Scientists are still not sure. What's your guess?\n\nSources:\nYang et al., Soft Matter (2021): https://doi.org/10.1039/D0SM01230K\nSmithsonian: https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/\n\n#shorts #wombat #animals\n\nNew test every week on Stu Tests.",
    "tags": [
     "wombat",
     "wombat poop",
     "cube poop",
     "why is wombat poop cube shaped",
+    "square poop",
     "australian animals",
     "animal facts",
+    "inside the body",
     "stu tests",
-    "science shorts",
-    "biology"
+    "science shorts"
    ],
-   "approved_note": "emoji -> haqiqiy model, qayta render 2026-12-22: gate PASS, kontakt-varaq ko'rildi, foydalanuvchi ruxsati",
-   "notes": "",
-   "beats": [
-    "Wombats are round animals. Their poop comes out as cubes. How?",
-    "Scientists opened up a wombat's gut to find out. I held the flashlight. Early on, the poop is soft and round.",
-    "Near the end, the gut wall has stiff stripes and stretchy stripes, all the way around.",
-    "So where do the corners form? At the exit, inside the gut, or after it hits the air? Comment A, B, or C.",
-    "It's B, inside the gut. The stiff and stretchy parts squeeze unevenly and press flat faces and corners.",
-    "I tried it with toothpaste. Round, every time. Verdict: the gut makes the cubes."
-   ],
-   "caveats": [],
-   "sources": [],
-   "jokes": [],
-   "dur": 29.1,
-   "preview": "previews/wombat-cubes-b5.mp4",
-   "poster": "previews/wombat-cubes-b5.jpg",
-   "size_mb": 1.5
+   "approved_note": "gate PASS 0 FAIL, A1=13 B2=8; kontakt-varaq ko'rildi 2026-12-23; wombat-cubes-b5 o'rniga",
+   "notes": ""
   },
   {
    "id": "mosquito-six",
@@ -2179,7 +2151,7 @@
   {
    "id": "WoCVsayuIfE",
    "title": "Doctors Found 27 Contact Lenses in One Woman's Eye",
-   "views": 1285,
+   "views": 1288,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-22T23:08:28Z",
@@ -2188,7 +2160,7 @@
   {
    "id": "tPqHImwN3S4",
    "title": "12 People Who Survived the Impossible",
-   "views": 16,
+   "views": 18,
    "likes": 0,
    "comments": 1,
    "published": "2026-12-22T16:21:42Z",
@@ -2197,7 +2169,7 @@
   {
    "id": "wWsdWQvA9po",
    "title": "Zoo Flamingos Eat Dry Pellets. Why Are They Pink?",
-   "views": 907,
+   "views": 926,
    "likes": 10,
    "comments": 0,
    "published": "2026-12-22T16:00:14Z",
@@ -2206,7 +2178,7 @@
   {
    "id": "_ljkh0bYR4c",
    "title": "You're Not Cleaning Your Ear. You're Plugging It.",
-   "views": 1299,
+   "views": 1304,
    "likes": 7,
    "comments": 0,
    "published": "2026-12-22T00:24:25Z",
@@ -2215,7 +2187,7 @@
   {
    "id": "UyJsryXQ0mU",
    "title": "On Venus, the Sun Rises in the West. Why?",
-   "views": 762,
+   "views": 763,
    "likes": 5,
    "comments": 0,
    "published": "2026-12-21T16:00:24Z",
