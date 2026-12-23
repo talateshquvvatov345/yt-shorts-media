@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-23T13:51:48Z",
+ "generated_at": "2026-12-23T22:58:40Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 111,
-  "views": 140339,
-  "videos": 169
+  "views": 141710,
+  "videos": 170
  },
  "queue": [
   {
@@ -1893,8 +1893,8 @@
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
    "privacy": "public",
-   "views": 763,
-   "avp": null,
+   "views": 764,
+   "avp": 53.1,
    "beats": [
     "The Sun rises in the west on Venus. Why?",
     "I waited in a sealed lander for sunrise. And waited. One spin of Venus takes two hundred forty-three Earth days.",
@@ -1959,7 +1959,7 @@
    "claim": "Flamingo chicks hatch with gray/white down; adults get pink from carotenoids (e.g. canthaxanthin) in algae and small invertebrates like brine shrimp, which they process and deposit in growing feathers. Full adult color takes about 2-3 years. Zoos add carotenoids to the diet, otherwise captive flamingos fade pale.",
    "size_mb": 1.5,
    "privacy": "public",
-   "views": 928,
+   "views": 931,
    "avp": null
   },
   {
@@ -1967,7 +1967,7 @@
    "title": "Skydivers Fall at 120 mph. He Hit 843. How?",
    "type": "SURVIVAL",
    "topic": "baumgartner",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-23T16:00:00.000Z",
    "video_id": "RhGDnFAqDzQ",
    "description": "A typical skydiver falling belly-down tops out around 120 mph. On 14 October 2012, Felix Baumgartner stepped off a capsule 38,969 m (about 24 miles) above New Mexico and reached 1,357.6 km/h (843.6 mph, Mach 1.25), passing the speed of sound about 34 seconds into the fall. Up there the air is so thin that almost nothing slows you down; lower, thicker air slowed him again. (There were no lead weights in his suit.)\n\nSources:\nhttps://www.redbull.com/int-en/one-jump-eight-records-scientific-achievement\nhttps://en.wikipedia.org/wiki/Red_Bull_Stratos\nhttps://phys.org/news/2013-02-supersonic-skydiver-fell-faster-thought.html\n\n#shorts #science\n\nNew test every week on Stu Tests.",
@@ -1996,11 +1996,9 @@
    "sources": [],
    "jokes": [],
    "dur": 29.4,
-   "preview": "previews/baumgartner-843-b5.mp4",
-   "poster": "previews/baumgartner-843-b5.jpg",
    "size_mb": 1.9,
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 933,
    "avp": null
   },
   {
@@ -2076,9 +2074,9 @@
    "title": "Wombats Are Round. Their Poop Is Cubes. How?",
    "type": "MYTH",
    "topic": "wombat-cubes",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-26T16:00:00.000Z",
+   "video_id": "52QYekP294c",
    "description": "Wombats produce cube-shaped droppings. Researchers studied wombat intestines and found that near the end, the gut wall is not the same all the way around: two regions are stiff and two are flexible. The stiff parts contract quickly, the flexible parts lag behind. Over many uneven contractions, while the contents dry out, flat faces and corners form inside the gut, not at the exit.\n\nWhy cubes? Scientists are still not sure. What's your guess?\n\nSources:\nYang et al., Soft Matter (2021): https://doi.org/10.1039/D0SM01230K\nSmithsonian: https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/\n\n#shorts #wombat #animals\n\nNew test every week on Stu Tests.",
    "tags": [
     "wombat",
@@ -2092,8 +2090,11 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "gate PASS 0 FAIL, A1=13 B2=8; kontakt-varaq ko'rildi 2026-12-23; wombat-cubes-b5 o'rniga",
-   "notes": ""
+   "approved_note": "5-8 s jonlantirildi (tushish, luqma+kvadrat, ichak to'lqini); gate PASS 0 FAIL, A1=13 B2=8; kontakt-varaq ko'rildi 2026-12-23",
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "mosquito-six",
@@ -2143,15 +2144,72 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "tana-kesim qolipi: gate PASS, virallik A1/B2 PASS, kontakt-varaq ko'rildi, foydalanuvchi ruxsati 2026-12-22",
+   "approved_note": "hujayralar so'z bilan moslashtirildi; gate PASS 0 FAIL, kontakt-varaq ko'rildi 2026-12-23",
+   "notes": ""
+  },
+  {
+   "id": "dont-blink",
+   "title": "Don't Blink Until This Video Ends",
+   "type": "MYTH",
+   "topic": "dont-blink",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "How long did you last?\n\nThe sting you feel is a warning: without a fresh layer of tears, the surface of the eye dries out and can be damaged. Leprosy can destroy the nerves that carry that warning, and many patients of eye doctor Margaret Brand in India had stopped blinking. Reminders worked only for a while, so surgeons connected part of a chewing muscle to the eyelids: every bite closed the eyes.\n\nLeprosy is curable today with antibiotics. If your eyes hurt, just blink.\n\nSource:\nPaul Brand & Philip Yancey, \"The Gift Nobody Wants\" (1993)\nWHO, leprosy fact sheet: https://www.who.int/news-room/fact-sheets/detail/leprosy\n\n#shorts #challenge #eyes\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "dont blink challenge",
+    "try not to blink",
+    "why do we blink",
+    "human eye",
+    "eye facts",
+    "paul brand",
+    "medical history",
+    "life without pain",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "tomoshabin sinovi + taymer, mahalliy H ovoz; gate PASS 0 FAIL, kontakt-varaq ko'rildi 2026-12-23",
+   "notes": ""
+  },
+  {
+   "id": "ward-cat",
+   "title": "What Was Taking Their Fingers at Night?",
+   "type": "MYTH",
+   "topic": "ward-cat",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Leprosy can destroy the nerves that carry pain. At a rehabilitation center in Vellore, India, patients kept finding wounds in the morning and could not say how they got them. So the patients kept watch, and one of them saw a rat biting a sleeping man's finger. Traps and barriers helped, but not enough. Dr. Paul Brand's team began breeding cats, and patients took one home with them.\n\nLeprosy is curable today with antibiotics, and fingers do not simply \"fall off\".\n\nSource:\nPaul Brand & Philip Yancey, \"The Gift Nobody Wants\" (1993), pp. 127-128\nWHO, leprosy fact sheet: https://www.who.int/news-room/fact-sheets/detail/leprosy\n\n#shorts #history #medicine\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "paul brand",
+    "leprosy history",
+    "why do we feel pain",
+    "life without pain",
+    "hospital cat",
+    "medical history",
+    "true story",
+    "the gift of pain",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "shifoxona/mushuk hikoyasi, mahalliy H ovoz; gate PASS 0 FAIL, kontakt-varaq ko'rildi 2026-12-23",
    "notes": ""
   }
  ],
  "recent": [
   {
+   "id": "RhGDnFAqDzQ",
+   "title": "Skydivers Fall at 120 mph. He Hit 843. How?",
+   "views": 933,
+   "likes": 7,
+   "comments": 0,
+   "published": "2026-12-23T16:00:25Z",
+   "avp": null
+  },
+  {
    "id": "WoCVsayuIfE",
    "title": "Doctors Found 27 Contact Lenses in One Woman's Eye",
-   "views": 1293,
+   "views": 1305,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-22T23:08:28Z",
@@ -2160,7 +2218,7 @@
   {
    "id": "tPqHImwN3S4",
    "title": "12 People Who Survived the Impossible",
-   "views": 18,
+   "views": 23,
    "likes": 0,
    "comments": 1,
    "published": "2026-12-22T16:21:42Z",
@@ -2169,8 +2227,8 @@
   {
    "id": "wWsdWQvA9po",
    "title": "Zoo Flamingos Eat Dry Pellets. Why Are They Pink?",
-   "views": 928,
-   "likes": 10,
+   "views": 931,
+   "likes": 11,
    "comments": 0,
    "published": "2026-12-22T16:00:14Z",
    "avp": null
@@ -2178,20 +2236,20 @@
   {
    "id": "_ljkh0bYR4c",
    "title": "You're Not Cleaning Your Ear. You're Plugging It.",
-   "views": 1305,
+   "views": 1313,
    "likes": 7,
    "comments": 0,
    "published": "2026-12-22T00:24:25Z",
-   "avp": null
+   "avp": 77.6
   },
   {
    "id": "UyJsryXQ0mU",
    "title": "On Venus, the Sun Rises in the West. Why?",
-   "views": 763,
+   "views": 764,
    "likes": 5,
    "comments": 0,
    "published": "2026-12-21T16:00:24Z",
-   "avp": null
+   "avp": 53.1
   },
   {
    "id": "h2q0PsjGJ1o",
@@ -2200,7 +2258,7 @@
    "likes": 14,
    "comments": 1,
    "published": "2026-12-20T21:29:42Z",
-   "avp": 66.9
+   "avp": 65.7
   },
   {
    "id": "z-XtkXGTiM4",
@@ -2246,15 +2304,6 @@
    "comments": 0,
    "published": "2026-12-17T16:00:00Z",
    "avp": 116.6
-  },
-  {
-   "id": "Ql_Y9vet85I",
-   "title": "Bananas Are Radioactive. Why Is Eating One Safe?",
-   "views": 1075,
-   "likes": 5,
-   "comments": 2,
-   "published": "2026-12-16T16:00:10Z",
-   "avp": 71.8
   }
  ]
 }
