@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:22:12Z",
+ "generated_at": "2026-12-23T13:51:48Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
@@ -1656,7 +1656,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1074,
+   "views": 1075,
    "avp": 71.8,
    "beats": [
     "[dramatic] Bananas are radioactive. You eat them anyway. Why is that fine?",
@@ -1959,7 +1959,7 @@
    "claim": "Flamingo chicks hatch with gray/white down; adults get pink from carotenoids (e.g. canthaxanthin) in algae and small invertebrates like brine shrimp, which they process and deposit in growing feathers. Full adult color takes about 2-3 years. Zoos add carotenoids to the diet, otherwise captive flamingos fade pale.",
    "size_mb": 1.5,
    "privacy": "public",
-   "views": 926,
+   "views": 928,
    "avp": null
   },
   {
@@ -2151,7 +2151,7 @@
   {
    "id": "WoCVsayuIfE",
    "title": "Doctors Found 27 Contact Lenses in One Woman's Eye",
-   "views": 1288,
+   "views": 1293,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-22T23:08:28Z",
@@ -2169,7 +2169,7 @@
   {
    "id": "wWsdWQvA9po",
    "title": "Zoo Flamingos Eat Dry Pellets. Why Are They Pink?",
-   "views": 926,
+   "views": 928,
    "likes": 10,
    "comments": 0,
    "published": "2026-12-22T16:00:14Z",
@@ -2178,7 +2178,7 @@
   {
    "id": "_ljkh0bYR4c",
    "title": "You're Not Cleaning Your Ear. You're Plugging It.",
-   "views": 1304,
+   "views": 1305,
    "likes": 7,
    "comments": 0,
    "published": "2026-12-22T00:24:25Z",
@@ -2232,7 +2232,7 @@
   {
    "id": "wY8PqCtzcSc",
    "title": "How Long Can You Survive Without Water? (Andreas Mihavecz)",
-   "views": 11,
+   "views": 13,
    "likes": 0,
    "comments": 0,
    "published": "2026-12-17T20:44:18Z",
@@ -2250,7 +2250,7 @@
   {
    "id": "Ql_Y9vet85I",
    "title": "Bananas Are Radioactive. Why Is Eating One Safe?",
-   "views": 1074,
+   "views": 1075,
    "likes": 5,
    "comments": 2,
    "published": "2026-12-16T16:00:10Z",
