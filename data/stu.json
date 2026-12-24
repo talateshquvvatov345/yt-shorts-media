@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-24T13:56:00Z",
+ "generated_at": "2026-12-24T15:38:31Z",
  "slot_hour_utc": 16,
- "buffer": 3,
+ "buffer": 6,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 111,
-  "views": 142697,
+  "views": 144140,
   "videos": 171
  },
  "queue": [
@@ -2101,9 +2101,9 @@
    "title": "A Mosquito Doesn't Have One Needle. It Has Six.",
    "type": "MYTH",
    "topic": "mosquito-six",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-27T16:00:00.000Z",
+   "video_id": "m5BhYhtxfSk",
    "description": "A mosquito bite isn't one needle. A female mosquito slides six thin mouthparts into your skin: two saw with tiny teeth, two hold the tissue apart, one drinks and one delivers saliva. The thick outer sheath bends and stays outside.\n\nHow we know: scientists filmed malaria mosquitoes (Anopheles gambiae) biting mice under a microscope. The tip was highly flexible, the median search for blood took 142 seconds, and the suction could collapse the vessel wall. That footage is from mice, not people, and other mosquito species can differ.\n\nThe itch: saliva proteins help keep blood flowing. Your immune system reacts to them and releases histamine, which stimulates the nerves.\n\nSources:\nChoumet et al., PLoS ONE (2012): https://doi.org/10.1371/journal.pone.0050464\nChoo et al., Frontiers in Physiology (2015): https://doi.org/10.3389/fphys.2015.00306\nKQED Deep Look: https://www.kqed.org/science/728086/how-mosquitoes-use-six-needles-to-suck-your-blood\nUniversity of Pittsburgh Immunology: https://www.immunology.pitt.edu/news/ask-immunologist-why-does-mosquito-bite-itch\n\n#shorts #mosquito #humanbody\n\nNew test every week on Stu Tests.",
    "tags": [
     "mosquito",
@@ -2119,16 +2119,19 @@
     "science shorts"
    ],
    "approved_note": "tana-kesim qolipi: gate PASS, virallik A1/B2 PASS, kontakt-varaq ko'rildi, foydalanuvchi ruxsati 2026-12-22",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "pimple-in",
    "title": "Your Pimple Pops Inward Too",
    "type": "MYTH",
    "topic": "pimple-in",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-28T16:00:00.000Z",
+   "video_id": "mMX7be2OJuQ",
    "description": "Popping a pimple doesn't only push things out. Dermatologists say some of the contents often get pushed deeper into the skin, and that means more inflammation.\n\nInside a clogged pore there is oil, dead skin and bacteria. When that material ends up in the surrounding skin, your immune system reacts, and the spot can get redder, bigger and more painful. It also raises the chance of a scar, and a scar can take about a year to reach its final look.\n\nBetter: leave it alone, treat it, or cover it with a pimple patch.\n\nNot medical advice. For deep, painful or frequent acne, see a dermatologist.\n\nSources:\nAmerican Academy of Dermatology: https://www.aad.org/public/diseases/acne-and-rosacea/pimple-popping-why-only-a-dermatologist-should-do-it\nCleveland Clinic (2024): https://newsroom.clevelandclinic.org/2024/11/12/why-is-it-bad-to-pop-a-pimple\nStatPearls, Acne Vulgaris: https://www.ncbi.nlm.nih.gov/books/NBK459173/\n\n#shorts #skincare #humanbody\n\nNew test every week on Stu Tests.",
    "tags": [
     "pimple",
@@ -2145,7 +2148,10 @@
     "science shorts"
    ],
    "approved_note": "hujayralar so'z bilan moslashtirildi; gate PASS 0 FAIL, kontakt-varaq ko'rildi 2026-12-23",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "dont-blink",
@@ -2194,13 +2200,40 @@
    ],
    "approved_note": "shifoxona/mushuk hikoyasi, mahalliy H ovoz; gate PASS 0 FAIL, kontakt-varaq ko'rildi 2026-12-23",
    "notes": ""
+  },
+  {
+   "id": "sm-one-breath",
+   "title": "She Feared Nothing. Then She Took One Breath.",
+   "type": "MYTH",
+   "topic": "sm-one-breath",
+   "status": "scheduled",
+   "publish_at": "2026-12-24T21:00:00.000Z",
+   "video_id": "qOwu5Rhh8Gw",
+   "description": "Patient S.M. has damage to the amygdala on both sides of her brain. Snakes, horror films and a haunted house did not frighten her. In a 2013 lab study with medical staff, one breath of air with 35% carbon dioxide set off a panic attack. To the authors' knowledge, it was her first fear since childhood. Two more patients with the same kind of damage panicked too.\n\nIt was a supervised lab test. Never try it: concentrated carbon dioxide can knock you out and kill you.\n\nSource:\nFeinstein et al. 2013, Nature Neuroscience 16:270-272, \"Fear and panic in humans with bilateral amygdala damage\"\n\n#shorts #brain #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "patient sm",
+    "patient sm amygdala",
+    "amygdala",
+    "woman with no fear",
+    "fear",
+    "panic",
+    "carbon dioxide",
+    "brain science",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "gate PASS (0 FAIL 1 WARN) 2026-12-24, kontakt-varaq ko'rildi, Whisper 0.989",
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   }
  ],
  "recent": [
   {
    "id": "Uxb2AJUBQ7M",
    "title": "The White Stuff on a Pimple Patch Isn't Pus",
-   "views": 1345,
+   "views": 1342,
    "likes": 1,
    "comments": 0,
    "published": "2026-12-24T00:00:06Z",
@@ -2263,7 +2296,7 @@
   {
    "id": "h2q0PsjGJ1o",
    "title": "What If One Man Knew How the Titanic Sinks?",
-   "views": 1222,
+   "views": 1219,
    "likes": 14,
    "comments": 1,
    "published": "2026-12-20T21:29:42Z",
