@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T18:03:50Z",
+ "generated_at": "2026-12-24T18:07:08Z",
  "slot_hour_utc": 16,
- "buffer": 6,
+ "buffer": 9,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
@@ -1959,7 +1959,7 @@
    "claim": "Flamingo chicks hatch with gray/white down; adults get pink from carotenoids (e.g. canthaxanthin) in algae and small invertebrates like brine shrimp, which they process and deposit in growing feathers. Full adult color takes about 2-3 years. Zoos add carotenoids to the diet, otherwise captive flamingos fade pale.",
    "size_mb": 1.5,
    "privacy": "public",
-   "views": 1022,
+   "views": 1025,
    "avp": null
   },
   {
@@ -2037,7 +2037,7 @@
    "dur": 30.5,
    "size_mb": 1.7,
    "privacy": "public",
-   "views": 728,
+   "views": 729,
    "avp": null
   },
   {
@@ -2046,7 +2046,7 @@
    "type": "SURVIVAL",
    "topic": "tardigrade",
    "status": "scheduled",
-   "publish_at": "2026-12-25T16:00:00.000Z",
+   "publish_at": "2026-12-27T21:00:00.000Z",
    "video_id": "fFM_VQjIXcw",
    "description": "In September 2007, tardigrades (water bears) flew on the outside of the FOTON-M3 capsule and were exposed to open space in low Earth orbit for 10 days. They were dried out first, in a state called a tun. Back on Earth, scientists added water. Animals exposed only to the vacuum survived about as well as the ones that stayed home. With the full ultraviolet light of the Sun on top, only a few survived. A person in a vacuum passes out in roughly 10 to 15 seconds.\n\nCould anything else survive out there? What's your guess?\n\nSources:\nJönsson et al., Current Biology (2008): https://doi.org/10.1016/j.cub.2008.06.048\nESA: https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space\n\n#shorts #tardigrade #space\n\nNew test every week on Stu Tests.",
    "tags": [
@@ -2205,7 +2205,7 @@
    "type": "MYTH",
    "topic": "sm-one-breath",
    "status": "scheduled",
-   "publish_at": "2026-12-24T21:00:00.000Z",
+   "publish_at": "2026-12-26T21:00:00.000Z",
    "video_id": "qOwu5Rhh8Gw",
    "description": "Patient S.M. has damage to the amygdala on both sides of her brain. Snakes, horror films and a haunted house did not frighten her. In a 2013 lab study with medical staff, one breath of air with 35% carbon dioxide set off a panic attack. To the authors' knowledge, it was her first fear since childhood. Two more patients with the same kind of damage panicked too.\n\nIt was a supervised lab test. Never try it: concentrated carbon dioxide can knock you out and kill you.\n\nSource:\nFeinstein et al. 2013, Nature Neuroscience 16:270-272, \"Fear and panic in humans with bilateral amygdala damage\"\n\n#shorts #brain #science\n\nNew test every week on Stu Tests.",
    "tags": [
@@ -2232,7 +2232,7 @@
    "type": "MYTH",
    "topic": "nail-boot",
    "status": "scheduled",
-   "publish_at": "2026-12-25T21:00:00.000Z",
+   "publish_at": "2026-12-28T21:00:00.000Z",
    "video_id": "pFhjwLMwrc0",
    "description": "A 29-year-old builder jumped down onto a 15 cm (6-inch) nail. Every movement of the nail was so painful that he was sedated. The nail was pulled out, the boot came off, and the nail had passed between his toes: the foot was uninjured. The report does not say why it hurt so much. The usual explanation is that the brain estimates danger from everything it sees and feels, not from tissue damage alone.\n\nIf a nail ever goes through your shoe, don't pull it out yourself: get medical help.\n\nSource:\nFisher JP, Hassan DT, O'Connor N. Minerva. BMJ 1995;310:70\n\n#shorts #brain #science\n\nNew test every week on Stu Tests.",
    "tags": [
@@ -2445,9 +2445,9 @@
    "title": "Your Foot Will Disobey You. Try It.",
    "type": "MYTH",
    "topic": "foot-six",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-25T21:00:00.000Z",
+   "video_id": "MOLmWHZS5pE",
    "description": "Circle your right foot clockwise and draw a 6 with your right hand: for many people the foot slows down or reverses. Studies show that a hand and foot on the same side tend to be pulled into moving in the same direction, and that opposite sides are easier to keep apart. The exact cause is still debated, and not everyone's foot reverses.\n\nSources:\nNakagawa K et al. Frontiers in Human Neuroscience 2016 (PMC5047893)\nNakagawa K, Muraoka T, Kanosue K. Physiological Reports 2013;1:e00108\n\n#shorts #trythis #brain\n\nNew test every week on Stu Tests.",
    "tags": [
     "foot circle draw a 6",
@@ -2461,16 +2461,19 @@
     "science shorts"
    ],
    "approved_note": "12-24 foydalanuvchi: 85-90% engaged uchun harakat qil; gate PASS, kontakt-varaq ko'rildi",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "finger-stuck",
    "title": "You Can't Lift This Finger. Try It.",
    "type": "MYTH",
    "topic": "finger-stuck",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-24T21:00:00.000Z",
+   "video_id": "SFFig5fTWT4",
    "description": "On the back of your hand, bands called juncturae tendinum link the tendons that straighten your fingers. With the middle finger folded under, its tendon is held in place, and the ring finger's tendon, linked to it, has almost no room to pull. The index and little fingers have extra muscles of their own. Hands differ, so some people can lift it a little. Don't force it.\n\nBackground: juncturae tendinum and the extensor digitorum, standard hand anatomy\n\n#shorts #trythis #anatomy\n\nNew test every week on Stu Tests.",
    "tags": [
     "cant lift ring finger",
@@ -2484,16 +2487,19 @@
     "science shorts"
    ],
    "approved_note": "gate PASS 0 FAIL, nutq 0.985, kontakt-varaq ko'rildi; 85-90% engaged maqsadi, tana sinovi 2/3",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "hum-nose",
    "title": "Pinch Your Nose and Hum. You Can't.",
    "type": "MYTH",
    "topic": "hum-nose",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-25T16:00:00.000Z",
+   "video_id": "2I9DcIz5APc",
    "description": "With your lips closed, a hum needs air to flow out through your nose. Pinch it, and pressure builds up above the vocal folds until the airflow that keeps them vibrating stops. A short sound is still possible for a moment, while the last air fills your throat and cheeks. Try it gently, and don't strain.\n\nBackground: Ohala JJ, the aerodynamic voicing constraint; van den Berg J 1958, myoelastic-aerodynamic theory of voice production\n\n#shorts #trythis #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "cant hum while holding your nose",
@@ -2507,14 +2513,17 @@
     "science shorts"
    ],
    "approved_note": "gate PASS 0 FAIL, nutq 1.000, kontakt-varaq ko'rildi; 85-90% engaged maqsadi, tana sinovi 1/3",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   }
  ],
  "recent": [
   {
    "id": "6uQ8AjxcETw",
    "title": "A Space Rock Hit Her at Home. How Did She Live?",
-   "views": 728,
+   "views": 729,
    "likes": 12,
    "comments": 0,
    "published": "2026-12-24T16:00:13Z",
@@ -2559,7 +2568,7 @@
   {
    "id": "wWsdWQvA9po",
    "title": "Zoo Flamingos Eat Dry Pellets. Why Are They Pink?",
-   "views": 1022,
+   "views": 1025,
    "likes": 13,
    "comments": 0,
    "published": "2026-12-22T16:00:14Z",
@@ -2600,15 +2609,6 @@
    "comments": 0,
    "published": "2026-12-19T16:00:03Z",
    "avp": 68.5
-  },
-  {
-   "id": "98MCqmeRUGI",
-   "title": "Why Didn't His Hand Boil 19 Miles Up?",
-   "views": 760,
-   "likes": 7,
-   "comments": 0,
-   "published": "2026-12-18T16:00:15Z",
-   "avp": 48.5
   }
  ]
 }
