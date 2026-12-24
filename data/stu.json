@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T20:16:27Z",
+ "generated_at": "2026-12-24T20:33:30Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
@@ -2037,7 +2037,7 @@
    "dur": 30.5,
    "size_mb": 1.7,
    "privacy": "public",
-   "views": 985,
+   "views": 991,
    "avp": null
   },
   {
@@ -2172,7 +2172,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "tomoshabin sinovi + taymer, mahalliy H ovoz; gate PASS 0 FAIL, kontakt-varaq ko'rildi 2026-12-23",
+   "approved_note": "nutq sur'ati (VOICE_PACE 12-25) + ochilish 0-2.5 s qayta render; gate PASS, kontakt-varaq va miks ASR ko'rildi; foydalanuvchi ruxsati 12-25",
    "notes": ""
   },
   {
@@ -2274,7 +2274,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "12-24 foydalanuvchi: Shortlarni bugundan ko'paytir; gate PASS, kontakt-varaq ko'rildi",
+   "approved_note": "nutq sur'ati (VOICE_PACE 12-25) bilan qayta render; gate PASS, kontakt-varaq va miks ASR ko'rildi; foydalanuvchi ruxsati 12-25",
    "notes": ""
   },
   {
@@ -2298,7 +2298,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "12-24 foydalanuvchi: Shortlarni bugundan ko'paytir; gate PASS, kontakt-varaq ko'rildi",
+   "approved_note": "nutq sur'ati (VOICE_PACE 12-25) bilan qayta render; gate PASS, kontakt-varaq va miks ASR ko'rildi; foydalanuvchi ruxsati 12-25",
    "notes": ""
   },
   {
@@ -2391,7 +2391,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "12-24 foydalanuvchi: Shortlarni bugundan ko'paytir; gate PASS, kontakt-varaq ko'rildi",
+   "approved_note": "nutq sur'ati (VOICE_PACE 12-25) bilan qayta render; gate PASS, kontakt-varaq va miks ASR ko'rildi; foydalanuvchi ruxsati 12-25",
    "notes": ""
   },
   {
@@ -2414,7 +2414,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "12-24 foydalanuvchi: Shortlarni bugundan ko'paytir; gate PASS, kontakt-varaq ko'rildi",
+   "approved_note": "nutq sur'ati (VOICE_PACE 12-25) bilan qayta render; gate PASS, kontakt-varaq va miks ASR ko'rildi; foydalanuvchi ruxsati 12-25",
    "notes": ""
   },
   {
@@ -2523,7 +2523,7 @@
   {
    "id": "6uQ8AjxcETw",
    "title": "A Space Rock Hit Her at Home. How Did She Live?",
-   "views": 985,
+   "views": 991,
    "likes": 9,
    "comments": 0,
    "published": "2026-12-24T16:00:13Z",
@@ -2532,7 +2532,7 @@
   {
    "id": "Uxb2AJUBQ7M",
    "title": "The White Stuff on a Pimple Patch Isn't Pus",
-   "views": 1459,
+   "views": 1468,
    "likes": 1,
    "comments": 0,
    "published": "2026-12-24T00:00:06Z",
@@ -2595,7 +2595,7 @@
   {
    "id": "h2q0PsjGJ1o",
    "title": "What If One Man Knew How the Titanic Sinks?",
-   "views": 1222,
+   "views": 1224,
    "likes": 14,
    "comments": 1,
    "published": "2026-12-20T21:29:42Z",
