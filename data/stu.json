@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T22:23:51Z",
+ "generated_at": "2026-12-24T22:57:37Z",
  "slot_hour_utc": 16,
- "buffer": 13,
+ "buffer": 9,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
@@ -1998,7 +1998,7 @@
    "dur": 29.4,
    "size_mb": 1.9,
    "privacy": "public",
-   "views": 950,
+   "views": 951,
    "avp": null
   },
   {
@@ -2637,6 +2637,91 @@
    "privacy": "private",
    "views": 0,
    "avp": null
+  },
+  {
+   "id": "limits-t2-214g",
+   "title": "He Survived 214 G. Nobody Has Survived More.",
+   "type": "SURVIVAL",
+   "topic": "limits-brack",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Kenny Bräck's 2003 IndyCar crash in Texas recorded 214 g — Guinness lists it as the highest g force a person has survived. It lasted a split second. Full list: 12 People Who Survived the Impossible (on this channel).\n\nSources:\nGuinness World Records — Highest g-force endured (non-voluntary): Kenny Bräck, Texas Motor Speedway, 2003\nU.S. Air Force Pamphlet 11-419 — G-tolerance of a relaxed person (~4.5–6 G)\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "kenny brack",
+    "214 g",
+    "highest g force survived",
+    "indycar crash",
+    "g force",
+    "human limits",
+    "stu tests"
+   ],
+   "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
+   "notes": ""
+  },
+  {
+   "id": "limits-t1-steak",
+   "title": "This Room Cooked a Steak. The Man Inside Was Fine.",
+   "type": "SURVIVAL",
+   "topic": "limits-steak",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "In 1775 Charles Blagden stood in a room at about 260°F for eight minutes; a steak in the same room was cooked in 47 minutes. Dry air lets sweat evaporate — and evaporation carries heat away. Full list: 12 People Who Survived the Impossible (on this channel).\n\nSources:\nBlagden C. (1775) Further Experiments and Observations in an Heated Room. Phil. Trans. R. Soc. 65:484\nCharles Blagden — sweat and body-temperature regulation (Wikipedia summary of the 1775 papers)\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "charles blagden",
+    "heated room experiment",
+    "1775",
+    "how sweat cools you",
+    "human heat limit",
+    "steak cooked in room",
+    "human limits",
+    "stu tests"
+   ],
+   "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
+   "notes": ""
+  },
+  {
+   "id": "limits-t3-vacuum",
+   "title": "His Suit Failed in a Vacuum. He Didn't Explode.",
+   "type": "SURVIVAL",
+   "topic": "limits-leblanc",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "In 1966 Jim LeBlanc's suit lost pressure in a NASA vacuum chamber. He stayed conscious for about 14 seconds and remembered his saliva starting to bubble. A coworker reached him in under half a minute. Full list: 12 People Who Survived the Impossible (on this channel).\n\nSources:\nNASA Johnson Space Center — 1966 vacuum chamber accident, Jim LeBlanc (oral history)\nNASA — Human exposure to vacuum (animal studies, ~90 s recovery limit)\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "jim leblanc",
+    "nasa vacuum chamber",
+    "human in vacuum",
+    "space suit accident",
+    "1966",
+    "human limits",
+    "stu tests"
+   ],
+   "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
+   "notes": ""
+  },
+  {
+   "id": "limits-t4-sevens",
+   "title": "Day 11 Without Sleep: He Couldn't Count by Sevens",
+   "type": "SURVIVAL",
+   "topic": "limits-randy",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Randy Gardner, 17, stayed awake about 11 days (264 hours) for a science fair. On day 11 he lost track while counting down from 100 by sevens. Afterwards he slept just under 15 hours. Full list: 12 People Who Survived the Impossible (on this channel).\n\nSources:\nGulevich G, Dement W, Johnson L (1966) Psychiatric and EEG observations on a case of prolonged (264 hours) wakefulness. Arch Gen Psychiatry 15:29\nNPR Hidden Brain (2017) — Randy Gardner interview\n\n#shorts #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "randy gardner",
+    "11 days without sleep",
+    "sleep deprivation",
+    "science fair",
+    "count by sevens",
+    "human limits",
+    "stu tests"
+   ],
+   "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
+   "notes": ""
   }
  ],
  "recent": [
@@ -2661,7 +2746,7 @@
   {
    "id": "Uxb2AJUBQ7M",
    "title": "The White Stuff on a Pimple Patch Isn't Pus",
-   "views": 1470,
+   "views": 1459,
    "likes": 1,
    "comments": 0,
    "published": "2026-12-24T00:00:06Z",
@@ -2670,7 +2755,7 @@
   {
    "id": "RhGDnFAqDzQ",
    "title": "Skydivers Fall at 120 mph. He Hit 843. How?",
-   "views": 950,
+   "views": 951,
    "likes": 7,
    "comments": 0,
    "published": "2026-12-23T16:00:25Z",
