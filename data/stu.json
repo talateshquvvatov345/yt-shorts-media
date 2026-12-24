@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:05:08Z",
+ "generated_at": "2026-12-24T16:12:08Z",
  "slot_hour_utc": 16,
  "buffer": 6,
  "paused": false,
@@ -2037,7 +2037,7 @@
    "dur": 30.5,
    "size_mb": 1.7,
    "privacy": "public",
-   "views": 0,
+   "views": 5,
    "avp": null
   },
   {
@@ -2276,13 +2276,61 @@
    ],
    "approved_note": "12-24 foydalanuvchi: Shortlarni bugundan ko'paytir; gate PASS, kontakt-varaq ko'rildi",
    "notes": ""
+  },
+  {
+   "id": "swear-ice",
+   "title": "Swearing Buys You 40 More Seconds of Pain. How?",
+   "type": "MYTH",
+   "topic": "swear-ice",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "In a 2009 study, 67 students held a hand in 5 C water while repeating either a swear word or a neutral word. Swearing raised the average time for men from about 147 to 191 seconds and for women from about 83 to 120 seconds, and their heart rates went up. The authors suggest an emotional stress response, but the cause is not proven. It is not a replacement for real pain treatment.\n\nSource:\nStephens R, Atkins J, Kingston A. Swearing as a response to pain. NeuroReport 2009;20:1056-1060\n\n#shorts #science #pain\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "swearing",
+    "swearing helps pain",
+    "ice water test",
+    "pain tolerance",
+    "cold pressor",
+    "psychology",
+    "pain",
+    "science facts",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "12-24 foydalanuvchi: Shortlarni bugundan ko'paytir; gate PASS, kontakt-varaq ko'rildi",
+   "notes": ""
+  },
+  {
+   "id": "grill-burn",
+   "title": "Cool + Warm = Burning. Nothing Here Is Hot.",
+   "type": "MYTH",
+   "topic": "grill-burn",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "The thermal grill illusion: cool bars (about 20 C / 68 F) and warm bars (about 40 C / 104 F) feel harmless on their own, but touched together they can feel burning. Craig and Bushnell proposed that warmth reduces the activity of cool-sensing nerve cells, which unmasks a pain signal. Other studies place the effect in the brain, so the cause is still debated.\n\nSource:\nCraig AD, Bushnell MC. The thermal grill illusion: unmasking the burn of cold pain. Science 1994;265:252-255\n\n#shorts #illusion #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "thermal grill illusion",
+    "illusion",
+    "pain illusion",
+    "cool and warm",
+    "nerves",
+    "brain trick",
+    "pain",
+    "science facts",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "12-24 foydalanuvchi: Shortlarni bugundan ko'paytir; gate PASS, kontakt-varaq ko'rildi",
+   "notes": ""
   }
  ],
  "recent": [
   {
    "id": "6uQ8AjxcETw",
    "title": "A Space Rock Hit Her at Home. How Did She Live?",
-   "views": 0,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "published": "2026-12-24T16:00:13Z",
@@ -2291,7 +2339,7 @@
   {
    "id": "Uxb2AJUBQ7M",
    "title": "The White Stuff on a Pimple Patch Isn't Pus",
-   "views": 1342,
+   "views": 1345,
    "likes": 1,
    "comments": 0,
    "published": "2026-12-24T00:00:06Z",
@@ -2354,7 +2402,7 @@
   {
    "id": "h2q0PsjGJ1o",
    "title": "What If One Man Knew How the Titanic Sinks?",
-   "views": 1219,
+   "views": 1222,
    "likes": 14,
    "comments": 1,
    "published": "2026-12-20T21:29:42Z",
@@ -2377,15 +2425,6 @@
    "comments": 0,
    "published": "2026-12-18T16:00:15Z",
    "avp": 48.5
-  },
-  {
-   "id": "o_VMCmcmfLA",
-   "title": "18 Days Without Water. Most People Last About 3.",
-   "views": 1194,
-   "likes": 15,
-   "comments": 2,
-   "published": "2026-12-17T21:42:59Z",
-   "avp": 56.9
   }
  ]
 }
