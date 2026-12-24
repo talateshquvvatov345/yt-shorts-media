@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T16:12:08Z",
+ "generated_at": "2026-12-24T17:28:04Z",
  "slot_hour_utc": 16,
  "buffer": 6,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
-  "subs": 111,
+  "subs": 112,
   "views": 144140,
   "videos": 172
  },
@@ -2037,7 +2037,7 @@
    "dur": 30.5,
    "size_mb": 1.7,
    "privacy": "public",
-   "views": 5,
+   "views": 396,
    "avp": null
   },
   {
@@ -2324,14 +2324,129 @@
    ],
    "approved_note": "12-24 foydalanuvchi: Shortlarni bugundan ko'paytir; gate PASS, kontakt-varaq ko'rildi",
    "notes": ""
+  },
+  {
+   "id": "funny-bone",
+   "title": "You Hit Your Elbow. Why Does Your Pinky Buzz?",
+   "type": "MYTH",
+   "topic": "funny-bone",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "The \"funny bone\" is the ulnar nerve. It runs from the neck to the hand and gives feeling to the little finger and half of the ring finger. Behind the inside of the elbow it passes through a narrow tunnel with very little padding, so a knock presses it against the bone. Your brain places the signal where the nerve ends: in the fingers.\n\nSources:\nA Comprehensive Review of Cubital Tunnel Syndrome (PMC9476617)\nAmerican Society for Surgery of the Hand, Cubital Tunnel Syndrome\n\n#shorts #body #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "funny bone",
+    "why does the funny bone hurt",
+    "ulnar nerve",
+    "elbow",
+    "human body",
+    "body facts",
+    "how your body works",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "12-24 foydalanuvchi: Shortlarni bugundan ko'paytir; gate PASS, kontakt-varaq ko'rildi",
+   "notes": ""
+  },
+  {
+   "id": "brain-freeze",
+   "title": "Ice in Your Mouth. So Why Does Your Head Hurt?",
+   "type": "MYTH",
+   "topic": "brain-freeze",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Brain freeze is called a cold-stimulus headache. In a lab test with ice water, the pain started about 20 seconds after drinking and faded about 12 seconds later. The trigeminal nerve carries feeling from both the palate and the forehead, and the common explanation is that the brain misplaces the signal. The exact mechanism is not proven.\n\nSources:\nMages S et al. Experimental provocation of 'ice-cream headache' by ice cubes and ice water. Cephalalgia 2017\nFrontiers in Neurology 2019 (PMC6611440)\n\n#shorts #brainfreeze #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "brain freeze",
+    "why does brain freeze happen",
+    "ice cream headache",
+    "brain",
+    "human body",
+    "body facts",
+    "how your body works",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "12-24 foydalanuvchi: Shortlarni bugundan ko'paytir; gate PASS, kontakt-varaq ko'rildi",
+   "notes": ""
+  },
+  {
+   "id": "paper-cut",
+   "title": "Thin Paper Won't Cut You. Neither Will Thick.",
+   "type": "MYTH",
+   "topic": "paper-cut",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Physicists in Denmark pushed sheets of paper into a skin-like gelatin. Very thin paper buckles before it can cut, and thick paper spreads the force too widely. The risk peaked at about 65 micrometers, close to dot matrix paper; ordinary printer paper is about 100. A sliding motion made cuts more likely. They also built a \"paper machete\" with a 3D-printed handle. The tests used gelatin, not real fingers.\n\nSource:\nArnbjerg-Nielsen SF, Biviano MD, Jensen KH. Competition between slicing and buckling underlies the erratic nature of paper cuts. Physical Review E 2024;110:025003\n\n#shorts #physics #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "paper cut",
+    "why do paper cuts happen",
+    "paper cut physics",
+    "physics",
+    "human body",
+    "body facts",
+    "how your body works",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "12-24 foydalanuvchi: Shortlarni bugundan ko'paytir; gate PASS, kontakt-varaq ko'rildi",
+   "notes": ""
+  },
+  {
+   "id": "foot-asleep",
+   "title": "Your Foot Falls Asleep. Why Does Waking Up Hurt?",
+   "type": "MYTH",
+   "topic": "foot-asleep",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "When you sit on a leg, the pressure cuts blood flow to the nerve and it stops passing signals normally. When the blood returns, healthy sensory fibers can fire in bursts on their own, with nothing touching the skin. Your brain feels that as pins and needles. It normally passes within minutes. Numbness that lasts, or comes without pressure, is worth asking a doctor about.\n\nSource:\nMogyoros I, Bostock H, Burke D. Mechanisms of paresthesias arising from healthy axons. Muscle & Nerve 2000;23:310-320\n\n#shorts #body #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "foot asleep",
+    "pins and needles",
+    "why does my foot fall asleep",
+    "nerves",
+    "human body",
+    "body facts",
+    "how your body works",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "12-24 foydalanuvchi: Shortlarni bugundan ko'paytir; gate PASS, kontakt-varaq ko'rildi",
+   "notes": ""
+  },
+  {
+   "id": "sleep-jump",
+   "title": "Why Does Your Body Jump as You Fall Asleep?",
+   "type": "MYTH",
+   "topic": "sleep-jump",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Hypnic jerks, or sleep starts, are sudden twitches at the edge of sleep, often with a feeling of falling. An estimated 60 to 70 percent of people get them. The cause is not known; one idea is that the switch from wakefulness to sleep in the brainstem is briefly unstable. Tiredness, stress and caffeine are reported triggers, but the evidence is weak. They are usually harmless.\n\nSources:\nCuellar NG et al. Hypnic Jerks: A Scoping Literature Review. Sleep Medicine Clinics 2015\nChiaro G et al. Sleep Medicine 2016\n\n#shorts #sleep #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "hypnic jerk",
+    "why do i twitch when falling asleep",
+    "sleep",
+    "falling asleep",
+    "human body",
+    "body facts",
+    "how your body works",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "12-24 foydalanuvchi: Shortlarni bugundan ko'paytir; gate PASS, kontakt-varaq ko'rildi",
+   "notes": ""
   }
  ],
  "recent": [
   {
    "id": "6uQ8AjxcETw",
    "title": "A Space Rock Hit Her at Home. How Did She Live?",
-   "views": 5,
-   "likes": 0,
+   "views": 396,
+   "likes": 9,
    "comments": 0,
    "published": "2026-12-24T16:00:13Z",
    "avp": null
@@ -2339,7 +2454,7 @@
   {
    "id": "Uxb2AJUBQ7M",
    "title": "The White Stuff on a Pimple Patch Isn't Pus",
-   "views": 1345,
+   "views": 1389,
    "likes": 1,
    "comments": 0,
    "published": "2026-12-24T00:00:06Z",
