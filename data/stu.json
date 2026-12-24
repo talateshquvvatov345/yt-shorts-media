@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T15:51:21Z",
+ "generated_at": "2026-12-24T16:05:08Z",
  "slot_hour_utc": 16,
  "buffer": 6,
  "paused": false,
@@ -7,7 +7,7 @@
   "title": "Stu Tests",
   "subs": 111,
   "views": 144140,
-  "videos": 171
+  "videos": 172
  },
  "queue": [
   {
@@ -2006,7 +2006,7 @@
    "title": "A Space Rock Hit Her at Home. How Did She Live?",
    "type": "SURVIVAL",
    "topic": "hodges",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-24T16:00:00.000Z",
    "video_id": "6uQ8AjxcETw",
    "description": "On 30 November 1954 in Sylacauga, Alabama, a meteorite about the size of a softball (about 8.5 lb) crashed through Ann Hodges' roof, bounced off a console radio and hit her side, leaving a huge bruise. She is the only person confirmed to have been injured by a direct meteorite hit (a 1992 fragment in Mbale, Uganda, hit a boy but caused no injury). Her landlady sued for the rock; the Hodgeses settled by paying $500 to keep it. It is now at the Alabama Museum of Natural History.\n\nSources:\nhttps://www.smithsonianmag.com/smithsonian-institution/1954-extraterrestrial-bruiser-shocked-alabama-woman-180973646/\nhttps://encyclopediaofalabama.org/article/hodges-meteorite-strike-sylacauga-aerolite/\nhttps://en.wikipedia.org/wiki/Sylacauga_(meteorite)\n\n#shorts #science\n\nNew test every week on Stu Tests.",
@@ -2035,10 +2035,8 @@
    "sources": [],
    "jokes": [],
    "dur": 30.5,
-   "preview": "previews/hodges-meteorite-b5.mp4",
-   "poster": "previews/hodges-meteorite-b5.jpg",
    "size_mb": 1.7,
-   "privacy": "private",
+   "privacy": "public",
    "views": 0,
    "avp": null
   },
@@ -2233,9 +2231,9 @@
    "title": "A Nail Went Through His Boot. What Was Inside?",
    "type": "MYTH",
    "topic": "nail-boot",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-25T21:00:00.000Z",
+   "video_id": "pFhjwLMwrc0",
    "description": "A 29-year-old builder jumped down onto a 15 cm (6-inch) nail. Every movement of the nail was so painful that he was sedated. The nail was pulled out, the boot came off, and the nail had passed between his toes: the foot was uninjured. The report does not say why it hurt so much. The usual explanation is that the brain estimates danger from everything it sees and feels, not from tissue damage alone.\n\nIf a nail ever goes through your shoe, don't pull it out yourself: get medical help.\n\nSource:\nFisher JP, Hassan DT, O'Connor N. Minerva. BMJ 1995;310:70\n\n#shorts #brain #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "nail through boot",
@@ -2250,10 +2248,46 @@
     "science shorts"
    ],
    "approved_note": "gate PASS (0 FAIL 2 WARN) 2026-12-24, kontakt-varaq va zich varaq ko'rildi, Whisper 1.000",
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
+  },
+  {
+   "id": "toe-twice",
+   "title": "Why Does a Stubbed Toe Hurt a Second Later?",
+   "type": "MYTH",
+   "topic": "toe-twice",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Pain from a stubbed toe arrives twice. Thin insulated nerve fibers (A-delta) carry the first, sharp pain at roughly 5 to 30 meters a second. Bare C fibers carry the second, dull and throbbing pain at only about 0.5 to 2 meters a second, so it can reach your brain about a second later. Rubbing the spot may help: in the gate control theory, touch signals turn down pain signals in the spinal cord.\n\nSources:\nPurves et al., Neuroscience, \"Nociceptors\" (NCBI Bookshelf)\nPrice DD, Dubner R 1977, first and second pain\nMelzack R, Wall PD 1965, Science 150:971\n\n#shorts #body #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "stubbed toe",
+    "why does a stubbed toe hurt",
+    "second pain",
+    "nerves",
+    "c fibers",
+    "pain",
+    "human body",
+    "body facts",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "12-24 foydalanuvchi: Shortlarni bugundan ko'paytir; gate PASS, kontakt-varaq ko'rildi",
    "notes": ""
   }
  ],
  "recent": [
+  {
+   "id": "6uQ8AjxcETw",
+   "title": "A Space Rock Hit Her at Home. How Did She Live?",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "published": "2026-12-24T16:00:13Z",
+   "avp": null
+  },
   {
    "id": "Uxb2AJUBQ7M",
    "title": "The White Stuff on a Pimple Patch Isn't Pus",
