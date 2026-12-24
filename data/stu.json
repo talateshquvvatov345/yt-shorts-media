@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-23T22:58:40Z",
+ "generated_at": "2026-12-24T06:08:34Z",
  "slot_hour_utc": 16,
  "buffer": 3,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 111,
-  "views": 141710,
-  "videos": 170
+  "views": 142697,
+  "videos": 171
  },
  "queue": [
   {
@@ -616,7 +616,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 446,
-   "avp": 95.5
+   "avp": 88.2
   },
   {
    "id": "lightning",
@@ -814,7 +814,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 1326,
-   "avp": 63.7
+   "avp": 0.0
   },
   {
    "id": "messner-no-oxygen",
@@ -865,7 +865,7 @@
    "size_mb": 2.0,
    "privacy": "public",
    "views": 597,
-   "avp": 56.0
+   "avp": 55.2
   },
   {
    "id": "lemmings-disney",
@@ -914,7 +914,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 316,
-   "avp": 61.8
+   "avp": 60.8
   },
   {
    "id": "polyakov-437",
@@ -1477,7 +1477,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1338,
+   "views": 1339,
    "avp": 58.7,
    "beats": [
     "[dramatic] Six hundred thirty-two miles an hour. Then a dead stop. Who survives that?",
@@ -1802,7 +1802,7 @@
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
    "privacy": "public",
-   "views": 759,
+   "views": 760,
    "avp": 48.5,
    "beats": [
     "Nineteen miles up, water boils at body temperature. So why didn't his hand boil?",
@@ -1848,7 +1848,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1042,
-   "avp": 68.6,
+   "avp": 68.5,
    "beats": [
     "Everest is the highest mountain. But two others beat it. How?",
     "I raced all three. First race, sea level. Everest wins it, at about nine kilometers above the waves.",
@@ -1959,7 +1959,7 @@
    "claim": "Flamingo chicks hatch with gray/white down; adults get pink from carotenoids (e.g. canthaxanthin) in algae and small invertebrates like brine shrimp, which they process and deposit in growing feathers. Full adult color takes about 2-3 years. Zoos add carotenoids to the diet, otherwise captive flamingos fade pale.",
    "size_mb": 1.5,
    "privacy": "public",
-   "views": 931,
+   "views": 993,
    "avp": null
   },
   {
@@ -1998,7 +1998,7 @@
    "dur": 29.4,
    "size_mb": 1.9,
    "privacy": "public",
-   "views": 933,
+   "views": 944,
    "avp": null
   },
   {
@@ -2198,9 +2198,18 @@
  ],
  "recent": [
   {
+   "id": "Uxb2AJUBQ7M",
+   "title": "The White Stuff on a Pimple Patch Isn't Pus",
+   "views": 1159,
+   "likes": 0,
+   "comments": 0,
+   "published": "2026-12-24T00:00:06Z",
+   "avp": null
+  },
+  {
    "id": "RhGDnFAqDzQ",
    "title": "Skydivers Fall at 120 mph. He Hit 843. How?",
-   "views": 933,
+   "views": 944,
    "likes": 7,
    "comments": 0,
    "published": "2026-12-23T16:00:25Z",
@@ -2209,7 +2218,7 @@
   {
    "id": "WoCVsayuIfE",
    "title": "Doctors Found 27 Contact Lenses in One Woman's Eye",
-   "views": 1305,
+   "views": 1320,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-22T23:08:28Z",
@@ -2218,7 +2227,7 @@
   {
    "id": "tPqHImwN3S4",
    "title": "12 People Who Survived the Impossible",
-   "views": 23,
+   "views": 24,
    "likes": 0,
    "comments": 1,
    "published": "2026-12-22T16:21:42Z",
@@ -2227,8 +2236,8 @@
   {
    "id": "wWsdWQvA9po",
    "title": "Zoo Flamingos Eat Dry Pellets. Why Are They Pink?",
-   "views": 931,
-   "likes": 11,
+   "views": 993,
+   "likes": 13,
    "comments": 0,
    "published": "2026-12-22T16:00:14Z",
    "avp": null
@@ -2236,7 +2245,7 @@
   {
    "id": "_ljkh0bYR4c",
    "title": "You're Not Cleaning Your Ear. You're Plugging It.",
-   "views": 1313,
+   "views": 1329,
    "likes": 7,
    "comments": 0,
    "published": "2026-12-22T00:24:25Z",
@@ -2254,7 +2263,7 @@
   {
    "id": "h2q0PsjGJ1o",
    "title": "What If One Man Knew How the Titanic Sinks?",
-   "views": 1221,
+   "views": 1219,
    "likes": 14,
    "comments": 1,
    "published": "2026-12-20T21:29:42Z",
@@ -2267,12 +2276,12 @@
    "likes": 6,
    "comments": 0,
    "published": "2026-12-19T16:00:03Z",
-   "avp": 68.6
+   "avp": 68.5
   },
   {
    "id": "98MCqmeRUGI",
    "title": "Why Didn't His Hand Boil 19 Miles Up?",
-   "views": 759,
+   "views": 760,
    "likes": 7,
    "comments": 0,
    "published": "2026-12-18T16:00:15Z",
@@ -2285,7 +2294,7 @@
    "likes": 15,
    "comments": 2,
    "published": "2026-12-17T21:42:59Z",
-   "avp": 56.8
+   "avp": 56.9
   },
   {
    "id": "wY8PqCtzcSc",
@@ -2295,15 +2304,6 @@
    "comments": 0,
    "published": "2026-12-17T20:44:18Z",
    "avp": 38.1
-  },
-  {
-   "id": "i9iXVryKYkA",
-   "title": "Sharks or Trees: Which Came First?",
-   "views": 1020,
-   "likes": 8,
-   "comments": 0,
-   "published": "2026-12-17T16:00:00Z",
-   "avp": 116.6
   }
  ]
 }
