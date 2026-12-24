@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:28:04Z",
+ "generated_at": "2026-12-24T18:03:50Z",
  "slot_hour_utc": 16,
  "buffer": 6,
  "paused": false,
@@ -1998,7 +1998,7 @@
    "dur": 29.4,
    "size_mb": 1.9,
    "privacy": "public",
-   "views": 947,
+   "views": 948,
    "avp": null
   },
   {
@@ -2037,7 +2037,7 @@
    "dur": 30.5,
    "size_mb": 1.7,
    "privacy": "public",
-   "views": 396,
+   "views": 728,
    "avp": null
   },
   {
@@ -2439,14 +2439,83 @@
    ],
    "approved_note": "12-24 foydalanuvchi: Shortlarni bugundan ko'paytir; gate PASS, kontakt-varaq ko'rildi",
    "notes": ""
+  },
+  {
+   "id": "foot-six",
+   "title": "Your Foot Will Disobey You. Try It.",
+   "type": "MYTH",
+   "topic": "foot-six",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Circle your right foot clockwise and draw a 6 with your right hand: for many people the foot slows down or reverses. Studies show that a hand and foot on the same side tend to be pulled into moving in the same direction, and that opposite sides are easier to keep apart. The exact cause is still debated, and not everyone's foot reverses.\n\nSources:\nNakagawa K et al. Frontiers in Human Neuroscience 2016 (PMC5047893)\nNakagawa K, Muraoka T, Kanosue K. Physiological Reports 2013;1:e00108\n\n#shorts #trythis #brain\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "foot circle draw a 6",
+    "brain trick",
+    "foot trick",
+    "coordination",
+    "try this",
+    "body tricks",
+    "human body",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "12-24 foydalanuvchi: 85-90% engaged uchun harakat qil; gate PASS, kontakt-varaq ko'rildi",
+   "notes": ""
+  },
+  {
+   "id": "finger-stuck",
+   "title": "You Can't Lift This Finger. Try It.",
+   "type": "MYTH",
+   "topic": "finger-stuck",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "On the back of your hand, bands called juncturae tendinum link the tendons that straighten your fingers. With the middle finger folded under, its tendon is held in place, and the ring finger's tendon, linked to it, has almost no room to pull. The index and little fingers have extra muscles of their own. Hands differ, so some people can lift it a little. Don't force it.\n\nBackground: juncturae tendinum and the extensor digitorum, standard hand anatomy\n\n#shorts #trythis #anatomy\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "cant lift ring finger",
+    "ring finger trick",
+    "hand anatomy",
+    "tendons",
+    "try this",
+    "body tricks",
+    "human body",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "gate PASS 0 FAIL, nutq 0.985, kontakt-varaq ko'rildi; 85-90% engaged maqsadi, tana sinovi 2/3",
+   "notes": ""
+  },
+  {
+   "id": "hum-nose",
+   "title": "Pinch Your Nose and Hum. You Can't.",
+   "type": "MYTH",
+   "topic": "hum-nose",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "With your lips closed, a hum needs air to flow out through your nose. Pinch it, and pressure builds up above the vocal folds until the airflow that keeps them vibrating stops. A short sound is still possible for a moment, while the last air fills your throat and cheeks. Try it gently, and don't strain.\n\nBackground: Ohala JJ, the aerodynamic voicing constraint; van den Berg J 1958, myoelastic-aerodynamic theory of voice production\n\n#shorts #trythis #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "cant hum while holding your nose",
+    "humming",
+    "voice",
+    "vocal cords",
+    "try this",
+    "body tricks",
+    "human body",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "gate PASS 0 FAIL, nutq 1.000, kontakt-varaq ko'rildi; 85-90% engaged maqsadi, tana sinovi 1/3",
+   "notes": ""
   }
  ],
  "recent": [
   {
    "id": "6uQ8AjxcETw",
    "title": "A Space Rock Hit Her at Home. How Did She Live?",
-   "views": 396,
-   "likes": 9,
+   "views": 728,
+   "likes": 12,
    "comments": 0,
    "published": "2026-12-24T16:00:13Z",
    "avp": null
@@ -2454,7 +2523,7 @@
   {
    "id": "Uxb2AJUBQ7M",
    "title": "The White Stuff on a Pimple Patch Isn't Pus",
-   "views": 1389,
+   "views": 1399,
    "likes": 1,
    "comments": 0,
    "published": "2026-12-24T00:00:06Z",
@@ -2463,7 +2532,7 @@
   {
    "id": "RhGDnFAqDzQ",
    "title": "Skydivers Fall at 120 mph. He Hit 843. How?",
-   "views": 947,
+   "views": 948,
    "likes": 7,
    "comments": 0,
    "published": "2026-12-23T16:00:25Z",
@@ -2472,7 +2541,7 @@
   {
    "id": "WoCVsayuIfE",
    "title": "Doctors Found 27 Contact Lenses in One Woman's Eye",
-   "views": 1323,
+   "views": 1324,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-22T23:08:28Z",
@@ -2499,7 +2568,7 @@
   {
    "id": "_ljkh0bYR4c",
    "title": "You're Not Cleaning Your Ear. You're Plugging It.",
-   "views": 1338,
+   "views": 1336,
    "likes": 7,
    "comments": 0,
    "published": "2026-12-22T00:24:25Z",
