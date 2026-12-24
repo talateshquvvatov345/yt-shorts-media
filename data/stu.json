@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T15:38:31Z",
+ "generated_at": "2026-12-24T15:51:21Z",
  "slot_hour_utc": 16,
  "buffer": 6,
  "paused": false,
@@ -2227,6 +2227,30 @@
    "privacy": "private",
    "views": 0,
    "avp": null
+  },
+  {
+   "id": "nail-boot",
+   "title": "A Nail Went Through His Boot. What Was Inside?",
+   "type": "MYTH",
+   "topic": "nail-boot",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "A 29-year-old builder jumped down onto a 15 cm (6-inch) nail. Every movement of the nail was so painful that he was sedated. The nail was pulled out, the boot came off, and the nail had passed between his toes: the foot was uninjured. The report does not say why it hurt so much. The usual explanation is that the brain estimates danger from everything it sees and feels, not from tissue damage alone.\n\nIf a nail ever goes through your shoe, don't pull it out yourself: get medical help.\n\nSource:\nFisher JP, Hassan DT, O'Connor N. Minerva. BMJ 1995;310:70\n\n#shorts #brain #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "nail through boot",
+    "boot nail guy",
+    "pain",
+    "how pain works",
+    "brain",
+    "pain science",
+    "medical case",
+    "true story",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "gate PASS (0 FAIL 2 WARN) 2026-12-24, kontakt-varaq va zich varaq ko'rildi, Whisper 1.000",
+   "notes": ""
   }
  ],
  "recent": [
@@ -2328,15 +2352,6 @@
    "comments": 2,
    "published": "2026-12-17T21:42:59Z",
    "avp": 56.9
-  },
-  {
-   "id": "wY8PqCtzcSc",
-   "title": "How Long Can You Survive Without Water? (Andreas Mihavecz)",
-   "views": 13,
-   "likes": 0,
-   "comments": 0,
-   "published": "2026-12-17T20:44:18Z",
-   "avp": 38.1
   }
  ]
 }
