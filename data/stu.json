@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-25T13:50:37Z",
+ "generated_at": "2026-12-25T19:10:50Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
-  "subs": 111,
-  "views": 145424,
-  "videos": 174
+  "subs": 112,
+  "views": 147673,
+  "videos": 175
  },
  "queue": [
   {
@@ -1959,7 +1959,7 @@
    "claim": "Flamingo chicks hatch with gray/white down; adults get pink from carotenoids (e.g. canthaxanthin) in algae and small invertebrates like brine shrimp, which they process and deposit in growing feathers. Full adult color takes about 2-3 years. Zoos add carotenoids to the diet, otherwise captive flamingos fade pale.",
    "size_mb": 1.5,
    "privacy": "public",
-   "views": 1026,
+   "views": 1025,
    "avp": 75.6
   },
   {
@@ -1998,7 +1998,7 @@
    "dur": 29.4,
    "size_mb": 1.9,
    "privacy": "public",
-   "views": 1039,
+   "views": 1040,
    "avp": null
   },
   {
@@ -2037,7 +2037,7 @@
    "dur": 30.5,
    "size_mb": 1.7,
    "privacy": "public",
-   "views": 1016,
+   "views": 1009,
    "avp": null
   },
   {
@@ -2492,7 +2492,7 @@
    "approved_note": "gate PASS 0 FAIL, nutq 0.985, kontakt-varaq ko'rildi; 85-90% engaged maqsadi, tana sinovi 2/3",
    "notes": "",
    "privacy": "public",
-   "views": 1066,
+   "views": 1078,
    "avp": null
   },
   {
@@ -2500,7 +2500,7 @@
    "title": "Pinch Your Nose and Hum. You Can't.",
    "type": "MYTH",
    "topic": "hum-nose",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-25T16:00:00.000Z",
    "video_id": "2I9DcIz5APc",
    "description": "With your lips closed, a hum needs air to flow out through your nose. Pinch it, and pressure builds up above the vocal folds until the airflow that keeps them vibrating stops. A short sound is still possible for a moment, while the last air fills your throat and cheeks. Try it gently, and don't strain.\n\nBackground: Ohala JJ, the aerodynamic voicing constraint; van den Berg J 1958, myoelastic-aerodynamic theory of voice production\n\n#shorts #trythis #science\n\nNew test every week on Stu Tests.",
@@ -2517,8 +2517,8 @@
    ],
    "approved_note": "gate PASS 0 FAIL, nutq 1.000, kontakt-varaq ko'rildi; 85-90% engaged maqsadi, tana sinovi 1/3",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 1099,
    "avp": null
   },
   {
@@ -2548,7 +2548,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1018,
+   "views": 1019,
    "avp": null
   },
   {
@@ -2722,13 +2722,54 @@
    ],
    "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": ""
+  },
+  {
+   "id": "pain-long",
+   "title": "Something Was Eating Patients' Fingers. Nobody Felt It.",
+   "type": "WHAT IF",
+   "topic": "",
+   "status": "scheduled",
+   "publish_at": "2026-12-26T17:00:00.000Z",
+   "video_id": "-s29yic1R3k",
+   "description": "At one hospital in India, something was eating patients' fingers while they slept. Nobody felt a thing. So one patient stayed up all night to see what it was.\n\nTo find out why, I switched off my pain for one ordinary day, from breakfast to midnight, and kept a damage meter running.\n\nWhat do you think was taking the fingers? Lock in your guess in the comments before the lookout sees it.\n\nChapters\n0:00 Something is taking their fingers\n0:28 7:00 AM: the hot pan\n2:06 8:00 AM: don't blink\n3:20 9:00 AM: breakfast without pain\n4:08 Noon: the sock that turns blue\n6:00 2:00 PM: a nail through the boot\n7:35 4:00 PM: ice water and swearing\n8:24 6:00 PM: the injury you can't see\n9:39 11:00 PM: the night watch\n12:16 The night the doctor went numb\n13:40 The glove that hurt\n14:54 The real pain switch\n15:42 Verdict\n\nSources:\nBrand P. & Yancey P. (1993) Pain: The Gift Nobody Wants (the hospital, the lamp, the sock, Jane, Raman, the glove)\nCox et al. (2006) An SCN9A channelopathy causes congenital inability to experience pain. Nature 444:894 https://pmc.ncbi.nlm.nih.gov/articles/PMC7212082\nHabib et al. (2019) Microdeletion in a FAAH pseudogene (the woman in Scotland). Br J Anaesth 123:e249 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6676009/\nFisher et al. (1995) Minerva (the builder and the nail). BMJ 310:70 https://doi.org/10.1136/bmj.310.6971.70\nCraig & Bushnell (1994) The thermal grill illusion. Science 265:252\nBeecher (1946) Pain in men wounded in battle; U.S. Army Medical Department history\nStephens et al. (2009) Swearing as a response to pain. NeuroReport 20:1056 https://doi.org/10.1097/WNR.0b013e32832e64b1\nCDC/NCHS Data Brief 518 (2024) Chronic pain in U.S. adults, 2023\nParkes (2006) Breath-holding and its breakpoint. Exp Physiol 91:1\n\n\"Jane\" and some patient names are the ones used in Brand's book. My day without pain is a story; the cases around it are real.\nNot medical advice. If something hurts, or stops hurting when it shouldn't, see a doctor.\n\nVoice: synthetic (AI text-to-speech).",
+   "tags": [
+    "pain",
+    "what if you couldn't feel pain",
+    "congenital insensitivity to pain",
+    "no pain",
+    "paul brand",
+    "leprosy",
+    "pain gene",
+    "SCN9A",
+    "thermal grill illusion",
+    "chronic pain",
+    "why do we feel pain",
+    "human body",
+    "medical mystery",
+    "science",
+    "stu tests"
+   ],
+   "approved_note": "gate PASS 0 FAIL (12-25), 3 s varaq ko'rilgan; foydalanuvchi 'ok' 12-25: yuklash va 12-26 22:00 (+05) ga rejalash",
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   }
  ],
  "recent": [
   {
+   "id": "2I9DcIz5APc",
+   "title": "Pinch Your Nose and Hum. You Can't.",
+   "views": 1099,
+   "likes": 3,
+   "comments": 2,
+   "published": "2026-12-25T16:00:05Z",
+   "avp": null
+  },
+  {
    "id": "XEcYcjzQcBs",
    "title": "This Man Hiccuped for 68 Years. Look Inside.",
-   "views": 1018,
+   "views": 1019,
    "likes": 2,
    "comments": 0,
    "published": "2026-12-25T00:00:22Z",
@@ -2737,7 +2778,7 @@
   {
    "id": "SFFig5fTWT4",
    "title": "You Can't Lift This Finger. Try It.",
-   "views": 1066,
+   "views": 1078,
    "likes": 5,
    "comments": 2,
    "published": "2026-12-24T21:00:09Z",
@@ -2746,7 +2787,7 @@
   {
    "id": "6uQ8AjxcETw",
    "title": "A Space Rock Hit Her at Home. How Did She Live?",
-   "views": 1016,
+   "views": 1009,
    "likes": 8,
    "comments": 0,
    "published": "2026-12-24T16:00:13Z",
@@ -2755,7 +2796,7 @@
   {
    "id": "Uxb2AJUBQ7M",
    "title": "The White Stuff on a Pimple Patch Isn't Pus",
-   "views": 1628,
+   "views": 1642,
    "likes": 1,
    "comments": 0,
    "published": "2026-12-24T00:00:06Z",
@@ -2764,7 +2805,7 @@
   {
    "id": "RhGDnFAqDzQ",
    "title": "Skydivers Fall at 120 mph. He Hit 843. How?",
-   "views": 1039,
+   "views": 1040,
    "likes": 8,
    "comments": 0,
    "published": "2026-12-23T16:00:25Z",
