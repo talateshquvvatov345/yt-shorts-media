@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:03:18Z",
+ "generated_at": "2026-12-25T13:50:37Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
@@ -210,7 +210,7 @@
    "claim": "Charles Blagden, evening of 3 April 1775, heated room (Dr Fordyce's chamber, iron stove 'cockle'): thermometer 1-2 degrees above 260 F (127 C). He stayed 8 minutes, clothed (thick wool stockings, gloves, cloth between face and stove). Breathing fine for 7 minutes, then chest oppression/anxiety, so he left. Steak and eggs on a tin frame in the same room: eggs roasted hard ~20 min, steak dressed/almost dry 47 min, another overdone 33 min, third (hotter, bellows) done in 13 min. Body stayed far cooler than air; Blagden credited perspiration (and evaporation) with cooling the body. Later he and others went in shirtless many times at almost 260 F and bore it well.",
    "size_mb": 1.8,
    "privacy": "public",
-   "views": 1411,
+   "views": 1412,
    "avp": 98.8
   },
   {
@@ -1341,7 +1341,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1269,
+   "views": 1270,
    "avp": 106.6,
    "beats": [
     "[dramatic] Chili burns your mouth. But the pepper isn't even warm. How?",
@@ -1998,7 +1998,7 @@
    "dur": 29.4,
    "size_mb": 1.9,
    "privacy": "public",
-   "views": 952,
+   "views": 1039,
    "avp": null
   },
   {
@@ -2037,7 +2037,7 @@
    "dur": 30.5,
    "size_mb": 1.7,
    "privacy": "public",
-   "views": 1010,
+   "views": 1016,
    "avp": null
   },
   {
@@ -2492,7 +2492,7 @@
    "approved_note": "gate PASS 0 FAIL, nutq 0.985, kontakt-varaq ko'rildi; 85-90% engaged maqsadi, tana sinovi 2/3",
    "notes": "",
    "privacy": "public",
-   "views": 1046,
+   "views": 1066,
    "avp": null
   },
   {
@@ -2548,7 +2548,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 980,
+   "views": 1018,
    "avp": null
   },
   {
@@ -2728,7 +2728,7 @@
   {
    "id": "XEcYcjzQcBs",
    "title": "This Man Hiccuped for 68 Years. Look Inside.",
-   "views": 980,
+   "views": 1018,
    "likes": 2,
    "comments": 0,
    "published": "2026-12-25T00:00:22Z",
@@ -2737,7 +2737,7 @@
   {
    "id": "SFFig5fTWT4",
    "title": "You Can't Lift This Finger. Try It.",
-   "views": 1046,
+   "views": 1066,
    "likes": 5,
    "comments": 2,
    "published": "2026-12-24T21:00:09Z",
@@ -2746,7 +2746,7 @@
   {
    "id": "6uQ8AjxcETw",
    "title": "A Space Rock Hit Her at Home. How Did She Live?",
-   "views": 1010,
+   "views": 1016,
    "likes": 8,
    "comments": 0,
    "published": "2026-12-24T16:00:13Z",
@@ -2755,7 +2755,7 @@
   {
    "id": "Uxb2AJUBQ7M",
    "title": "The White Stuff on a Pimple Patch Isn't Pus",
-   "views": 1581,
+   "views": 1628,
    "likes": 1,
    "comments": 0,
    "published": "2026-12-24T00:00:06Z",
@@ -2764,7 +2764,7 @@
   {
    "id": "RhGDnFAqDzQ",
    "title": "Skydivers Fall at 120 mph. He Hit 843. How?",
-   "views": 952,
+   "views": 1039,
    "likes": 8,
    "comments": 0,
    "published": "2026-12-23T16:00:25Z",
