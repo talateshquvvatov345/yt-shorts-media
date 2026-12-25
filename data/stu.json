@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:10:50Z",
+ "generated_at": "2026-12-25T22:57:41Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
@@ -7,7 +7,7 @@
   "title": "Stu Tests",
   "subs": 112,
   "views": 147673,
-  "videos": 175
+  "videos": 176
  },
  "queue": [
   {
@@ -1478,7 +1478,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1339,
-   "avp": 58.7,
+   "avp": 58.6,
    "beats": [
     "[dramatic] Six hundred thirty-two miles an hour. Then a dead stop. Who survives that?",
     "John Paul Stapp. An Air Force doctor. Nineteen fifty-four. He stopped in one point four seconds.",
@@ -1894,7 +1894,7 @@
    "notes": "",
    "privacy": "public",
    "views": 764,
-   "avp": 53.1,
+   "avp": 53.0,
    "beats": [
     "The Sun rises in the west on Venus. Why?",
     "I waited in a sealed lander for sunrise. And waited. One spin of Venus takes two hundred forty-three Earth days.",
@@ -1959,8 +1959,8 @@
    "claim": "Flamingo chicks hatch with gray/white down; adults get pink from carotenoids (e.g. canthaxanthin) in algae and small invertebrates like brine shrimp, which they process and deposit in growing feathers. Full adult color takes about 2-3 years. Zoos add carotenoids to the diet, otherwise captive flamingos fade pale.",
    "size_mb": 1.5,
    "privacy": "public",
-   "views": 1025,
-   "avp": 75.6
+   "views": 1027,
+   "avp": 74.3
   },
   {
    "id": "baumgartner-843-b5",
@@ -1999,7 +1999,7 @@
    "size_mb": 1.9,
    "privacy": "public",
    "views": 1040,
-   "avp": null
+   "avp": 62.9
   },
   {
    "id": "hodges-meteorite-b5",
@@ -2037,7 +2037,7 @@
    "dur": 30.5,
    "size_mb": 1.7,
    "privacy": "public",
-   "views": 1009,
+   "views": 1010,
    "avp": null
   },
   {
@@ -2448,7 +2448,7 @@
    "title": "Your Foot Will Disobey You. Try It.",
    "type": "MYTH",
    "topic": "foot-six",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-25T21:00:00.000Z",
    "video_id": "3S2OLm--IqI",
    "description": "Circle your right foot clockwise and draw a 6 with your right hand: for many people the foot slows down or reverses. Studies show that a hand and foot on the same side tend to be pulled into moving in the same direction, and that opposite sides are easier to keep apart. The exact cause is still debated, and not everyone's foot reverses.\n\nSources:\nNakagawa K et al. Frontiers in Human Neuroscience 2016 (PMC5047893)\nNakagawa K, Muraoka T, Kanosue K. Physiological Reports 2013;1:e00108\n\n#shorts #trythis #brain\n\nNew test every week on Stu Tests.",
@@ -2465,8 +2465,8 @@
    ],
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 871,
    "avp": null
   },
   {
@@ -2492,7 +2492,7 @@
    "approved_note": "gate PASS 0 FAIL, nutq 0.985, kontakt-varaq ko'rildi; 85-90% engaged maqsadi, tana sinovi 2/3",
    "notes": "",
    "privacy": "public",
-   "views": 1078,
+   "views": 1108,
    "avp": null
   },
   {
@@ -2518,7 +2518,7 @@
    "approved_note": "gate PASS 0 FAIL, nutq 1.000, kontakt-varaq ko'rildi; 85-90% engaged maqsadi, tana sinovi 1/3",
    "notes": "",
    "privacy": "public",
-   "views": 1099,
+   "views": 1131,
    "avp": null
   },
   {
@@ -2548,7 +2548,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1019,
+   "views": 1035,
    "avp": null
   },
   {
@@ -2754,13 +2754,223 @@
    "privacy": "private",
    "views": 0,
    "avp": null
+  },
+  {
+   "id": "penguin-feet",
+   "title": "Penguins Stand on Ice for 2 Months. Why Don't Their Feet Freeze?",
+   "type": "MYTH",
+   "topic": "penguin-feet",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "A male emperor penguin holds an egg on his feet for about 64 days in the Antarctic winter. His feet are kept only slightly above freezing. In the legs, warm arteries run right beside cold veins, so the blood heading down gives much of its heat to the blood heading back up. This is called countercurrent heat exchange. Penguins also rock back on their heels and huddle to stay warm.\n\nSources:\nScienceABC, Why do penguins huddle together\nTryScience, How do penguins stay warm\nWildlifeDB, Emperor penguin\n\n#shorts #penguin #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "penguin",
+    "emperor penguin",
+    "why dont penguins feet freeze",
+    "antarctica",
+    "animals",
+    "animal facts",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "gate PASS 0 FAIL (12-26), zich varaq va tayyor video kadrlari ko'rilgan; foydalanuvchi 12-26: zahira to'ldirilsin",
+   "notes": ""
+  },
+  {
+   "id": "face-mites",
+   "title": "Something Lives in Your Face. It Comes Out at Night.",
+   "type": "MYTH",
+   "topic": "face-mites",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Demodex mites are about a third of a millimeter long and live in hair follicles, mostly on the face. They move between follicles at night to mate. A 2014 study found their DNA on all 19 adults it tested, which suggests that almost everyone carries them. For most people they are harmless.\n\nSources:\nThoemmes MS et al. PLoS ONE 2014;9(8):e106265\nUniversity of Reading, Secret lives of skin mites in our faces, 2022\n\n#shorts #body #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "face mites",
+    "demodex",
+    "mites on your face",
+    "skin",
+    "human body",
+    "body facts",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "gate PASS 0 FAIL (12-26), zich varaq va tayyor video kadrlari ko'rilgan; foydalanuvchi 12-26: zahira to'ldirilsin",
+   "notes": ""
+  },
+  {
+   "id": "woodpecker-hit",
+   "title": "This Hit Would Knock You Out. A Woodpecker Does It All Day.",
+   "type": "MYTH",
+   "topic": "woodpecker-hit",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "High-speed video of three woodpecker species showed that beak and braincase slow down together, so the skull does not work as a shock absorber. Peak deceleration reached about 400 g, roughly three times what is thought to cause a concussion in people. Because the brain is so small, the pressure inside it stays below the level that would injure a human brain.\n\nSource:\nVan Wassenbergh S et al. Woodpeckers minimize cranial absorption of shocks. Current Biology 2022;32:3189-3194\n\n#shorts #woodpecker #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "woodpecker",
+    "why dont woodpeckers get concussions",
+    "concussion",
+    "birds",
+    "animals",
+    "animal facts",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "gate PASS 0 FAIL (12-26), zich varaq va tayyor video kadrlari ko'rilgan; foydalanuvchi 12-26: zahira to'ldirilsin",
+   "notes": ""
+  },
+  {
+   "id": "space-tear",
+   "title": "If You Cry in Space, the Tear Never Falls.",
+   "type": "MYTH",
+   "topic": "space-tear",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Chris Hadfield, on his first spacewalk in April 2001, got something irritating in his left eye. Without gravity the tears did not fall. They formed a growing ball that spread to his other eye, and he was temporarily unable to see. After a while the tears diluted the irritant and he finished the job. The usual suspect is the anti-fog solution in the visor.\n\nSources:\nNPR, Chris Hadfield's lessons from life in orbit, 2013\nScienceABC, What happens to your tears if you cry in space\n\n#shorts #space #astronaut\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "crying in space",
+    "tears in space",
+    "chris hadfield",
+    "astronaut",
+    "spacewalk",
+    "space",
+    "space facts",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "gate PASS 0 FAIL (12-26), zich varaq va tayyor video kadrlari ko'rilgan; foydalanuvchi 12-26: zahira to'ldirilsin",
+   "notes": ""
+  },
+  {
+   "id": "giraffe-drink",
+   "title": "A Giraffe Bends Down to Drink. Why Doesn't It Pass Out?",
+   "type": "MYTH",
+   "topic": "giraffe-drink",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "When a giraffe drinks, its head drops several meters below its heart. In one giraffe, the pressure in the neck artery went above 300 mmHg. Vessels in the head tighten, so the blood flow stays about the same. The neck veins can store more than a liter of blood, and it flows back to the heart when the head goes up, which helps keep the pressure from crashing. Part of this was measured in anesthetized animals.\n\nSources:\nAalkjaer C et al. Hemodynamics and drinking in the giraffe, 2025 (PMC12012874)\nAalkjaer C, Wang T. The remarkable cardiovascular system of giraffes. Annual Review of Physiology 2021;83:1-15\n\n#shorts #giraffe #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "giraffe",
+    "why dont giraffes faint",
+    "blood pressure",
+    "animals",
+    "animal facts",
+    "africa",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "gate PASS 0 FAIL (12-26), zich varaq va tayyor video kadrlari ko'rilgan; foydalanuvchi 12-26: zahira to'ldirilsin",
+   "notes": ""
+  },
+  {
+   "id": "baby-bones",
+   "title": "You Were Born With About 300 Bones. Now You Have 206.",
+   "type": "MYTH",
+   "topic": "baby-bones",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Newborns have roughly 270 to 300 bones and pieces of bone, depending on how you count. As we grow, many of them fuse, and most adults end up with 206. The two halves of the frontal bone join in early childhood, five sacral vertebrae become one sacrum, and the inner end of the collarbone is usually the last to finish, around ages 22 to 25.\n\nSource:\nAnatomy & Physiology, Anatomy of the Skeletal System (WTCS Pressbooks)\n\n#shorts #bones #body\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "bones",
+    "how many bones do babies have",
+    "206 bones",
+    "skeleton",
+    "baby",
+    "human body",
+    "body facts",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "gate PASS 0 FAIL (12-26), zich varaq va tayyor video kadrlari ko'rilgan; foydalanuvchi 12-26: zahira to'ldirilsin",
+   "notes": ""
+  },
+  {
+   "id": "moth-memory",
+   "title": "A Caterpillar Turns Into Soup. The Moth Still Remembers.",
+   "type": "MYTH",
+   "topic": "moth-memory",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "In a 2008 study, tobacco hornworm caterpillars learned to avoid a smell that came with a mild shock. About a month later, after rebuilding most of their bodies in the pupa, many of the adult moths still avoided it. \"Soup\" is the popular description: a lot of the tissue breaks down, but some of the nervous system survives, which is probably where the memory was kept. Caterpillars trained too young did not keep it.\n\nSource:\nBlackiston DJ, Silva Casey E, Weiss MR. Retention of memory through metamorphosis. PLoS ONE 2008;3(3):e1736\n\n#shorts #moth #science\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "caterpillar",
+    "metamorphosis",
+    "do butterflies remember being caterpillars",
+    "moth",
+    "memory",
+    "animals",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "gate PASS 0 FAIL (12-26), zich varaq va tayyor video kadrlari ko'rilgan; foydalanuvchi 12-26: zahira to'ldirilsin",
+   "notes": ""
+  },
+  {
+   "id": "one-nostril",
+   "title": "You're Mostly Breathing Through One Nostril. Check.",
+   "type": "MYTH",
+   "topic": "one-nostril",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "It is called the nasal cycle. Tissue inside the nose fills with blood on one side and narrows it, while the other side opens up. In one study the sides switched about every two hours on average, but it ranged from 15 minutes to 10 hours. Some people hardly notice it, and in many people the switching is not regular.\n\nSource:\nKahana-Zweig R et al. Measuring and characterizing the human nasal cycle. PLoS ONE 2016;11(10):e0162918\n\n#shorts #trythis #body\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "nasal cycle",
+    "one nostril",
+    "nose",
+    "breathing",
+    "try this",
+    "human body",
+    "body facts",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "gate PASS 0 FAIL (12-26), zich varaq va tayyor video kadrlari ko'rilgan; foydalanuvchi 12-26: zahira to'ldirilsin",
+   "notes": ""
+  },
+  {
+   "id": "ant-fall",
+   "title": "This Ant Fell Out of a Plane. It's Fine. You Wouldn't Be.",
+   "type": "MYTH",
+   "topic": "ant-fall",
+   "status": "ready",
+   "publish_at": null,
+   "video_id": null,
+   "description": "Weight grows faster than surface area, so big animals fall fast and small ones drift. Ant biologist Walter Tschinkel measured one very small species falling at about half a meter a second, a little over one mile an hour. Bigger ants fall faster, but still slowly. The mouse, person and horse comparison comes from biologist J. B. S. Haldane. A skydiver falls at around 120 mph.\n\nSources:\nTschinkel WR, Falling while small\nHaldane JBS, On Being the Right Size, 1926\n\n#shorts #ant #physics\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "ant",
+    "can ants survive any fall",
+    "terminal velocity",
+    "falling",
+    "physics",
+    "animals",
+    "stu tests",
+    "science shorts"
+   ],
+   "approved_note": "gate PASS 0 FAIL (12-26), zich varaq va tayyor video kadrlari ko'rilgan; foydalanuvchi 12-26: zahira to'ldirilsin",
+   "notes": ""
   }
  ],
  "recent": [
   {
+   "id": "3S2OLm--IqI",
+   "title": "Your Foot Will Disobey You. Try It.",
+   "views": 871,
+   "likes": 2,
+   "comments": 0,
+   "published": "2026-12-25T21:00:04Z",
+   "avp": null
+  },
+  {
    "id": "2I9DcIz5APc",
    "title": "Pinch Your Nose and Hum. You Can't.",
-   "views": 1099,
+   "views": 1131,
    "likes": 3,
    "comments": 2,
    "published": "2026-12-25T16:00:05Z",
@@ -2769,7 +2979,7 @@
   {
    "id": "XEcYcjzQcBs",
    "title": "This Man Hiccuped for 68 Years. Look Inside.",
-   "views": 1019,
+   "views": 1035,
    "likes": 2,
    "comments": 0,
    "published": "2026-12-25T00:00:22Z",
@@ -2778,8 +2988,8 @@
   {
    "id": "SFFig5fTWT4",
    "title": "You Can't Lift This Finger. Try It.",
-   "views": 1078,
-   "likes": 5,
+   "views": 1108,
+   "likes": 6,
    "comments": 2,
    "published": "2026-12-24T21:00:09Z",
    "avp": null
@@ -2787,7 +2997,7 @@
   {
    "id": "6uQ8AjxcETw",
    "title": "A Space Rock Hit Her at Home. How Did She Live?",
-   "views": 1009,
+   "views": 1010,
    "likes": 8,
    "comments": 0,
    "published": "2026-12-24T16:00:13Z",
@@ -2796,11 +3006,11 @@
   {
    "id": "Uxb2AJUBQ7M",
    "title": "The White Stuff on a Pimple Patch Isn't Pus",
-   "views": 1642,
+   "views": 1655,
    "likes": 1,
    "comments": 0,
    "published": "2026-12-24T00:00:06Z",
-   "avp": null
+   "avp": 112.1
   },
   {
    "id": "RhGDnFAqDzQ",
@@ -2809,7 +3019,7 @@
    "likes": 8,
    "comments": 0,
    "published": "2026-12-23T16:00:25Z",
-   "avp": null
+   "avp": 62.9
   }
  ]
 }
