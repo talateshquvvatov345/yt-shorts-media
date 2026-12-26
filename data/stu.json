@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-25T22:57:41Z",
+ "generated_at": "2026-12-26T05:55:41Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
-  "subs": 112,
-  "views": 147673,
-  "videos": 176
+  "subs": 113,
+  "views": 148931,
+  "videos": 177
  },
  "queue": [
   {
@@ -109,7 +109,7 @@
    "claim": "Cattle are dichromats (cones near 445 nm blue and 555 nm yellow-green), red-green colorblind; a muleta is not vivid to them. The bull charges the cape's movement; the bigger capote works too; a 2007 MythBusters test found color made no difference, movement did. Cape is red by tradition and to hide blood.",
    "size_mb": 1.9,
    "privacy": "public",
-   "views": 1273,
+   "views": 1274,
    "avp": 20.3
   },
   {
@@ -715,7 +715,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 274,
-   "avp": 0.0
+   "avp": null
   },
   {
    "id": "poon-lim-133",
@@ -965,7 +965,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 765,
-   "avp": 67.0
+   "avp": 82.8
   },
   {
    "id": "great-wall-yang",
@@ -1015,7 +1015,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 105,
-   "avp": 48.4
+   "avp": 83.3
   },
   {
    "id": "trieste-1960",
@@ -1341,7 +1341,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1270,
+   "views": 1272,
    "avp": 106.6,
    "beats": [
     "[dramatic] Chili burns your mouth. But the pepper isn't even warm. How?",
@@ -1894,7 +1894,7 @@
    "notes": "",
    "privacy": "public",
    "views": 764,
-   "avp": 53.0,
+   "avp": 52.8,
    "beats": [
     "The Sun rises in the west on Venus. Why?",
     "I waited in a sealed lander for sunrise. And waited. One spin of Venus takes two hundred forty-three Earth days.",
@@ -1959,7 +1959,7 @@
    "claim": "Flamingo chicks hatch with gray/white down; adults get pink from carotenoids (e.g. canthaxanthin) in algae and small invertebrates like brine shrimp, which they process and deposit in growing feathers. Full adult color takes about 2-3 years. Zoos add carotenoids to the diet, otherwise captive flamingos fade pale.",
    "size_mb": 1.5,
    "privacy": "public",
-   "views": 1027,
+   "views": 1028,
    "avp": 74.3
   },
   {
@@ -1998,7 +1998,7 @@
    "dur": 29.4,
    "size_mb": 1.9,
    "privacy": "public",
-   "views": 1040,
+   "views": 1041,
    "avp": 62.9
   },
   {
@@ -2037,7 +2037,7 @@
    "dur": 30.5,
    "size_mb": 1.7,
    "privacy": "public",
-   "views": 1010,
+   "views": 1012,
    "avp": null
   },
   {
@@ -2466,7 +2466,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 871,
+   "views": 1170,
    "avp": null
   },
   {
@@ -2492,7 +2492,7 @@
    "approved_note": "gate PASS 0 FAIL, nutq 0.985, kontakt-varaq ko'rildi; 85-90% engaged maqsadi, tana sinovi 2/3",
    "notes": "",
    "privacy": "public",
-   "views": 1108,
+   "views": 1118,
    "avp": null
   },
   {
@@ -2518,7 +2518,7 @@
    "approved_note": "gate PASS 0 FAIL, nutq 1.000, kontakt-varaq ko'rildi; 85-90% engaged maqsadi, tana sinovi 1/3",
    "notes": "",
    "privacy": "public",
-   "views": 1131,
+   "views": 1138,
    "avp": null
   },
   {
@@ -2548,7 +2548,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1035,
+   "views": 1051,
    "avp": null
   },
   {
@@ -2556,7 +2556,7 @@
    "title": "You Hold In a Sneeze. Where Does the Air Go?",
    "type": "MYTH",
    "topic": "sneeze-hold",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-26T00:00:00.000Z",
    "video_id": "J2TtDfPesro",
    "description": "Pinch your nose, shut your mouth, and a sneeze has nowhere to go. The pressure stays inside your airway.\n\nMost people who do this are fine. But in 2018, doctors in Leicester, England reported a healthy 34-year-old man who stifled a sneeze that way. He felt a popping sensation in his neck. The sneeze had torn the back of his throat, and air leaked into the tissue of his neck and chest. Doctors could feel and hear it crackling. He was treated in hospital and recovered. Injuries like this are rare.\n\nSafer: let it out into a tissue or your elbow.\n\nNot medical advice. If you have neck pain, swelling, a changed voice or trouble swallowing after a sneeze, see a doctor.\n\nSource:\nYang, Sahota, Das (2018), BMJ Case Reports: https://pmc.ncbi.nlm.nih.gov/articles/PMC5787004/\n\n#shorts #sneeze #humanbody\n\nNew test every week on Stu Tests.",
@@ -2574,8 +2574,8 @@
    ],
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 1106,
    "avp": null
   },
   {
@@ -2959,9 +2959,18 @@
  ],
  "recent": [
   {
+   "id": "J2TtDfPesro",
+   "title": "You Hold In a Sneeze. Where Does the Air Go?",
+   "views": 1106,
+   "likes": 8,
+   "comments": 0,
+   "published": "2026-12-26T00:00:24Z",
+   "avp": null
+  },
+  {
    "id": "3S2OLm--IqI",
    "title": "Your Foot Will Disobey You. Try It.",
-   "views": 871,
+   "views": 1170,
    "likes": 2,
    "comments": 0,
    "published": "2026-12-25T21:00:04Z",
@@ -2970,7 +2979,7 @@
   {
    "id": "2I9DcIz5APc",
    "title": "Pinch Your Nose and Hum. You Can't.",
-   "views": 1131,
+   "views": 1138,
    "likes": 3,
    "comments": 2,
    "published": "2026-12-25T16:00:05Z",
@@ -2979,7 +2988,7 @@
   {
    "id": "XEcYcjzQcBs",
    "title": "This Man Hiccuped for 68 Years. Look Inside.",
-   "views": 1035,
+   "views": 1051,
    "likes": 2,
    "comments": 0,
    "published": "2026-12-25T00:00:22Z",
@@ -2988,7 +2997,7 @@
   {
    "id": "SFFig5fTWT4",
    "title": "You Can't Lift This Finger. Try It.",
-   "views": 1108,
+   "views": 1118,
    "likes": 6,
    "comments": 2,
    "published": "2026-12-24T21:00:09Z",
@@ -2997,7 +3006,7 @@
   {
    "id": "6uQ8AjxcETw",
    "title": "A Space Rock Hit Her at Home. How Did She Live?",
-   "views": 1010,
+   "views": 1012,
    "likes": 8,
    "comments": 0,
    "published": "2026-12-24T16:00:13Z",
@@ -3006,7 +3015,7 @@
   {
    "id": "Uxb2AJUBQ7M",
    "title": "The White Stuff on a Pimple Patch Isn't Pus",
-   "views": 1655,
+   "views": 1683,
    "likes": 1,
    "comments": 0,
    "published": "2026-12-24T00:00:06Z",
@@ -3015,7 +3024,7 @@
   {
    "id": "RhGDnFAqDzQ",
    "title": "Skydivers Fall at 120 mph. He Hit 843. How?",
-   "views": 1040,
+   "views": 1041,
    "likes": 8,
    "comments": 0,
    "published": "2026-12-23T16:00:25Z",
