@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-27T13:21:00Z",
+ "generated_at": "2026-12-27T22:18:41Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
-  "subs": 114,
-  "views": 152444,
-  "videos": 181
+  "subs": 115,
+  "views": 152478,
+  "videos": 183
  },
  "queue": [
   {
@@ -110,7 +110,7 @@
    "size_mb": 1.9,
    "privacy": "public",
    "views": 1274,
-   "avp": 20.3
+   "avp": 56.6
   },
   {
    "id": "coldwater",
@@ -1959,8 +1959,8 @@
    "claim": "Flamingo chicks hatch with gray/white down; adults get pink from carotenoids (e.g. canthaxanthin) in algae and small invertebrates like brine shrimp, which they process and deposit in growing feathers. Full adult color takes about 2-3 years. Zoos add carotenoids to the diet, otherwise captive flamingos fade pale.",
    "size_mb": 1.5,
    "privacy": "public",
-   "views": 1028,
-   "avp": 74.7
+   "views": 1029,
+   "avp": 74.5
   },
   {
    "id": "baumgartner-843-b5",
@@ -1999,7 +1999,7 @@
    "size_mb": 1.9,
    "privacy": "public",
    "views": 1040,
-   "avp": 62.2
+   "avp": 62.3
   },
   {
    "id": "hodges-meteorite-b5",
@@ -2037,15 +2037,15 @@
    "dur": 30.5,
    "size_mb": 1.7,
    "privacy": "public",
-   "views": 1015,
-   "avp": 62.5
+   "views": 1014,
+   "avp": 62.6
   },
   {
    "id": "tardi-space",
    "title": "This Animal Survived 10 Days in Open Space",
    "type": "SURVIVAL",
    "topic": "tardigrade",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-27T21:00:00.000Z",
    "video_id": "d8veBOjY1Cs",
    "description": "In September 2007, tardigrades (water bears) flew on the outside of the FOTON-M3 capsule and were exposed to open space in low Earth orbit for 10 days. They were dried out first, in a state called a tun. Back on Earth, scientists added water. Animals exposed only to the vacuum survived about as well as the ones that stayed home. With the full ultraviolet light of the Sun on top, only a few survived. A person in a vacuum passes out in roughly 10 to 15 seconds.\n\nCould anything else survive out there? What's your guess?\n\nSources:\nJönsson et al., Current Biology (2008): https://doi.org/10.1016/j.cub.2008.06.048\nESA: https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space\n\n#shorts #tardigrade #space\n\nNew test every week on Stu Tests.",
@@ -2063,8 +2063,8 @@
    ],
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 793,
    "avp": null
   },
   {
@@ -2091,7 +2091,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1105,
+   "views": 1113,
    "avp": null
   },
   {
@@ -2099,7 +2099,7 @@
    "title": "A Mosquito Doesn't Have One Needle. It Has Six.",
    "type": "MYTH",
    "topic": "mosquito-six",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-27T16:00:00.000Z",
    "video_id": "s1tm8GkB6u8",
    "description": "A mosquito bite isn't one needle. A female mosquito slides six thin mouthparts into your skin: two saw with tiny teeth, two hold the tissue apart, one drinks and one delivers saliva. The thick outer sheath bends and stays outside.\n\nHow we know: scientists filmed malaria mosquitoes (Anopheles gambiae) biting mice under a microscope. The tip was highly flexible, the median search for blood took 142 seconds, and the suction could collapse the vessel wall. That footage is from mice, not people, and other mosquito species can differ.\n\nThe itch: saliva proteins help keep blood flowing. Your immune system reacts to them and releases histamine, which stimulates the nerves.\n\nSources:\nChoumet et al., PLoS ONE (2012): https://doi.org/10.1371/journal.pone.0050464\nChoo et al., Frontiers in Physiology (2015): https://doi.org/10.3389/fphys.2015.00306\nKQED Deep Look: https://www.kqed.org/science/728086/how-mosquitoes-use-six-needles-to-suck-your-blood\nUniversity of Pittsburgh Immunology: https://www.immunology.pitt.edu/news/ask-immunologist-why-does-mosquito-bite-itch\n\n#shorts #mosquito #humanbody\n\nNew test every week on Stu Tests.",
@@ -2118,8 +2118,8 @@
    ],
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 1157,
    "avp": null
   },
   {
@@ -2223,7 +2223,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1022,
+   "views": 1018,
    "avp": null
   },
   {
@@ -2408,9 +2408,9 @@
    "title": "Your Foot Falls Asleep. Why Does Waking Up Hurt?",
    "type": "MYTH",
    "topic": "foot-asleep",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-30T21:00:00.000Z",
+   "video_id": "iZqU6G7ElnE",
    "description": "When you sit on a leg, the pressure cuts blood flow to the nerve and it stops passing signals normally. When the blood returns, healthy sensory fibers can fire in bursts on their own, with nothing touching the skin. Your brain feels that as pins and needles. It normally passes within minutes. Numbness that lasts, or comes without pressure, is worth asking a doctor about.\n\nSource:\nMogyoros I, Bostock H, Burke D. Mechanisms of paresthesias arising from healthy axons. Muscle & Nerve 2000;23:310-320\n\n#shorts #body #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "foot asleep",
@@ -2424,7 +2424,10 @@
     "science shorts"
    ],
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "sleep-jump",
@@ -2473,7 +2476,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1181,
-   "avp": null
+   "avp": 104.5
   },
   {
    "id": "finger-stuck",
@@ -2499,7 +2502,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1132,
-   "avp": 100.3
+   "avp": 100.9
   },
   {
    "id": "hum-nose",
@@ -2525,7 +2528,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1142,
-   "avp": null
+   "avp": 88.5
   },
   {
    "id": "hiccup-68",
@@ -2555,7 +2558,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1058,
-   "avp": 125.6
+   "avp": 124.5
   },
   {
    "id": "sneeze-hold",
@@ -2582,7 +2585,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1151,
-   "avp": null
+   "avp": 109.2
   },
   {
    "id": "swallow-lid",
@@ -2611,7 +2614,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 964,
+   "views": 982,
    "avp": null
   },
   {
@@ -2673,9 +2676,9 @@
    "title": "This Room Cooked a Steak. The Man Inside Was Fine.",
    "type": "SURVIVAL",
    "topic": "limits-steak",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-30T16:00:00.000Z",
+   "video_id": "S9VnU7S_1h4",
    "description": "In 1775 Charles Blagden stood in a room at about 260°F for eight minutes; a steak in the same room was cooked in 47 minutes. Dry air lets sweat evaporate — and evaporation carries heat away. Full list: 12 People Who Survived the Impossible (on this channel).\n\nSources:\nBlagden C. (1775) Further Experiments and Observations in an Heated Room. Phil. Trans. R. Soc. 65:484\nCharles Blagden — sweat and body-temperature regulation (Wikipedia summary of the 1775 papers)\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "charles blagden",
@@ -2688,7 +2691,10 @@
     "stu tests"
    ],
    "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "limits-t3-vacuum",
@@ -2761,7 +2767,7 @@
    "approved_note": "gate PASS 0 FAIL (12-25), 3 s varaq ko'rilgan; foydalanuvchi 'ok' 12-25: yuklash va 12-26 22:00 (+05) ga rejalash",
    "notes": "",
    "privacy": "public",
-   "views": 6,
+   "views": 19,
    "avp": null
   },
   {
@@ -2968,9 +2974,27 @@
  ],
  "recent": [
   {
+   "id": "d8veBOjY1Cs",
+   "title": "This Animal Survived 10 Days in Open Space",
+   "views": 793,
+   "likes": 9,
+   "comments": 0,
+   "published": "2026-12-27T21:00:33Z",
+   "avp": null
+  },
+  {
+   "id": "s1tm8GkB6u8",
+   "title": "A Mosquito Doesn't Have One Needle. It Has Six.",
+   "views": 1157,
+   "likes": 4,
+   "comments": 0,
+   "published": "2026-12-27T16:00:22Z",
+   "avp": null
+  },
+  {
    "id": "5c8Yi9zM5Fk",
    "title": "You Swallow 500 Times a Day. Why Don't You Choke?",
-   "views": 964,
+   "views": 982,
    "likes": 1,
    "comments": 0,
    "published": "2026-12-27T00:00:07Z",
@@ -2979,7 +3003,7 @@
   {
    "id": "VdVHNaVPzAI",
    "title": "She Feared Nothing. Then She Took One Breath.",
-   "views": 1022,
+   "views": 1018,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-26T21:00:36Z",
@@ -2988,7 +3012,7 @@
   {
    "id": "-s29yic1R3k",
    "title": "Something Was Eating Patients' Fingers. Nobody Felt It.",
-   "views": 6,
+   "views": 19,
    "likes": 0,
    "comments": 1,
    "published": "2026-12-26T17:00:39Z",
@@ -2997,7 +3021,7 @@
   {
    "id": "pT0ddNdgXmg",
    "title": "Wombats Are Round. Their Poop Is Cubes. How?",
-   "views": 1105,
+   "views": 1113,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-26T16:00:38Z",
@@ -3010,7 +3034,7 @@
    "likes": 8,
    "comments": 0,
    "published": "2026-12-26T00:00:24Z",
-   "avp": null
+   "avp": 109.2
   },
   {
    "id": "3S2OLm--IqI",
@@ -3019,7 +3043,7 @@
    "likes": 2,
    "comments": 0,
    "published": "2026-12-25T21:00:04Z",
-   "avp": null
+   "avp": 104.5
   },
   {
    "id": "2I9DcIz5APc",
@@ -3028,7 +3052,7 @@
    "likes": 3,
    "comments": 2,
    "published": "2026-12-25T16:00:05Z",
-   "avp": null
+   "avp": 88.5
   },
   {
    "id": "XEcYcjzQcBs",
@@ -3037,7 +3061,7 @@
    "likes": 2,
    "comments": 0,
    "published": "2026-12-25T00:00:22Z",
-   "avp": 125.6
+   "avp": 124.5
   },
   {
    "id": "SFFig5fTWT4",
@@ -3046,34 +3070,16 @@
    "likes": 7,
    "comments": 2,
    "published": "2026-12-24T21:00:09Z",
-   "avp": 100.3
+   "avp": 100.9
   },
   {
    "id": "6uQ8AjxcETw",
    "title": "A Space Rock Hit Her at Home. How Did She Live?",
-   "views": 1015,
+   "views": 1014,
    "likes": 8,
    "comments": 0,
    "published": "2026-12-24T16:00:13Z",
-   "avp": 62.5
-  },
-  {
-   "id": "Uxb2AJUBQ7M",
-   "title": "The White Stuff on a Pimple Patch Isn't Pus",
-   "views": 1720,
-   "likes": 1,
-   "comments": 0,
-   "published": "2026-12-24T00:00:06Z",
-   "avp": 110.8
-  },
-  {
-   "id": "RhGDnFAqDzQ",
-   "title": "Skydivers Fall at 120 mph. He Hit 843. How?",
-   "views": 1040,
-   "likes": 8,
-   "comments": 0,
-   "published": "2026-12-23T16:00:25Z",
-   "avp": 62.2
+   "avp": 62.6
   }
  ]
 }
