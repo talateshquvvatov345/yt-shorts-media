@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T05:48:43Z",
+ "generated_at": "2026-12-27T13:21:00Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
-  "subs": 113,
+  "subs": 114,
   "views": 152444,
   "videos": 181
  },
@@ -260,7 +260,7 @@
    "claim": "The Coriolis effect is real and spins hurricanes (counter-clockwise north, clockwise south) but is far too weak at sink scale; drains turn both ways in both hemispheres (Library of Congress); starting motion and basin shape decide. Equator-line demos are tricks: the water spins whichever way you start it.",
    "size_mb": 1.4,
    "privacy": "public",
-   "views": 367,
+   "views": 368,
    "avp": 41.8
   },
   {
@@ -2091,7 +2091,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1090,
+   "views": 1105,
    "avp": null
   },
   {
@@ -2223,7 +2223,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1018,
+   "views": 1022,
    "avp": null
   },
   {
@@ -2498,7 +2498,7 @@
    "approved_note": "gate PASS 0 FAIL, nutq 0.985, kontakt-varaq ko'rildi; 85-90% engaged maqsadi, tana sinovi 2/3",
    "notes": "",
    "privacy": "public",
-   "views": 1130,
+   "views": 1132,
    "avp": 100.3
   },
   {
@@ -2581,7 +2581,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1149,
+   "views": 1151,
    "avp": null
   },
   {
@@ -2611,7 +2611,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 958,
+   "views": 964,
    "avp": null
   },
   {
@@ -2761,7 +2761,7 @@
    "approved_note": "gate PASS 0 FAIL (12-25), 3 s varaq ko'rilgan; foydalanuvchi 'ok' 12-25: yuklash va 12-26 22:00 (+05) ga rejalash",
    "notes": "",
    "privacy": "public",
-   "views": 5,
+   "views": 6,
    "avp": null
   },
   {
@@ -2970,8 +2970,8 @@
   {
    "id": "5c8Yi9zM5Fk",
    "title": "You Swallow 500 Times a Day. Why Don't You Choke?",
-   "views": 958,
-   "likes": 0,
+   "views": 964,
+   "likes": 1,
    "comments": 0,
    "published": "2026-12-27T00:00:07Z",
    "avp": null
@@ -2979,7 +2979,7 @@
   {
    "id": "VdVHNaVPzAI",
    "title": "She Feared Nothing. Then She Took One Breath.",
-   "views": 1018,
+   "views": 1022,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-26T21:00:36Z",
@@ -2988,7 +2988,7 @@
   {
    "id": "-s29yic1R3k",
    "title": "Something Was Eating Patients' Fingers. Nobody Felt It.",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 1,
    "published": "2026-12-26T17:00:39Z",
@@ -2997,7 +2997,7 @@
   {
    "id": "pT0ddNdgXmg",
    "title": "Wombats Are Round. Their Poop Is Cubes. How?",
-   "views": 1090,
+   "views": 1105,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-26T16:00:38Z",
@@ -3006,7 +3006,7 @@
   {
    "id": "J2TtDfPesro",
    "title": "You Hold In a Sneeze. Where Does the Air Go?",
-   "views": 1149,
+   "views": 1151,
    "likes": 8,
    "comments": 0,
    "published": "2026-12-26T00:00:24Z",
@@ -3042,7 +3042,7 @@
   {
    "id": "SFFig5fTWT4",
    "title": "You Can't Lift This Finger. Try It.",
-   "views": 1130,
+   "views": 1132,
    "likes": 7,
    "comments": 2,
    "published": "2026-12-24T21:00:09Z",
@@ -3060,7 +3060,7 @@
   {
    "id": "Uxb2AJUBQ7M",
    "title": "The White Stuff on a Pimple Patch Isn't Pus",
-   "views": 1719,
+   "views": 1720,
    "likes": 1,
    "comments": 0,
    "published": "2026-12-24T00:00:06Z",
