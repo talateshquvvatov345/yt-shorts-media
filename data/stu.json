@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-26T21:52:19Z",
+ "generated_at": "2026-12-27T05:48:43Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 113,
-  "views": 149002,
-  "videos": 180
+  "views": 152444,
+  "videos": 181
  },
  "queue": [
   {
@@ -965,7 +965,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 765,
-   "avp": 82.8
+   "avp": 21.9
   },
   {
    "id": "great-wall-yang",
@@ -1015,7 +1015,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 105,
-   "avp": 83.3
+   "avp": 0.0
   },
   {
    "id": "trieste-1960",
@@ -1066,7 +1066,7 @@
    "size_mb": 1.3,
    "privacy": "public",
    "views": 294,
-   "avp": 45.2
+   "avp": 53.7
   },
   {
    "id": "shaving-1928",
@@ -1341,7 +1341,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1272,
+   "views": 1273,
    "avp": 106.6,
    "beats": [
     "[dramatic] Chili burns your mouth. But the pepper isn't even warm. How?",
@@ -1960,7 +1960,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 1028,
-   "avp": 74.5
+   "avp": 74.7
   },
   {
    "id": "baumgartner-843-b5",
@@ -2037,7 +2037,7 @@
    "dur": 30.5,
    "size_mb": 1.7,
    "privacy": "public",
-   "views": 1014,
+   "views": 1015,
    "avp": 62.5
   },
   {
@@ -2091,7 +2091,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1070,
+   "views": 1090,
    "avp": null
   },
   {
@@ -2223,7 +2223,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 578,
+   "views": 1018,
    "avp": null
   },
   {
@@ -2382,9 +2382,9 @@
    "title": "Thin Paper Won't Cut You. Neither Will Thick.",
    "type": "MYTH",
    "topic": "paper-cut",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-30T00:00:00.000Z",
+   "video_id": "mSWG7sUEyTc",
    "description": "Physicists in Denmark pushed sheets of paper into a skin-like gelatin. Very thin paper buckles before it can cut, and thick paper spreads the force too widely. The risk peaked at about 65 micrometers, close to dot matrix paper; ordinary printer paper is about 100. A sliding motion made cuts more likely. They also built a \"paper machete\" with a 3D-printed handle. The tests used gelatin, not real fingers.\n\nSource:\nArnbjerg-Nielsen SF, Biviano MD, Jensen KH. Competition between slicing and buckling underlies the erratic nature of paper cuts. Physical Review E 2024;110:025003\n\n#shorts #physics #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "paper cut",
@@ -2398,7 +2398,10 @@
     "science shorts"
    ],
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "foot-asleep",
@@ -2469,7 +2472,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1178,
+   "views": 1181,
    "avp": null
   },
   {
@@ -2521,7 +2524,7 @@
    "approved_note": "gate PASS 0 FAIL, nutq 1.000, kontakt-varaq ko'rildi; 85-90% engaged maqsadi, tana sinovi 1/3",
    "notes": "",
    "privacy": "public",
-   "views": 1138,
+   "views": 1142,
    "avp": null
   },
   {
@@ -2551,7 +2554,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1057,
+   "views": 1058,
    "avp": 125.6
   },
   {
@@ -2578,7 +2581,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1144,
+   "views": 1149,
    "avp": null
   },
   {
@@ -2586,7 +2589,7 @@
    "title": "You Swallow 500 Times a Day. Why Don't You Choke?",
    "type": "MYTH",
    "topic": "swallow-lid",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-27T00:00:00.000Z",
    "video_id": "5c8Yi9zM5Fk",
    "description": "Your food and your air share the same throat. So why doesn't lunch end up in your lungs?\n\nEvery time you swallow, your voice box lifts, your vocal cords close, you stop breathing for about a second, and a flap called the epiglottis folds down over your airway. Food slides past it into the esophagus, and then the flap opens again. Most people do this 500 to 700 times a day.\n\nBreathe in at the wrong moment and a crumb can slip into the windpipe. Your body answers with a cough: the cords shut, pressure builds, and the air blasts it back out.\n\nAnimation is simplified and not to scale. If someone can't cough, speak or breathe, that is choking: call emergency services and give first aid.\n\nSources:\nCleveland Clinic, Epiglottis: https://my.clevelandclinic.org/health/body/24278-epiglottis\nNCBI Bookshelf, Motor Function of the Pharynx, Esophagus, and its Sphincters: https://www.ncbi.nlm.nih.gov/books/NBK54279/\n\n#shorts #humanbody #anatomy #animation\n\nNew test every week on Stu Tests.",
@@ -2607,8 +2610,8 @@
    ],
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 958,
    "avp": null
   },
   {
@@ -2758,7 +2761,7 @@
    "approved_note": "gate PASS 0 FAIL (12-25), 3 s varaq ko'rilgan; foydalanuvchi 'ok' 12-25: yuklash va 12-26 22:00 (+05) ga rejalash",
    "notes": "",
    "privacy": "public",
-   "views": 4,
+   "views": 5,
    "avp": null
   },
   {
@@ -2965,10 +2968,19 @@
  ],
  "recent": [
   {
+   "id": "5c8Yi9zM5Fk",
+   "title": "You Swallow 500 Times a Day. Why Don't You Choke?",
+   "views": 958,
+   "likes": 0,
+   "comments": 0,
+   "published": "2026-12-27T00:00:07Z",
+   "avp": null
+  },
+  {
    "id": "VdVHNaVPzAI",
    "title": "She Feared Nothing. Then She Took One Breath.",
-   "views": 578,
-   "likes": 2,
+   "views": 1018,
+   "likes": 4,
    "comments": 0,
    "published": "2026-12-26T21:00:36Z",
    "avp": null
@@ -2976,7 +2988,7 @@
   {
    "id": "-s29yic1R3k",
    "title": "Something Was Eating Patients' Fingers. Nobody Felt It.",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 1,
    "published": "2026-12-26T17:00:39Z",
@@ -2985,7 +2997,7 @@
   {
    "id": "pT0ddNdgXmg",
    "title": "Wombats Are Round. Their Poop Is Cubes. How?",
-   "views": 1070,
+   "views": 1090,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-26T16:00:38Z",
@@ -2994,7 +3006,7 @@
   {
    "id": "J2TtDfPesro",
    "title": "You Hold In a Sneeze. Where Does the Air Go?",
-   "views": 1144,
+   "views": 1149,
    "likes": 8,
    "comments": 0,
    "published": "2026-12-26T00:00:24Z",
@@ -3003,7 +3015,7 @@
   {
    "id": "3S2OLm--IqI",
    "title": "Your Foot Will Disobey You. Try It.",
-   "views": 1178,
+   "views": 1181,
    "likes": 2,
    "comments": 0,
    "published": "2026-12-25T21:00:04Z",
@@ -3012,7 +3024,7 @@
   {
    "id": "2I9DcIz5APc",
    "title": "Pinch Your Nose and Hum. You Can't.",
-   "views": 1138,
+   "views": 1142,
    "likes": 3,
    "comments": 2,
    "published": "2026-12-25T16:00:05Z",
@@ -3021,7 +3033,7 @@
   {
    "id": "XEcYcjzQcBs",
    "title": "This Man Hiccuped for 68 Years. Look Inside.",
-   "views": 1057,
+   "views": 1058,
    "likes": 2,
    "comments": 0,
    "published": "2026-12-25T00:00:22Z",
@@ -3039,7 +3051,7 @@
   {
    "id": "6uQ8AjxcETw",
    "title": "A Space Rock Hit Her at Home. How Did She Live?",
-   "views": 1014,
+   "views": 1015,
    "likes": 8,
    "comments": 0,
    "published": "2026-12-24T16:00:13Z",
@@ -3048,7 +3060,7 @@
   {
    "id": "Uxb2AJUBQ7M",
    "title": "The White Stuff on a Pimple Patch Isn't Pus",
-   "views": 1711,
+   "views": 1719,
    "likes": 1,
    "comments": 0,
    "published": "2026-12-24T00:00:06Z",
