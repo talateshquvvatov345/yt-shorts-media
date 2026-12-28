@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-27T22:18:41Z",
+ "generated_at": "2026-12-28T06:40:11Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 115,
-  "views": 152478,
-  "videos": 183
+  "views": 154529,
+  "videos": 184
  },
  "queue": [
   {
@@ -616,7 +616,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 446,
-   "avp": 88.2
+   "avp": 124.0
   },
   {
    "id": "lightning",
@@ -1066,7 +1066,7 @@
    "size_mb": 1.3,
    "privacy": "public",
    "views": 294,
-   "avp": 53.7
+   "avp": 107.1
   },
   {
    "id": "shaving-1928",
@@ -1115,7 +1115,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 767,
-   "avp": 49.7
+   "avp": 50.5
   },
   {
    "id": "avalanche-15",
@@ -1893,7 +1893,7 @@
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
    "privacy": "public",
-   "views": 764,
+   "views": 765,
    "avp": 52.8,
    "beats": [
     "The Sun rises in the west on Venus. Why?",
@@ -1998,7 +1998,7 @@
    "dur": 29.4,
    "size_mb": 1.9,
    "privacy": "public",
-   "views": 1040,
+   "views": 1041,
    "avp": 62.3
   },
   {
@@ -2064,7 +2064,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 793,
+   "views": 1082,
    "avp": null
   },
   {
@@ -2091,7 +2091,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1113,
+   "views": 1115,
    "avp": null
   },
   {
@@ -2119,7 +2119,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1157,
+   "views": 1217,
    "avp": null
   },
   {
@@ -2223,7 +2223,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1018,
+   "views": 1020,
    "avp": null
   },
   {
@@ -2434,9 +2434,9 @@
    "title": "Why Does Your Body Jump as You Fall Asleep?",
    "type": "MYTH",
    "topic": "sleep-jump",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-31T00:00:00.000Z",
+   "video_id": "0ne5zbAnHKU",
    "description": "Hypnic jerks, or sleep starts, are sudden twitches at the edge of sleep, often with a feeling of falling. An estimated 60 to 70 percent of people get them. The cause is not known; one idea is that the switch from wakefulness to sleep in the brainstem is briefly unstable. Tiredness, stress and caffeine are reported triggers, but the evidence is weak. They are usually harmless.\n\nSources:\nCuellar NG et al. Hypnic Jerks: A Scoping Literature Review. Sleep Medicine Clinics 2015\nChiaro G et al. Sleep Medicine 2016\n\n#shorts #sleep #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "hypnic jerk",
@@ -2450,7 +2450,10 @@
     "science shorts"
    ],
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "foot-six",
@@ -2475,7 +2478,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1181,
+   "views": 1182,
    "avp": 104.5
   },
   {
@@ -2527,7 +2530,7 @@
    "approved_note": "gate PASS 0 FAIL, nutq 1.000, kontakt-varaq ko'rildi; 85-90% engaged maqsadi, tana sinovi 1/3",
    "notes": "",
    "privacy": "public",
-   "views": 1142,
+   "views": 1143,
    "avp": 88.5
   },
   {
@@ -2584,7 +2587,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1151,
+   "views": 1152,
    "avp": 109.2
   },
   {
@@ -2614,7 +2617,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 982,
+   "views": 1002,
    "avp": null
   },
   {
@@ -2622,7 +2625,7 @@
    "title": "Prune Fingers Aren't Soaked With Water",
    "type": "MYTH",
    "topic": "prune-nerve",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-28T00:00:00.000Z",
    "video_id": "AjXlN0t9OOA",
    "description": "Your fingers don't wrinkle in the bath because they soaked up water. They wrinkle because your nervous system tells the blood vessels in your fingertips to narrow. The soft tissue inside shrinks a little, and the skin above it gets pulled into folds.\n\nThe clue: when the nerve to a finger is badly damaged, that finger can stay smooth in water. Doctors have used soaking as a simple check of nerve function.\n\nWhether the wrinkles help you grip wet things is still debated. Studies disagree.\n\nAnimation is simplified and not to scale.\n\nSources:\nWilder-Smith & Chow (2003), Water-immersion wrinkling is due to vasoconstriction, Muscle & Nerve: https://www.researchgate.net/publication/7987833_Water-immersion_wrinkling_is_due_to_vasoconstriction\nBinghamton University (2025), via Phys.org: https://phys.org/news/2025-05-fingers-wrinkle-pattern-youre.html\n\n#shorts #humanbody #anatomy #animation\n\nNew test every week on Stu Tests.",
@@ -2643,8 +2646,8 @@
    ],
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 935,
    "avp": null
   },
   {
@@ -2974,10 +2977,19 @@
  ],
  "recent": [
   {
+   "id": "AjXlN0t9OOA",
+   "title": "Prune Fingers Aren't Soaked With Water",
+   "views": 935,
+   "likes": 1,
+   "comments": 1,
+   "published": "2026-12-28T00:00:17Z",
+   "avp": null
+  },
+  {
    "id": "d8veBOjY1Cs",
    "title": "This Animal Survived 10 Days in Open Space",
-   "views": 793,
-   "likes": 9,
+   "views": 1082,
+   "likes": 6,
    "comments": 0,
    "published": "2026-12-27T21:00:33Z",
    "avp": null
@@ -2985,7 +2997,7 @@
   {
    "id": "s1tm8GkB6u8",
    "title": "A Mosquito Doesn't Have One Needle. It Has Six.",
-   "views": 1157,
+   "views": 1217,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-27T16:00:22Z",
@@ -2994,7 +3006,7 @@
   {
    "id": "5c8Yi9zM5Fk",
    "title": "You Swallow 500 Times a Day. Why Don't You Choke?",
-   "views": 982,
+   "views": 1002,
    "likes": 1,
    "comments": 0,
    "published": "2026-12-27T00:00:07Z",
@@ -3003,7 +3015,7 @@
   {
    "id": "VdVHNaVPzAI",
    "title": "She Feared Nothing. Then She Took One Breath.",
-   "views": 1018,
+   "views": 1020,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-26T21:00:36Z",
@@ -3021,7 +3033,7 @@
   {
    "id": "pT0ddNdgXmg",
    "title": "Wombats Are Round. Their Poop Is Cubes. How?",
-   "views": 1113,
+   "views": 1115,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-26T16:00:38Z",
@@ -3030,7 +3042,7 @@
   {
    "id": "J2TtDfPesro",
    "title": "You Hold In a Sneeze. Where Does the Air Go?",
-   "views": 1151,
+   "views": 1152,
    "likes": 8,
    "comments": 0,
    "published": "2026-12-26T00:00:24Z",
@@ -3039,7 +3051,7 @@
   {
    "id": "3S2OLm--IqI",
    "title": "Your Foot Will Disobey You. Try It.",
-   "views": 1181,
+   "views": 1182,
    "likes": 2,
    "comments": 0,
    "published": "2026-12-25T21:00:04Z",
@@ -3048,7 +3060,7 @@
   {
    "id": "2I9DcIz5APc",
    "title": "Pinch Your Nose and Hum. You Can't.",
-   "views": 1142,
+   "views": 1143,
    "likes": 3,
    "comments": 2,
    "published": "2026-12-25T16:00:05Z",
@@ -3071,15 +3083,6 @@
    "comments": 2,
    "published": "2026-12-24T21:00:09Z",
    "avp": 100.9
-  },
-  {
-   "id": "6uQ8AjxcETw",
-   "title": "A Space Rock Hit Her at Home. How Did She Live?",
-   "views": 1014,
-   "likes": 8,
-   "comments": 0,
-   "published": "2026-12-24T16:00:13Z",
-   "avp": 62.6
   }
  ]
 }
