@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28T06:40:11Z",
+ "generated_at": "2026-12-28T22:30:18Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
-  "subs": 115,
-  "views": 154529,
-  "videos": 184
+  "subs": 117,
+  "views": 157820,
+  "videos": 186
  },
  "queue": [
   {
@@ -210,7 +210,7 @@
    "claim": "Charles Blagden, evening of 3 April 1775, heated room (Dr Fordyce's chamber, iron stove 'cockle'): thermometer 1-2 degrees above 260 F (127 C). He stayed 8 minutes, clothed (thick wool stockings, gloves, cloth between face and stove). Breathing fine for 7 minutes, then chest oppression/anxiety, so he left. Steak and eggs on a tin frame in the same room: eggs roasted hard ~20 min, steak dressed/almost dry 47 min, another overdone 33 min, third (hotter, bellows) done in 13 min. Body stayed far cooler than air; Blagden credited perspiration (and evaporation) with cooling the body. Later he and others went in shirtless many times at almost 260 F and bore it well.",
    "size_mb": 1.8,
    "privacy": "public",
-   "views": 1412,
+   "views": 1413,
    "avp": 98.8
   },
   {
@@ -1342,7 +1342,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1273,
-   "avp": 106.6,
+   "avp": 106.5,
    "beats": [
     "[dramatic] Chili burns your mouth. But the pepper isn't even warm. How?",
     "I put a thermometer in one. Room temperature. So where's the fire coming from?",
@@ -1893,7 +1893,7 @@
    "approved_note": "v5 qayta yozuv: to'liq gate PASS (virallik A1/B2 videodan, QA 16/0/0), kontakt-varaq ko'rildi va tuzatildi, Whisper tanlov; foydalanuvchi ruxsati 2026-12-16",
    "notes": "",
    "privacy": "public",
-   "views": 765,
+   "views": 766,
    "avp": 52.8,
    "beats": [
     "The Sun rises in the west on Venus. Why?",
@@ -1998,7 +1998,7 @@
    "dur": 29.4,
    "size_mb": 1.9,
    "privacy": "public",
-   "views": 1041,
+   "views": 1042,
    "avp": 62.3
   },
   {
@@ -2038,7 +2038,7 @@
    "size_mb": 1.7,
    "privacy": "public",
    "views": 1014,
-   "avp": 62.6
+   "avp": 62.5
   },
   {
    "id": "tardi-space",
@@ -2064,7 +2064,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1082,
+   "views": 1080,
    "avp": null
   },
   {
@@ -2091,8 +2091,8 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1115,
-   "avp": null
+   "views": 1117,
+   "avp": 83.9
   },
   {
    "id": "mosquito-six",
@@ -2119,7 +2119,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1217,
+   "views": 1225,
    "avp": null
   },
   {
@@ -2127,7 +2127,7 @@
    "title": "Your Pimple Pops Inward Too",
    "type": "MYTH",
    "topic": "pimple-in",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-28T16:00:00.000Z",
    "video_id": "Y-_aQKc6WZk",
    "description": "Popping a pimple doesn't only push things out. Dermatologists say some of the contents often get pushed deeper into the skin, and that means more inflammation.\n\nInside a clogged pore there is oil, dead skin and bacteria. When that material ends up in the surrounding skin, your immune system reacts, and the spot can get redder, bigger and more painful. It also raises the chance of a scar, and a scar can take about a year to reach its final look.\n\nBetter: leave it alone, treat it, or cover it with a pimple patch.\n\nNot medical advice. For deep, painful or frequent acne, see a dermatologist.\n\nSources:\nAmerican Academy of Dermatology: https://www.aad.org/public/diseases/acne-and-rosacea/pimple-popping-why-only-a-dermatologist-should-do-it\nCleveland Clinic (2024): https://newsroom.clevelandclinic.org/2024/11/12/why-is-it-bad-to-pop-a-pimple\nStatPearls, Acne Vulgaris: https://www.ncbi.nlm.nih.gov/books/NBK459173/\n\n#shorts #skincare #humanbody\n\nNew test every week on Stu Tests.",
@@ -2147,8 +2147,8 @@
    ],
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 1311,
    "avp": null
   },
   {
@@ -2223,15 +2223,15 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1020,
-   "avp": null
+   "views": 1021,
+   "avp": 83.4
   },
   {
    "id": "nail-boot",
    "title": "A Nail Went Through His Boot. What Was Inside?",
    "type": "MYTH",
    "topic": "nail-boot",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-28T21:00:00.000Z",
    "video_id": "fHPTK8IZoCY",
    "description": "A 29-year-old builder jumped down onto a 15 cm (6-inch) nail. Every movement of the nail was so painful that he was sedated. The nail was pulled out, the boot came off, and the nail had passed between his toes: the foot was uninjured. The report does not say why it hurt so much. The usual explanation is that the brain estimates danger from everything it sees and feels, not from tissue damage alone.\n\nIf a nail ever goes through your shoe, don't pull it out yourself: get medical help.\n\nSource:\nFisher JP, Hassan DT, O'Connor N. Minerva. BMJ 1995;310:70\n\n#shorts #brain #science\n\nNew test every week on Stu Tests.",
@@ -2249,8 +2249,8 @@
    ],
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 892,
    "avp": null
   },
   {
@@ -2258,9 +2258,9 @@
    "title": "Why Does a Stubbed Toe Hurt a Second Later?",
    "type": "MYTH",
    "topic": "toe-twice",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-31T21:00:00.000Z",
+   "video_id": "Dm6oyXdOIZ4",
    "description": "Pain from a stubbed toe arrives twice. Thin insulated nerve fibers (A-delta) carry the first, sharp pain at roughly 5 to 30 meters a second. Bare C fibers carry the second, dull and throbbing pain at only about 0.5 to 2 meters a second, so it can reach your brain about a second later. Rubbing the spot may help: in the gate control theory, touch signals turn down pain signals in the spinal cord.\n\nSources:\nPurves et al., Neuroscience, \"Nociceptors\" (NCBI Bookshelf)\nPrice DD, Dubner R 1977, first and second pain\nMelzack R, Wall PD 1965, Science 150:971\n\n#shorts #body #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "stubbed toe",
@@ -2275,7 +2275,10 @@
     "science shorts"
    ],
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "swear-ice",
@@ -2479,7 +2482,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1182,
-   "avp": 104.5
+   "avp": 104.2
   },
   {
    "id": "finger-stuck",
@@ -2530,7 +2533,7 @@
    "approved_note": "gate PASS 0 FAIL, nutq 1.000, kontakt-varaq ko'rildi; 85-90% engaged maqsadi, tana sinovi 1/3",
    "notes": "",
    "privacy": "public",
-   "views": 1143,
+   "views": 1146,
    "avp": 88.5
   },
   {
@@ -2560,8 +2563,8 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1058,
-   "avp": 124.5
+   "views": 1059,
+   "avp": 124.9
   },
   {
    "id": "sneeze-hold",
@@ -2588,7 +2591,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1152,
-   "avp": 109.2
+   "avp": 108.4
   },
   {
    "id": "swallow-lid",
@@ -2617,8 +2620,8 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1002,
-   "avp": null
+   "views": 1007,
+   "avp": 136.7
   },
   {
    "id": "prune-nerve",
@@ -2647,7 +2650,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 935,
+   "views": 932,
    "avp": null
   },
   {
@@ -2704,9 +2707,9 @@
    "title": "His Suit Failed in a Vacuum. He Didn't Explode.",
    "type": "SURVIVAL",
    "topic": "limits-leblanc",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-31T16:00:00.000Z",
+   "video_id": "-144HDkeRL0",
    "description": "In 1966 Jim LeBlanc's suit lost pressure in a NASA vacuum chamber. He stayed conscious for about 14 seconds and remembered his saliva starting to bubble. A coworker reached him in under half a minute. Full list: 12 People Who Survived the Impossible (on this channel).\n\nSources:\nNASA Johnson Space Center — 1966 vacuum chamber accident, Jim LeBlanc (oral history)\nNASA — Human exposure to vacuum (animal studies, ~90 s recovery limit)\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "jim leblanc",
@@ -2718,7 +2721,10 @@
     "stu tests"
    ],
    "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "limits-t4-sevens",
@@ -2771,7 +2777,7 @@
    "notes": "",
    "privacy": "public",
    "views": 19,
-   "avp": null
+   "avp": 20.3
   },
   {
    "id": "penguin-feet",
@@ -2977,9 +2983,27 @@
  ],
  "recent": [
   {
+   "id": "fHPTK8IZoCY",
+   "title": "A Nail Went Through His Boot. What Was Inside?",
+   "views": 892,
+   "likes": 9,
+   "comments": 0,
+   "published": "2026-12-28T21:00:21Z",
+   "avp": null
+  },
+  {
+   "id": "Y-_aQKc6WZk",
+   "title": "Your Pimple Pops Inward Too",
+   "views": 1311,
+   "likes": 4,
+   "comments": 0,
+   "published": "2026-12-28T16:00:24Z",
+   "avp": null
+  },
+  {
    "id": "AjXlN0t9OOA",
    "title": "Prune Fingers Aren't Soaked With Water",
-   "views": 935,
+   "views": 932,
    "likes": 1,
    "comments": 1,
    "published": "2026-12-28T00:00:17Z",
@@ -2988,8 +3012,8 @@
   {
    "id": "d8veBOjY1Cs",
    "title": "This Animal Survived 10 Days in Open Space",
-   "views": 1082,
-   "likes": 6,
+   "views": 1080,
+   "likes": 7,
    "comments": 0,
    "published": "2026-12-27T21:00:33Z",
    "avp": null
@@ -2997,7 +3021,7 @@
   {
    "id": "s1tm8GkB6u8",
    "title": "A Mosquito Doesn't Have One Needle. It Has Six.",
-   "views": 1217,
+   "views": 1225,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-27T16:00:22Z",
@@ -3006,20 +3030,20 @@
   {
    "id": "5c8Yi9zM5Fk",
    "title": "You Swallow 500 Times a Day. Why Don't You Choke?",
-   "views": 1002,
+   "views": 1007,
    "likes": 1,
    "comments": 0,
    "published": "2026-12-27T00:00:07Z",
-   "avp": null
+   "avp": 136.7
   },
   {
    "id": "VdVHNaVPzAI",
    "title": "She Feared Nothing. Then She Took One Breath.",
-   "views": 1020,
+   "views": 1021,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-26T21:00:36Z",
-   "avp": null
+   "avp": 83.4
   },
   {
    "id": "-s29yic1R3k",
@@ -3028,16 +3052,16 @@
    "likes": 0,
    "comments": 1,
    "published": "2026-12-26T17:00:39Z",
-   "avp": null
+   "avp": 20.3
   },
   {
    "id": "pT0ddNdgXmg",
    "title": "Wombats Are Round. Their Poop Is Cubes. How?",
-   "views": 1115,
+   "views": 1117,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-26T16:00:38Z",
-   "avp": null
+   "avp": 83.9
   },
   {
    "id": "J2TtDfPesro",
@@ -3046,7 +3070,7 @@
    "likes": 8,
    "comments": 0,
    "published": "2026-12-26T00:00:24Z",
-   "avp": 109.2
+   "avp": 108.4
   },
   {
    "id": "3S2OLm--IqI",
@@ -3055,34 +3079,16 @@
    "likes": 2,
    "comments": 0,
    "published": "2026-12-25T21:00:04Z",
-   "avp": 104.5
+   "avp": 104.2
   },
   {
    "id": "2I9DcIz5APc",
    "title": "Pinch Your Nose and Hum. You Can't.",
-   "views": 1143,
+   "views": 1146,
    "likes": 3,
    "comments": 2,
    "published": "2026-12-25T16:00:05Z",
    "avp": 88.5
-  },
-  {
-   "id": "XEcYcjzQcBs",
-   "title": "This Man Hiccuped for 68 Years. Look Inside.",
-   "views": 1058,
-   "likes": 2,
-   "comments": 0,
-   "published": "2026-12-25T00:00:22Z",
-   "avp": 124.5
-  },
-  {
-   "id": "SFFig5fTWT4",
-   "title": "You Can't Lift This Finger. Try It.",
-   "views": 1132,
-   "likes": 7,
-   "comments": 2,
-   "published": "2026-12-24T21:00:09Z",
-   "avp": 100.9
   }
  ]
 }
