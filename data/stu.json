@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:59:27Z",
+ "generated_at": "2026-12-29T20:55:13Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
@@ -1960,7 +1960,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 1029,
-   "avp": 74.5
+   "avp": 74.3
   },
   {
    "id": "baumgartner-843-b5",
@@ -2065,7 +2065,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1080,
-   "avp": null
+   "avp": 78.9
   },
   {
    "id": "wombat-inside",
@@ -2092,7 +2092,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1121,
-   "avp": 83.9
+   "avp": 84.0
   },
   {
    "id": "mosquito-six",
@@ -2120,7 +2120,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1237,
-   "avp": null
+   "avp": 87.2
   },
   {
    "id": "pimple-in",
@@ -2148,7 +2148,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1818,
+   "views": 1826,
    "avp": null
   },
   {
@@ -2224,7 +2224,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1021,
-   "avp": 83.4
+   "avp": 83.1
   },
   {
    "id": "nail-boot",
@@ -2390,7 +2390,7 @@
    "topic": "paper-cut",
    "status": "scheduled",
    "publish_at": "2026-12-30T00:00:00.000Z",
-   "video_id": "mSWG7sUEyTc",
+   "video_id": "zI09qn5kusc",
    "description": "Physicists in Denmark pushed sheets of paper into a skin-like gelatin. Very thin paper buckles before it can cut, and thick paper spreads the force too widely. The risk peaked at about 65 micrometers, close to dot matrix paper; ordinary printer paper is about 100. A sliding motion made cuts more likely. They also built a \"paper machete\" with a 3D-printed handle. The tests used gelatin, not real fingers.\n\nSource:\nArnbjerg-Nielsen SF, Biviano MD, Jensen KH. Competition between slicing and buckling underlies the erratic nature of paper cuts. Physical Review E 2024;110:025003\n\n#shorts #physics #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "paper cut",
@@ -2403,7 +2403,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
+   "approved_note": "12-30: kichik vizual like/comment/subscribe; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "private",
    "views": 0,
@@ -2567,7 +2567,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1061,
-   "avp": 124.7
+   "avp": 124.5
   },
   {
    "id": "sneeze-hold",
@@ -2594,7 +2594,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1153,
-   "avp": 108.4
+   "avp": 108.3
   },
   {
    "id": "swallow-lid",
@@ -2623,8 +2623,8 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1007,
-   "avp": 136.7
+   "views": 1005,
+   "avp": 135.6
   },
   {
    "id": "prune-nerve",
@@ -2654,7 +2654,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1129,
-   "avp": null
+   "avp": 126.8
   },
   {
    "id": "limits-t2-214g",
@@ -2677,7 +2677,7 @@
    "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 431,
+   "views": 477,
    "avp": null
   },
   {
@@ -2783,7 +2783,7 @@
    "notes": "",
    "privacy": "public",
    "views": 19,
-   "avp": 20.3
+   "avp": 26.1
   },
   {
    "id": "penguin-feet",
@@ -2991,8 +2991,8 @@
   {
    "id": "k9Jyr6xUsoQ",
    "title": "He Survived 214 G. Nobody Has Survived More.",
-   "views": 431,
-   "likes": 1,
+   "views": 477,
+   "likes": 0,
    "comments": 0,
    "published": "2026-12-29T16:00:15Z",
    "avp": null
@@ -3018,7 +3018,7 @@
   {
    "id": "Y-_aQKc6WZk",
    "title": "Your Pimple Pops Inward Too",
-   "views": 1818,
+   "views": 1826,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-28T16:00:24Z",
@@ -3031,7 +3031,7 @@
    "likes": 2,
    "comments": 1,
    "published": "2026-12-28T00:00:17Z",
-   "avp": null
+   "avp": 126.8
   },
   {
    "id": "d8veBOjY1Cs",
@@ -3040,7 +3040,7 @@
    "likes": 7,
    "comments": 0,
    "published": "2026-12-27T21:00:33Z",
-   "avp": null
+   "avp": 78.9
   },
   {
    "id": "s1tm8GkB6u8",
@@ -3049,16 +3049,16 @@
    "likes": 4,
    "comments": 0,
    "published": "2026-12-27T16:00:22Z",
-   "avp": null
+   "avp": 87.2
   },
   {
    "id": "5c8Yi9zM5Fk",
    "title": "You Swallow 500 Times a Day. Why Don't You Choke?",
-   "views": 1007,
+   "views": 1005,
    "likes": 1,
    "comments": 0,
    "published": "2026-12-27T00:00:07Z",
-   "avp": 136.7
+   "avp": 135.6
   },
   {
    "id": "VdVHNaVPzAI",
@@ -3067,7 +3067,7 @@
    "likes": 4,
    "comments": 0,
    "published": "2026-12-26T21:00:36Z",
-   "avp": 83.4
+   "avp": 83.1
   },
   {
    "id": "-s29yic1R3k",
@@ -3076,7 +3076,7 @@
    "likes": 0,
    "comments": 1,
    "published": "2026-12-26T17:00:39Z",
-   "avp": 20.3
+   "avp": 26.1
   },
   {
    "id": "pT0ddNdgXmg",
@@ -3085,7 +3085,7 @@
    "likes": 4,
    "comments": 0,
    "published": "2026-12-26T16:00:38Z",
-   "avp": 83.9
+   "avp": 84.0
   },
   {
    "id": "J2TtDfPesro",
@@ -3094,7 +3094,7 @@
    "likes": 8,
    "comments": 0,
    "published": "2026-12-26T00:00:24Z",
-   "avp": 108.4
+   "avp": 108.3
   }
  ]
 }
