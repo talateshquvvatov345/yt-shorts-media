@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:16:10Z",
+ "generated_at": "2026-12-29T21:22:05Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
@@ -2148,7 +2148,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1832,
+   "views": 1833,
    "avp": null
   },
   {
@@ -2196,7 +2196,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": ""
   },
   {
@@ -2250,7 +2250,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1262,
+   "views": 1264,
    "avp": null
   },
   {
@@ -2383,7 +2383,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 72,
+   "views": 247,
    "avp": null
   },
   {
@@ -2680,7 +2680,7 @@
    "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 485,
+   "views": 488,
    "avp": null
   },
   {
@@ -2874,7 +2874,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "gate PASS 0 FAIL (12-26), zich varaq va tayyor video kadrlari ko'rilgan; foydalanuvchi 12-26: zahira to'ldirilsin",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": ""
   },
   {
@@ -2896,7 +2896,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "gate PASS 0 FAIL (12-26), zich varaq va tayyor video kadrlari ko'rilgan; foydalanuvchi 12-26: zahira to'ldirilsin",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": ""
   },
   {
@@ -2919,12 +2919,12 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "gate PASS 0 FAIL (12-26), zich varaq va tayyor video kadrlari ko'rilgan; foydalanuvchi 12-26: zahira to'ldirilsin",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": ""
   },
   {
    "id": "moth-memory",
-   "title": "A Caterpillar Turns Into Soup. The Moth Still Remembers.",
+   "title": "A Caterpillar Turns Into Soup. Does the Moth Remember?",
    "type": "MYTH",
    "topic": "moth-memory",
    "status": "ready",
@@ -2941,7 +2941,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "gate PASS 0 FAIL (12-26), zich varaq va tayyor video kadrlari ko'rilgan; foydalanuvchi 12-26: zahira to'ldirilsin",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": ""
   },
   {
@@ -2964,7 +2964,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "gate PASS 0 FAIL (12-26), zich varaq va tayyor video kadrlari ko'rilgan; foydalanuvchi 12-26: zahira to'ldirilsin",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": ""
   },
   {
@@ -2986,7 +2986,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "gate PASS 0 FAIL (12-26), zich varaq va tayyor video kadrlari ko'rilgan; foydalanuvchi 12-26: zahira to'ldirilsin",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": ""
   }
  ],
@@ -2994,8 +2994,8 @@
   {
    "id": "hx5-dxjc88g",
    "title": "Ice in Your Mouth. So Why Does Your Head Hurt?",
-   "views": 72,
-   "likes": 0,
+   "views": 247,
+   "likes": 2,
    "comments": 0,
    "published": "2026-12-29T21:00:09Z",
    "avp": null
@@ -3003,7 +3003,7 @@
   {
    "id": "k9Jyr6xUsoQ",
    "title": "He Survived 214 G. Nobody Has Survived More.",
-   "views": 485,
+   "views": 488,
    "likes": 0,
    "comments": 0,
    "published": "2026-12-29T16:00:15Z",
@@ -3021,7 +3021,7 @@
   {
    "id": "fHPTK8IZoCY",
    "title": "A Nail Went Through His Boot. What Was Inside?",
-   "views": 1262,
+   "views": 1264,
    "likes": 7,
    "comments": 0,
    "published": "2026-12-28T21:00:21Z",
@@ -3030,7 +3030,7 @@
   {
    "id": "Y-_aQKc6WZk",
    "title": "Your Pimple Pops Inward Too",
-   "views": 1832,
+   "views": 1833,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-28T16:00:24Z",
