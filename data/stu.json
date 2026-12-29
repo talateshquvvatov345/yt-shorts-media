@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:11:31Z",
+ "generated_at": "2026-12-29T21:16:10Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
@@ -2119,7 +2119,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1238,
+   "views": 1239,
    "avp": 87.2
   },
   {
@@ -2148,7 +2148,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1826,
+   "views": 1832,
    "avp": null
   },
   {
@@ -2172,7 +2172,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": ""
   },
   {
@@ -2314,7 +2314,7 @@
    "topic": "grill-burn",
    "status": "scheduled",
    "publish_at": "2027-01-01T21:00:00.000Z",
-   "video_id": "SQexA4ym7Jc",
+   "video_id": "yxmeiit5tHs",
    "description": "The thermal grill illusion: cool bars (about 20 C / 68 F) and warm bars (about 40 C / 104 F) feel harmless on their own, but touched together they can feel burning. Craig and Bushnell proposed that warmth reduces the activity of cool-sensing nerve cells, which unmasks a pain signal. Other studies place the effect in the brain, so the cause is still debated.\n\nSource:\nCraig AD, Bushnell MC. The thermal grill illusion: unmasking the burn of cold pain. Science 1994;265:252-255\n\n#shorts #illusion #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "thermal grill illusion",
@@ -2328,7 +2328,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "private",
    "views": 0,
@@ -2357,7 +2357,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1075,
+   "views": 1077,
    "avp": null
   },
   {
@@ -2383,7 +2383,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 14,
+   "views": 72,
    "avp": null
   },
   {
@@ -2739,7 +2739,7 @@
    "topic": "limits-randy",
    "status": "scheduled",
    "publish_at": "2027-01-01T16:00:00.000Z",
-   "video_id": "2bHX4G6s2Mw",
+   "video_id": "8qRyY5EME1g",
    "description": "Randy Gardner, 17, stayed awake about 11 days (264 hours) for a science fair. On day 11 he lost track while counting down from 100 by sevens. Afterwards he slept just under 15 hours. Full list: 12 People Who Survived the Impossible (on this channel).\n\nSources:\nGulevich G, Dement W, Johnson L (1966) Psychiatric and EEG observations on a case of prolonged (264 hours) wakefulness. Arch Gen Psychiatry 15:29\nNPR Hidden Brain (2017) — Randy Gardner interview\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "randy gardner",
@@ -2750,7 +2750,7 @@
     "human limits",
     "stu tests"
    ],
-   "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "private",
    "views": 0,
@@ -2807,7 +2807,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "gate PASS 0 FAIL (12-26), zich varaq va tayyor video kadrlari ko'rilgan; foydalanuvchi 12-26: zahira to'ldirilsin",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": ""
   },
   {
@@ -2829,7 +2829,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "gate PASS 0 FAIL (12-26), zich varaq va tayyor video kadrlari ko'rilgan; foydalanuvchi 12-26: zahira to'ldirilsin",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": ""
   },
   {
@@ -2851,7 +2851,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "gate PASS 0 FAIL (12-26), zich varaq va tayyor video kadrlari ko'rilgan; foydalanuvchi 12-26: zahira to'ldirilsin",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": ""
   },
   {
@@ -2994,7 +2994,7 @@
   {
    "id": "hx5-dxjc88g",
    "title": "Ice in Your Mouth. So Why Does Your Head Hurt?",
-   "views": 14,
+   "views": 72,
    "likes": 0,
    "comments": 0,
    "published": "2026-12-29T21:00:09Z",
@@ -3012,7 +3012,7 @@
   {
    "id": "QS0u5OLoRBs",
    "title": "You Hit Your Elbow. Why Does Your Pinky Buzz?",
-   "views": 1075,
+   "views": 1077,
    "likes": 2,
    "comments": 0,
    "published": "2026-12-29T00:00:32Z",
@@ -3030,7 +3030,7 @@
   {
    "id": "Y-_aQKc6WZk",
    "title": "Your Pimple Pops Inward Too",
-   "views": 1826,
+   "views": 1832,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-28T16:00:24Z",
@@ -3057,7 +3057,7 @@
   {
    "id": "s1tm8GkB6u8",
    "title": "A Mosquito Doesn't Have One Needle. It Has Six.",
-   "views": 1238,
+   "views": 1239,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-27T16:00:22Z",
