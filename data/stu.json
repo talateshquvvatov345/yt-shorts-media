@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28T22:30:18Z",
+ "generated_at": "2026-12-29T07:11:08Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
-  "subs": 117,
-  "views": 157820,
-  "videos": 186
+  "subs": 116,
+  "views": 159340,
+  "videos": 187
  },
  "queue": [
   {
@@ -965,7 +965,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 765,
-   "avp": 21.9
+   "avp": 0.0
   },
   {
    "id": "great-wall-yang",
@@ -1066,7 +1066,7 @@
    "size_mb": 1.3,
    "privacy": "public",
    "views": 294,
-   "avp": 107.1
+   "avp": 0.0
   },
   {
    "id": "shaving-1928",
@@ -1115,7 +1115,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 767,
-   "avp": 50.5
+   "avp": 43.6
   },
   {
    "id": "avalanche-15",
@@ -1166,7 +1166,7 @@
    "size_mb": 2.0,
    "privacy": "public",
    "views": 422,
-   "avp": 45.5
+   "avp": 42.2
   },
   {
    "id": "sun-white",
@@ -1999,7 +1999,7 @@
    "size_mb": 1.9,
    "privacy": "public",
    "views": 1042,
-   "avp": 62.3
+   "avp": 62.2
   },
   {
    "id": "hodges-meteorite-b5",
@@ -2091,7 +2091,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1117,
+   "views": 1121,
    "avp": 83.9
   },
   {
@@ -2119,7 +2119,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1225,
+   "views": 1230,
    "avp": null
   },
   {
@@ -2148,7 +2148,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1311,
+   "views": 1657,
    "avp": null
   },
   {
@@ -2250,7 +2250,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 892,
+   "views": 1258,
    "avp": null
   },
   {
@@ -2285,9 +2285,9 @@
    "title": "Swearing Buys You 40 More Seconds of Pain. How?",
    "type": "MYTH",
    "topic": "swear-ice",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2027-01-01T00:00:00.000Z",
+   "video_id": "JEzy40fbU7U",
    "description": "In a 2009 study, 67 students held a hand in 5 C water while repeating either a swear word or a neutral word. Swearing raised the average time for men from about 147 to 191 seconds and for women from about 83 to 120 seconds, and their heart rates went up. The authors suggest an emotional stress response, but the cause is not proven. It is not a replacement for real pain treatment.\n\nSource:\nStephens R, Atkins J, Kingston A. Swearing as a response to pain. NeuroReport 2009;20:1056-1060\n\n#shorts #science #pain\n\nNew test every week on Stu Tests.",
    "tags": [
     "swearing",
@@ -2302,7 +2302,10 @@
     "science shorts"
    ],
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "grill-burn",
@@ -2333,7 +2336,7 @@
    "title": "You Hit Your Elbow. Why Does Your Pinky Buzz?",
    "type": "MYTH",
    "topic": "funny-bone",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-29T00:00:00.000Z",
    "video_id": "QS0u5OLoRBs",
    "description": "The \"funny bone\" is the ulnar nerve. It runs from the neck to the hand and gives feeling to the little finger and half of the ring finger. Behind the inside of the elbow it passes through a narrow tunnel with very little padding, so a knock presses it against the bone. Your brain places the signal where the nerve ends: in the fingers.\n\nSources:\nA Comprehensive Review of Cubital Tunnel Syndrome (PMC9476617)\nAmerican Society for Surgery of the Hand, Cubital Tunnel Syndrome\n\n#shorts #body #science\n\nNew test every week on Stu Tests.",
@@ -2350,8 +2353,8 @@
    ],
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 1057,
    "avp": null
   },
   {
@@ -2508,7 +2511,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1132,
-   "avp": 100.9
+   "avp": 100.8
   },
   {
    "id": "hum-nose",
@@ -2564,7 +2567,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1059,
-   "avp": 124.9
+   "avp": 124.7
   },
   {
    "id": "sneeze-hold",
@@ -2650,7 +2653,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 932,
+   "views": 934,
    "avp": null
   },
   {
@@ -2983,10 +2986,19 @@
  ],
  "recent": [
   {
+   "id": "QS0u5OLoRBs",
+   "title": "You Hit Your Elbow. Why Does Your Pinky Buzz?",
+   "views": 1057,
+   "likes": 2,
+   "comments": 0,
+   "published": "2026-12-29T00:00:32Z",
+   "avp": null
+  },
+  {
    "id": "fHPTK8IZoCY",
    "title": "A Nail Went Through His Boot. What Was Inside?",
-   "views": 892,
-   "likes": 9,
+   "views": 1258,
+   "likes": 7,
    "comments": 0,
    "published": "2026-12-28T21:00:21Z",
    "avp": null
@@ -2994,7 +3006,7 @@
   {
    "id": "Y-_aQKc6WZk",
    "title": "Your Pimple Pops Inward Too",
-   "views": 1311,
+   "views": 1657,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-28T16:00:24Z",
@@ -3003,7 +3015,7 @@
   {
    "id": "AjXlN0t9OOA",
    "title": "Prune Fingers Aren't Soaked With Water",
-   "views": 932,
+   "views": 934,
    "likes": 1,
    "comments": 1,
    "published": "2026-12-28T00:00:17Z",
@@ -3021,7 +3033,7 @@
   {
    "id": "s1tm8GkB6u8",
    "title": "A Mosquito Doesn't Have One Needle. It Has Six.",
-   "views": 1225,
+   "views": 1230,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-27T16:00:22Z",
@@ -3057,7 +3069,7 @@
   {
    "id": "pT0ddNdgXmg",
    "title": "Wombats Are Round. Their Poop Is Cubes. How?",
-   "views": 1117,
+   "views": 1121,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-26T16:00:38Z",
@@ -3080,15 +3092,6 @@
    "comments": 0,
    "published": "2026-12-25T21:00:04Z",
    "avp": 104.2
-  },
-  {
-   "id": "2I9DcIz5APc",
-   "title": "Pinch Your Nose and Hum. You Can't.",
-   "views": 1146,
-   "likes": 3,
-   "comments": 2,
-   "published": "2026-12-25T16:00:05Z",
-   "avp": 88.5
   }
  ]
 }
