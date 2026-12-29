@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-29T07:11:08Z",
+ "generated_at": "2026-12-29T19:59:27Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 116,
-  "views": 159340,
-  "videos": 187
+  "views": 162187,
+  "videos": 188
  },
  "queue": [
   {
@@ -1565,7 +1565,7 @@
    "approved_note": "partiya-3 v4: gate PASS + kontakt-varaq ko'rildi; foydalanuvchi ruxsati 2026-12-08",
    "notes": "",
    "privacy": "public",
-   "views": 1296,
+   "views": 1297,
    "avp": 56.2,
    "beats": [
     "[dramatic] Alcohol makes you feel warmer. Your core gets cooler. How?",
@@ -2119,7 +2119,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1230,
+   "views": 1237,
    "avp": null
   },
   {
@@ -2148,7 +2148,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1657,
+   "views": 1818,
    "avp": null
   },
   {
@@ -2250,7 +2250,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1258,
+   "views": 1262,
    "avp": null
   },
   {
@@ -2354,7 +2354,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1057,
+   "views": 1075,
    "avp": null
   },
   {
@@ -2484,7 +2484,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1182,
+   "views": 1184,
    "avp": 104.2
   },
   {
@@ -2566,7 +2566,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1059,
+   "views": 1061,
    "avp": 124.7
   },
   {
@@ -2593,7 +2593,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1152,
+   "views": 1153,
    "avp": 108.4
   },
   {
@@ -2653,7 +2653,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 934,
+   "views": 1129,
    "avp": null
   },
   {
@@ -2661,7 +2661,7 @@
    "title": "He Survived 214 G. Nobody Has Survived More.",
    "type": "SURVIVAL",
    "topic": "limits-brack",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-29T16:00:00.000Z",
    "video_id": "k9Jyr6xUsoQ",
    "description": "Kenny Bräck's 2003 IndyCar crash in Texas recorded 214 g — Guinness lists it as the highest g force a person has survived. It lasted a split second. Full list: 12 People Who Survived the Impossible (on this channel).\n\nSources:\nGuinness World Records — Highest g-force endured (non-voluntary): Kenny Bräck, Texas Motor Speedway, 2003\nU.S. Air Force Pamphlet 11-419 — G-tolerance of a relaxed person (~4.5–6 G)\n\n#shorts #science\n\nNew test every week on Stu Tests.",
@@ -2676,8 +2676,8 @@
    ],
    "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 431,
    "avp": null
   },
   {
@@ -2734,9 +2734,9 @@
    "title": "Day 11 Without Sleep: He Couldn't Count by Sevens",
    "type": "SURVIVAL",
    "topic": "limits-randy",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2027-01-01T16:00:00.000Z",
+   "video_id": "2bHX4G6s2Mw",
    "description": "Randy Gardner, 17, stayed awake about 11 days (264 hours) for a science fair. On day 11 he lost track while counting down from 100 by sevens. Afterwards he slept just under 15 hours. Full list: 12 People Who Survived the Impossible (on this channel).\n\nSources:\nGulevich G, Dement W, Johnson L (1966) Psychiatric and EEG observations on a case of prolonged (264 hours) wakefulness. Arch Gen Psychiatry 15:29\nNPR Hidden Brain (2017) — Randy Gardner interview\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "randy gardner",
@@ -2748,7 +2748,10 @@
     "stu tests"
    ],
    "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "pain-long",
@@ -2986,9 +2989,18 @@
  ],
  "recent": [
   {
+   "id": "k9Jyr6xUsoQ",
+   "title": "He Survived 214 G. Nobody Has Survived More.",
+   "views": 431,
+   "likes": 1,
+   "comments": 0,
+   "published": "2026-12-29T16:00:15Z",
+   "avp": null
+  },
+  {
    "id": "QS0u5OLoRBs",
    "title": "You Hit Your Elbow. Why Does Your Pinky Buzz?",
-   "views": 1057,
+   "views": 1075,
    "likes": 2,
    "comments": 0,
    "published": "2026-12-29T00:00:32Z",
@@ -2997,7 +3009,7 @@
   {
    "id": "fHPTK8IZoCY",
    "title": "A Nail Went Through His Boot. What Was Inside?",
-   "views": 1258,
+   "views": 1262,
    "likes": 7,
    "comments": 0,
    "published": "2026-12-28T21:00:21Z",
@@ -3006,7 +3018,7 @@
   {
    "id": "Y-_aQKc6WZk",
    "title": "Your Pimple Pops Inward Too",
-   "views": 1657,
+   "views": 1818,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-28T16:00:24Z",
@@ -3015,8 +3027,8 @@
   {
    "id": "AjXlN0t9OOA",
    "title": "Prune Fingers Aren't Soaked With Water",
-   "views": 934,
-   "likes": 1,
+   "views": 1129,
+   "likes": 2,
    "comments": 1,
    "published": "2026-12-28T00:00:17Z",
    "avp": null
@@ -3033,7 +3045,7 @@
   {
    "id": "s1tm8GkB6u8",
    "title": "A Mosquito Doesn't Have One Needle. It Has Six.",
-   "views": 1230,
+   "views": 1237,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-27T16:00:22Z",
@@ -3078,20 +3090,11 @@
   {
    "id": "J2TtDfPesro",
    "title": "You Hold In a Sneeze. Where Does the Air Go?",
-   "views": 1152,
+   "views": 1153,
    "likes": 8,
    "comments": 0,
    "published": "2026-12-26T00:00:24Z",
    "avp": 108.4
-  },
-  {
-   "id": "3S2OLm--IqI",
-   "title": "Your Foot Will Disobey You. Try It.",
-   "views": 1182,
-   "likes": 2,
-   "comments": 0,
-   "published": "2026-12-25T21:00:04Z",
-   "avp": 104.2
   }
  ]
 }
