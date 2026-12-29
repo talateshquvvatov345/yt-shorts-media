@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:55:13Z",
+ "generated_at": "2026-12-29T21:11:31Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
@@ -7,7 +7,7 @@
   "title": "Stu Tests",
   "subs": 116,
   "views": 162187,
-  "videos": 188
+  "videos": 189
  },
  "queue": [
   {
@@ -2119,7 +2119,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1237,
+   "views": 1238,
    "avp": 87.2
   },
   {
@@ -2260,7 +2260,7 @@
    "topic": "toe-twice",
    "status": "scheduled",
    "publish_at": "2026-12-31T21:00:00.000Z",
-   "video_id": "Dm6oyXdOIZ4",
+   "video_id": "V4TWXOJVSCg",
    "description": "Pain from a stubbed toe arrives twice. Thin insulated nerve fibers (A-delta) carry the first, sharp pain at roughly 5 to 30 meters a second. Bare C fibers carry the second, dull and throbbing pain at only about 0.5 to 2 meters a second, so it can reach your brain about a second later. Rubbing the spot may help: in the gate control theory, touch signals turn down pain signals in the spinal cord.\n\nSources:\nPurves et al., Neuroscience, \"Nociceptors\" (NCBI Bookshelf)\nPrice DD, Dubner R 1977, first and second pain\nMelzack R, Wall PD 1965, Science 150:971\n\n#shorts #body #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "stubbed toe",
@@ -2274,7 +2274,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "private",
    "views": 0,
@@ -2287,7 +2287,7 @@
    "topic": "swear-ice",
    "status": "scheduled",
    "publish_at": "2027-01-01T00:00:00.000Z",
-   "video_id": "JEzy40fbU7U",
+   "video_id": "-RioPcl8W5M",
    "description": "In a 2009 study, 67 students held a hand in 5 C water while repeating either a swear word or a neutral word. Swearing raised the average time for men from about 147 to 191 seconds and for women from about 83 to 120 seconds, and their heart rates went up. The authors suggest an emotional stress response, but the cause is not proven. It is not a replacement for real pain treatment.\n\nSource:\nStephens R, Atkins J, Kingston A. Swearing as a response to pain. NeuroReport 2009;20:1056-1060\n\n#shorts #science #pain\n\nNew test every week on Stu Tests.",
    "tags": [
     "swearing",
@@ -2301,7 +2301,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "private",
    "views": 0,
@@ -2312,9 +2312,9 @@
    "title": "Cool + Warm = Burning. Nothing Here Is Hot.",
    "type": "MYTH",
    "topic": "grill-burn",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2027-01-01T21:00:00.000Z",
+   "video_id": "SQexA4ym7Jc",
    "description": "The thermal grill illusion: cool bars (about 20 C / 68 F) and warm bars (about 40 C / 104 F) feel harmless on their own, but touched together they can feel burning. Craig and Bushnell proposed that warmth reduces the activity of cool-sensing nerve cells, which unmasks a pain signal. Other studies place the effect in the brain, so the cause is still debated.\n\nSource:\nCraig AD, Bushnell MC. The thermal grill illusion: unmasking the burn of cold pain. Science 1994;265:252-255\n\n#shorts #illusion #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "thermal grill illusion",
@@ -2329,7 +2329,10 @@
     "science shorts"
    ],
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "funny-bone",
@@ -2362,7 +2365,7 @@
    "title": "Ice in Your Mouth. So Why Does Your Head Hurt?",
    "type": "MYTH",
    "topic": "brain-freeze",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-29T21:00:00.000Z",
    "video_id": "hx5-dxjc88g",
    "description": "Brain freeze is called a cold-stimulus headache. In a lab test with ice water, the pain started about 20 seconds after drinking and faded about 12 seconds later. The trigeminal nerve carries feeling from both the palate and the forehead, and the common explanation is that the brain misplaces the signal. The exact mechanism is not proven.\n\nSources:\nMages S et al. Experimental provocation of 'ice-cream headache' by ice cubes and ice water. Cephalalgia 2017\nFrontiers in Neurology 2019 (PMC6611440)\n\n#shorts #brainfreeze #science\n\nNew test every week on Stu Tests.",
@@ -2379,8 +2382,8 @@
    ],
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 14,
    "avp": null
   },
   {
@@ -2416,7 +2419,7 @@
    "topic": "foot-asleep",
    "status": "scheduled",
    "publish_at": "2026-12-30T21:00:00.000Z",
-   "video_id": "iZqU6G7ElnE",
+   "video_id": "QRCcy6NDh0E",
    "description": "When you sit on a leg, the pressure cuts blood flow to the nerve and it stops passing signals normally. When the blood returns, healthy sensory fibers can fire in bursts on their own, with nothing touching the skin. Your brain feels that as pins and needles. It normally passes within minutes. Numbness that lasts, or comes without pressure, is worth asking a doctor about.\n\nSource:\nMogyoros I, Bostock H, Burke D. Mechanisms of paresthesias arising from healthy axons. Muscle & Nerve 2000;23:310-320\n\n#shorts #body #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "foot asleep",
@@ -2429,7 +2432,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "private",
    "views": 0,
@@ -2442,7 +2445,7 @@
    "topic": "sleep-jump",
    "status": "scheduled",
    "publish_at": "2026-12-31T00:00:00.000Z",
-   "video_id": "0ne5zbAnHKU",
+   "video_id": "oIUMOZmreUY",
    "description": "Hypnic jerks, or sleep starts, are sudden twitches at the edge of sleep, often with a feeling of falling. An estimated 60 to 70 percent of people get them. The cause is not known; one idea is that the switch from wakefulness to sleep in the brainstem is briefly unstable. Tiredness, stress and caffeine are reported triggers, but the evidence is weak. They are usually harmless.\n\nSources:\nCuellar NG et al. Hypnic Jerks: A Scoping Literature Review. Sleep Medicine Clinics 2015\nChiaro G et al. Sleep Medicine 2016\n\n#shorts #sleep #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "hypnic jerk",
@@ -2455,7 +2458,7 @@
     "stu tests",
     "science shorts"
    ],
-   "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "private",
    "views": 0,
@@ -2677,7 +2680,7 @@
    "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 477,
+   "views": 485,
    "avp": null
   },
   {
@@ -2687,7 +2690,7 @@
    "topic": "limits-steak",
    "status": "scheduled",
    "publish_at": "2026-12-30T16:00:00.000Z",
-   "video_id": "S9VnU7S_1h4",
+   "video_id": "m8qptzTSCUw",
    "description": "In 1775 Charles Blagden stood in a room at about 260°F for eight minutes; a steak in the same room was cooked in 47 minutes. Dry air lets sweat evaporate — and evaporation carries heat away. Full list: 12 People Who Survived the Impossible (on this channel).\n\nSources:\nBlagden C. (1775) Further Experiments and Observations in an Heated Room. Phil. Trans. R. Soc. 65:484\nCharles Blagden — sweat and body-temperature regulation (Wikipedia summary of the 1775 papers)\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "charles blagden",
@@ -2699,7 +2702,7 @@
     "human limits",
     "stu tests"
    ],
-   "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "private",
    "views": 0,
@@ -2712,7 +2715,7 @@
    "topic": "limits-leblanc",
    "status": "scheduled",
    "publish_at": "2026-12-31T16:00:00.000Z",
-   "video_id": "-144HDkeRL0",
+   "video_id": "kJT7d_Y683E",
    "description": "In 1966 Jim LeBlanc's suit lost pressure in a NASA vacuum chamber. He stayed conscious for about 14 seconds and remembered his saliva starting to bubble. A coworker reached him in under half a minute. Full list: 12 People Who Survived the Impossible (on this channel).\n\nSources:\nNASA Johnson Space Center — 1966 vacuum chamber accident, Jim LeBlanc (oral history)\nNASA — Human exposure to vacuum (animal studies, ~90 s recovery limit)\n\n#shorts #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "jim leblanc",
@@ -2723,7 +2726,7 @@
     "human limits",
     "stu tests"
    ],
-   "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
+   "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "private",
    "views": 0,
@@ -2989,9 +2992,18 @@
  ],
  "recent": [
   {
+   "id": "hx5-dxjc88g",
+   "title": "Ice in Your Mouth. So Why Does Your Head Hurt?",
+   "views": 14,
+   "likes": 0,
+   "comments": 0,
+   "published": "2026-12-29T21:00:09Z",
+   "avp": null
+  },
+  {
    "id": "k9Jyr6xUsoQ",
    "title": "He Survived 214 G. Nobody Has Survived More.",
-   "views": 477,
+   "views": 485,
    "likes": 0,
    "comments": 0,
    "published": "2026-12-29T16:00:15Z",
@@ -3045,7 +3057,7 @@
   {
    "id": "s1tm8GkB6u8",
    "title": "A Mosquito Doesn't Have One Needle. It Has Six.",
-   "views": 1237,
+   "views": 1238,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-27T16:00:22Z",
@@ -3086,15 +3098,6 @@
    "comments": 0,
    "published": "2026-12-26T16:00:38Z",
    "avp": 84.0
-  },
-  {
-   "id": "J2TtDfPesro",
-   "title": "You Hold In a Sneeze. Where Does the Air Go?",
-   "views": 1153,
-   "likes": 8,
-   "comments": 0,
-   "published": "2026-12-26T00:00:24Z",
-   "avp": 108.3
   }
  ]
 }
