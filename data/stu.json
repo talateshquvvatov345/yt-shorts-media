@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:22:05Z",
+ "generated_at": "2026-12-30T06:33:00Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
@@ -7,7 +7,7 @@
   "title": "Stu Tests",
   "subs": 116,
   "views": 162187,
-  "videos": 189
+  "videos": 190
  },
  "queue": [
   {
@@ -1115,7 +1115,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 767,
-   "avp": 43.6
+   "avp": 0.0
   },
   {
    "id": "avalanche-15",
@@ -1166,7 +1166,7 @@
    "size_mb": 2.0,
    "privacy": "public",
    "views": 422,
-   "avp": 42.2
+   "avp": 33.1
   },
   {
    "id": "sun-white",
@@ -1217,7 +1217,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 1254,
-   "avp": 78.1
+   "avp": 80.8
   },
   {
    "id": "gum-seven",
@@ -2148,7 +2148,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1833,
+   "views": 1886,
    "avp": null
   },
   {
@@ -2250,7 +2250,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1264,
+   "views": 1265,
    "avp": null
   },
   {
@@ -2357,7 +2357,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1077,
+   "views": 1083,
    "avp": null
   },
   {
@@ -2383,7 +2383,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 247,
+   "views": 1156,
    "avp": null
   },
   {
@@ -2391,7 +2391,7 @@
    "title": "Thin Paper Won't Cut You. Neither Will Thick.",
    "type": "MYTH",
    "topic": "paper-cut",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-30T00:00:00.000Z",
    "video_id": "zI09qn5kusc",
    "description": "Physicists in Denmark pushed sheets of paper into a skin-like gelatin. Very thin paper buckles before it can cut, and thick paper spreads the force too widely. The risk peaked at about 65 micrometers, close to dot matrix paper; ordinary printer paper is about 100. A sliding motion made cuts more likely. They also built a \"paper machete\" with a 3D-printed handle. The tests used gelatin, not real fingers.\n\nSource:\nArnbjerg-Nielsen SF, Biviano MD, Jensen KH. Competition between slicing and buckling underlies the erratic nature of paper cuts. Physical Review E 2024;110:025003\n\n#shorts #physics #science\n\nNew test every week on Stu Tests.",
@@ -2408,8 +2408,8 @@
    ],
    "approved_note": "12-30: kichik vizual like/comment/subscribe; gate PASS, varaq ko'rildi",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 1315,
    "avp": null
   },
   {
@@ -2488,7 +2488,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1184,
-   "avp": 104.2
+   "avp": 104.3
   },
   {
    "id": "finger-stuck",
@@ -2569,8 +2569,8 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1061,
-   "avp": 124.5
+   "views": 1062,
+   "avp": 124.0
   },
   {
    "id": "sneeze-hold",
@@ -2597,7 +2597,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1153,
-   "avp": 108.3
+   "avp": 108.5
   },
   {
    "id": "swallow-lid",
@@ -2680,7 +2680,7 @@
    "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 488,
+   "views": 699,
    "avp": null
   },
   {
@@ -2793,9 +2793,9 @@
    "title": "Penguins Stand on Ice for 2 Months. Why Don't Their Feet Freeze?",
    "type": "MYTH",
    "topic": "penguin-feet",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2027-01-02T00:00:00.000Z",
+   "video_id": "wkVWv3x4z-0",
    "description": "A male emperor penguin holds an egg on his feet for about 64 days in the Antarctic winter. His feet are kept only slightly above freezing. In the legs, warm arteries run right beside cold veins, so the blood heading down gives much of its heat to the blood heading back up. This is called countercurrent heat exchange. Penguins also rock back on their heels and huddle to stay warm.\n\nSources:\nScienceABC, Why do penguins huddle together\nTryScience, How do penguins stay warm\nWildlifeDB, Emperor penguin\n\n#shorts #penguin #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "penguin",
@@ -2808,7 +2808,10 @@
     "science shorts"
    ],
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "face-mites",
@@ -2992,10 +2995,19 @@
  ],
  "recent": [
   {
+   "id": "zI09qn5kusc",
+   "title": "Thin Paper Won't Cut You. Neither Will Thick.",
+   "views": 1315,
+   "likes": 3,
+   "comments": 0,
+   "published": "2026-12-30T00:00:13Z",
+   "avp": null
+  },
+  {
    "id": "hx5-dxjc88g",
    "title": "Ice in Your Mouth. So Why Does Your Head Hurt?",
-   "views": 247,
-   "likes": 2,
+   "views": 1156,
+   "likes": 3,
    "comments": 0,
    "published": "2026-12-29T21:00:09Z",
    "avp": null
@@ -3003,8 +3015,8 @@
   {
    "id": "k9Jyr6xUsoQ",
    "title": "He Survived 214 G. Nobody Has Survived More.",
-   "views": 488,
-   "likes": 0,
+   "views": 699,
+   "likes": 2,
    "comments": 0,
    "published": "2026-12-29T16:00:15Z",
    "avp": null
@@ -3012,7 +3024,7 @@
   {
    "id": "QS0u5OLoRBs",
    "title": "You Hit Your Elbow. Why Does Your Pinky Buzz?",
-   "views": 1077,
+   "views": 1083,
    "likes": 2,
    "comments": 0,
    "published": "2026-12-29T00:00:32Z",
@@ -3021,7 +3033,7 @@
   {
    "id": "fHPTK8IZoCY",
    "title": "A Nail Went Through His Boot. What Was Inside?",
-   "views": 1264,
+   "views": 1265,
    "likes": 7,
    "comments": 0,
    "published": "2026-12-28T21:00:21Z",
@@ -3030,7 +3042,7 @@
   {
    "id": "Y-_aQKc6WZk",
    "title": "Your Pimple Pops Inward Too",
-   "views": 1833,
+   "views": 1886,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-28T16:00:24Z",
@@ -3089,15 +3101,6 @@
    "comments": 1,
    "published": "2026-12-26T17:00:39Z",
    "avp": 26.1
-  },
-  {
-   "id": "pT0ddNdgXmg",
-   "title": "Wombats Are Round. Their Poop Is Cubes. How?",
-   "views": 1121,
-   "likes": 4,
-   "comments": 0,
-   "published": "2026-12-26T16:00:38Z",
-   "avp": 84.0
   }
  ]
 }
