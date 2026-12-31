@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-30T19:34:50Z",
+ "generated_at": "2026-12-31T06:25:52Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 116,
-  "views": 165598,
-  "videos": 191
+  "views": 166698,
+  "videos": 171
  },
  "queue": [
   {
@@ -312,7 +312,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 1398,
-   "avp": 136.7
+   "avp": 112.2
   },
   {
    "id": "knuckles",
@@ -1166,7 +1166,7 @@
    "size_mb": 2.0,
    "privacy": "public",
    "views": 422,
-   "avp": 33.1
+   "avp": 0.0
   },
   {
    "id": "sun-white",
@@ -1217,7 +1217,7 @@
    "size_mb": 1.6,
    "privacy": "public",
    "views": 1254,
-   "avp": 80.8
+   "avp": 0.0
   },
   {
    "id": "gum-seven",
@@ -1267,7 +1267,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 771,
-   "avp": 60.0
+   "avp": 55.0
   },
   {
    "id": "glass-flows",
@@ -2065,7 +2065,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1080,
-   "avp": 78.9
+   "avp": 79.1
   },
   {
    "id": "wombat-inside",
@@ -2092,7 +2092,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1121,
-   "avp": 84.0
+   "avp": 84.5
   },
   {
    "id": "mosquito-six",
@@ -2120,7 +2120,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1240,
-   "avp": 87.2
+   "avp": 87.0
   },
   {
    "id": "pimple-in",
@@ -2148,8 +2148,8 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1933,
-   "avp": null
+   "views": 1937,
+   "avp": 84.1
   },
   {
    "id": "dont-blink",
@@ -2227,7 +2227,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1021,
-   "avp": 83.1
+   "avp": 83.0
   },
   {
    "id": "nail-boot",
@@ -2253,8 +2253,8 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1267,
-   "avp": null
+   "views": 1269,
+   "avp": 95.9
   },
   {
    "id": "toe-twice",
@@ -2361,7 +2361,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1083,
-   "avp": null
+   "avp": 78.3
   },
   {
    "id": "brain-freeze",
@@ -2386,7 +2386,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1160,
+   "views": 1176,
    "avp": null
   },
   {
@@ -2412,7 +2412,7 @@
    "approved_note": "12-30: kichik vizual like/comment/subscribe; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 1319,
+   "views": 1322,
    "avp": null
   },
   {
@@ -2420,7 +2420,7 @@
    "title": "Your Foot Falls Asleep. Why Does Waking Up Hurt?",
    "type": "MYTH",
    "topic": "foot-asleep",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-30T21:00:00.000Z",
    "video_id": "QRCcy6NDh0E",
    "description": "When you sit on a leg, the pressure cuts blood flow to the nerve and it stops passing signals normally. When the blood returns, healthy sensory fibers can fire in bursts on their own, with nothing touching the skin. Your brain feels that as pins and needles. It normally passes within minutes. Numbness that lasts, or comes without pressure, is worth asking a doctor about.\n\nSource:\nMogyoros I, Bostock H, Burke D. Mechanisms of paresthesias arising from healthy axons. Muscle & Nerve 2000;23:310-320\n\n#shorts #body #science\n\nNew test every week on Stu Tests.",
@@ -2437,8 +2437,8 @@
    ],
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 1020,
    "avp": null
   },
   {
@@ -2446,7 +2446,7 @@
    "title": "Why Does Your Body Jump as You Fall Asleep?",
    "type": "MYTH",
    "topic": "sleep-jump",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-31T00:00:00.000Z",
    "video_id": "oIUMOZmreUY",
    "description": "Hypnic jerks, or sleep starts, are sudden twitches at the edge of sleep, often with a feeling of falling. An estimated 60 to 70 percent of people get them. The cause is not known; one idea is that the switch from wakefulness to sleep in the brainstem is briefly unstable. Tiredness, stress and caffeine are reported triggers, but the evidence is weak. They are usually harmless.\n\nSources:\nCuellar NG et al. Hypnic Jerks: A Scoping Literature Review. Sleep Medicine Clinics 2015\nChiaro G et al. Sleep Medicine 2016\n\n#shorts #sleep #science\n\nNew test every week on Stu Tests.",
@@ -2463,8 +2463,8 @@
    ],
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 952,
    "avp": null
   },
   {
@@ -2516,7 +2516,7 @@
    "approved_note": "gate PASS 0 FAIL, nutq 0.985, kontakt-varaq ko'rildi; 85-90% engaged maqsadi, tana sinovi 2/3",
    "notes": "",
    "privacy": "public",
-   "views": 1132,
+   "views": 1133,
    "avp": 100.8
   },
   {
@@ -2572,7 +2572,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1066,
+   "views": 1068,
    "avp": 124.0
   },
   {
@@ -2600,7 +2600,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1153,
-   "avp": 108.5
+   "avp": 108.4
   },
   {
    "id": "swallow-lid",
@@ -2630,7 +2630,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1005,
-   "avp": 135.6
+   "avp": 135.4
   },
   {
    "id": "prune-nerve",
@@ -2660,7 +2660,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1129,
-   "avp": 126.8
+   "avp": 124.8
   },
   {
    "id": "limits-t2-214g",
@@ -2683,7 +2683,7 @@
    "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 803,
+   "views": 825,
    "avp": null
   },
   {
@@ -2708,7 +2708,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 1008,
+   "views": 1034,
    "avp": null
   },
   {
@@ -2787,7 +2787,7 @@
    ],
    "approved_note": "gate PASS 0 FAIL (12-25), 3 s varaq ko'rilgan; foydalanuvchi 'ok' 12-25: yuklash va 12-26 22:00 (+05) ga rejalash",
    "notes": "",
-   "privacy": "public",
+   "privacy": "unlisted",
    "views": 19,
    "avp": 26.1
   },
@@ -2821,9 +2821,9 @@
    "title": "Something Lives in Your Face. It Comes Out at Night.",
    "type": "MYTH",
    "topic": "face-mites",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2027-01-02T21:00:00.000Z",
+   "video_id": "Uyir7QPxC-M",
    "description": "Demodex mites are about a third of a millimeter long and live in hair follicles, mostly on the face. They move between follicles at night to mate. A 2014 study found their DNA on all 19 adults it tested, which suggests that almost everyone carries them. For most people they are harmless.\n\nSources:\nThoemmes MS et al. PLoS ONE 2014;9(8):e106265\nUniversity of Reading, Secret lives of skin mites in our faces, 2022\n\n#shorts #body #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "face mites",
@@ -2836,16 +2836,19 @@
     "science shorts"
    ],
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "woodpecker-hit",
    "title": "This Hit Would Knock You Out. A Woodpecker Does It All Day.",
    "type": "MYTH",
    "topic": "woodpecker-hit",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2027-01-03T00:00:00.000Z",
+   "video_id": "07tJZGkVsyc",
    "description": "High-speed video of three woodpecker species showed that beak and braincase slow down together, so the skull does not work as a shock absorber. Peak deceleration reached about 400 g, roughly three times what is thought to cause a concussion in people. Because the brain is so small, the pressure inside it stays below the level that would injure a human brain.\n\nSource:\nVan Wassenbergh S et al. Woodpeckers minimize cranial absorption of shocks. Current Biology 2022;32:3189-3194\n\n#shorts #woodpecker #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "woodpecker",
@@ -2858,7 +2861,10 @@
     "science shorts"
    ],
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "space-tear",
@@ -2998,9 +3004,27 @@
  ],
  "recent": [
   {
+   "id": "oIUMOZmreUY",
+   "title": "Why Does Your Body Jump as You Fall Asleep?",
+   "views": 952,
+   "likes": 6,
+   "comments": 0,
+   "published": "2026-12-31T00:00:00Z",
+   "avp": null
+  },
+  {
+   "id": "QRCcy6NDh0E",
+   "title": "Your Foot Falls Asleep. Why Does Waking Up Hurt?",
+   "views": 1020,
+   "likes": 9,
+   "comments": 0,
+   "published": "2026-12-30T21:00:24Z",
+   "avp": null
+  },
+  {
    "id": "m8qptzTSCUw",
    "title": "This Room Cooked a Steak. The Man Inside Was Fine.",
-   "views": 1008,
+   "views": 1034,
    "likes": 6,
    "comments": 0,
    "published": "2026-12-30T16:00:10Z",
@@ -3009,7 +3033,7 @@
   {
    "id": "zI09qn5kusc",
    "title": "Thin Paper Won't Cut You. Neither Will Thick.",
-   "views": 1319,
+   "views": 1322,
    "likes": 3,
    "comments": 0,
    "published": "2026-12-30T00:00:13Z",
@@ -3018,7 +3042,7 @@
   {
    "id": "hx5-dxjc88g",
    "title": "Ice in Your Mouth. So Why Does Your Head Hurt?",
-   "views": 1160,
+   "views": 1176,
    "likes": 3,
    "comments": 0,
    "published": "2026-12-29T21:00:09Z",
@@ -3027,7 +3051,7 @@
   {
    "id": "k9Jyr6xUsoQ",
    "title": "He Survived 214 G. Nobody Has Survived More.",
-   "views": 803,
+   "views": 825,
    "likes": 3,
    "comments": 0,
    "published": "2026-12-29T16:00:15Z",
@@ -3040,25 +3064,25 @@
    "likes": 2,
    "comments": 0,
    "published": "2026-12-29T00:00:32Z",
-   "avp": null
+   "avp": 78.3
   },
   {
    "id": "fHPTK8IZoCY",
    "title": "A Nail Went Through His Boot. What Was Inside?",
-   "views": 1267,
+   "views": 1269,
    "likes": 7,
    "comments": 0,
    "published": "2026-12-28T21:00:21Z",
-   "avp": null
+   "avp": 95.9
   },
   {
    "id": "Y-_aQKc6WZk",
    "title": "Your Pimple Pops Inward Too",
-   "views": 1933,
+   "views": 1937,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-28T16:00:24Z",
-   "avp": null
+   "avp": 84.1
   },
   {
    "id": "AjXlN0t9OOA",
@@ -3067,7 +3091,7 @@
    "likes": 2,
    "comments": 1,
    "published": "2026-12-28T00:00:17Z",
-   "avp": 126.8
+   "avp": 124.8
   },
   {
    "id": "d8veBOjY1Cs",
@@ -3076,7 +3100,7 @@
    "likes": 7,
    "comments": 0,
    "published": "2026-12-27T21:00:33Z",
-   "avp": 78.9
+   "avp": 79.1
   },
   {
    "id": "s1tm8GkB6u8",
@@ -3085,25 +3109,7 @@
    "likes": 4,
    "comments": 0,
    "published": "2026-12-27T16:00:22Z",
-   "avp": 87.2
-  },
-  {
-   "id": "5c8Yi9zM5Fk",
-   "title": "You Swallow 500 Times a Day. Why Don't You Choke?",
-   "views": 1005,
-   "likes": 1,
-   "comments": 0,
-   "published": "2026-12-27T00:00:07Z",
-   "avp": 135.6
-  },
-  {
-   "id": "VdVHNaVPzAI",
-   "title": "She Feared Nothing. Then She Took One Breath.",
-   "views": 1021,
-   "likes": 4,
-   "comments": 0,
-   "published": "2026-12-26T21:00:36Z",
-   "avp": 83.1
+   "avp": 87.0
   }
  ]
 }
