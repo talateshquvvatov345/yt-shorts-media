@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T06:25:52Z",
+ "generated_at": "2026-12-31T19:52:42Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 116,
-  "views": 166698,
-  "videos": 171
+  "views": 162932,
+  "videos": 172
  },
  "queue": [
   {
@@ -2119,7 +2119,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1240,
+   "views": 1241,
    "avp": 87.0
   },
   {
@@ -2148,7 +2148,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1937,
+   "views": 1940,
    "avp": 84.1
   },
   {
@@ -2183,9 +2183,9 @@
    "title": "What Was Taking Their Fingers at Night?",
    "type": "MYTH",
    "topic": "ward-cat",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2027-01-03T16:00:00.000Z",
+   "video_id": "XvkGN2zuIRQ",
    "description": "Leprosy can destroy the nerves that carry pain. At a rehabilitation center in Vellore, India, patients kept finding wounds in the morning and could not say how they got them. So the patients kept watch, and one of them saw a rat biting a sleeping man's finger. Traps and barriers helped, but not enough. Dr. Paul Brand's team began breeding cats, and patients took one home with them.\n\nLeprosy is curable today with antibiotics, and fingers do not simply \"fall off\".\n\nSource:\nPaul Brand & Philip Yancey, \"The Gift Nobody Wants\" (1993), pp. 127-128\nWHO, leprosy fact sheet: https://www.who.int/news-room/fact-sheets/detail/leprosy\n\n#shorts #history #medicine\n\nNew test every week on Stu Tests.",
    "tags": [
     "paul brand",
@@ -2200,7 +2200,10 @@
     "science shorts"
    ],
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "sm-one-breath",
@@ -2226,7 +2229,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1021,
+   "views": 1022,
    "avp": 83.0
   },
   {
@@ -2360,7 +2363,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1083,
+   "views": 1084,
    "avp": 78.3
   },
   {
@@ -2386,7 +2389,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1176,
+   "views": 1175,
    "avp": null
   },
   {
@@ -2412,7 +2415,7 @@
    "approved_note": "12-30: kichik vizual like/comment/subscribe; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 1322,
+   "views": 1323,
    "avp": null
   },
   {
@@ -2438,7 +2441,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 1020,
+   "views": 1062,
    "avp": null
   },
   {
@@ -2464,7 +2467,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 952,
+   "views": 958,
    "avp": null
   },
   {
@@ -2572,7 +2575,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1068,
+   "views": 1070,
    "avp": 124.0
   },
   {
@@ -2659,7 +2662,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1129,
+   "views": 1133,
    "avp": 124.8
   },
   {
@@ -2683,7 +2686,7 @@
    "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 825,
+   "views": 985,
    "avp": null
   },
   {
@@ -2708,7 +2711,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 1034,
+   "views": 1036,
    "avp": null
   },
   {
@@ -2716,7 +2719,7 @@
    "title": "His Suit Failed in a Vacuum. He Didn't Explode.",
    "type": "SURVIVAL",
    "topic": "limits-leblanc",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-31T16:00:00.000Z",
    "video_id": "kJT7d_Y683E",
    "description": "In 1966 Jim LeBlanc's suit lost pressure in a NASA vacuum chamber. He stayed conscious for about 14 seconds and remembered his saliva starting to bubble. A coworker reached him in under half a minute. Full list: 12 People Who Survived the Impossible (on this channel).\n\nSources:\nNASA Johnson Space Center — 1966 vacuum chamber accident, Jim LeBlanc (oral history)\nNASA — Human exposure to vacuum (animal studies, ~90 s recovery limit)\n\n#shorts #science\n\nNew test every week on Stu Tests.",
@@ -2731,8 +2734,8 @@
    ],
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 359,
    "avp": null
   },
   {
@@ -3004,9 +3007,18 @@
  ],
  "recent": [
   {
+   "id": "kJT7d_Y683E",
+   "title": "His Suit Failed in a Vacuum. He Didn't Explode.",
+   "views": 359,
+   "likes": 1,
+   "comments": 0,
+   "published": "2026-12-31T16:00:28Z",
+   "avp": null
+  },
+  {
    "id": "oIUMOZmreUY",
    "title": "Why Does Your Body Jump as You Fall Asleep?",
-   "views": 952,
+   "views": 958,
    "likes": 6,
    "comments": 0,
    "published": "2026-12-31T00:00:00Z",
@@ -3015,7 +3027,7 @@
   {
    "id": "QRCcy6NDh0E",
    "title": "Your Foot Falls Asleep. Why Does Waking Up Hurt?",
-   "views": 1020,
+   "views": 1062,
    "likes": 9,
    "comments": 0,
    "published": "2026-12-30T21:00:24Z",
@@ -3024,7 +3036,7 @@
   {
    "id": "m8qptzTSCUw",
    "title": "This Room Cooked a Steak. The Man Inside Was Fine.",
-   "views": 1034,
+   "views": 1036,
    "likes": 6,
    "comments": 0,
    "published": "2026-12-30T16:00:10Z",
@@ -3033,7 +3045,7 @@
   {
    "id": "zI09qn5kusc",
    "title": "Thin Paper Won't Cut You. Neither Will Thick.",
-   "views": 1322,
+   "views": 1323,
    "likes": 3,
    "comments": 0,
    "published": "2026-12-30T00:00:13Z",
@@ -3042,7 +3054,7 @@
   {
    "id": "hx5-dxjc88g",
    "title": "Ice in Your Mouth. So Why Does Your Head Hurt?",
-   "views": 1176,
+   "views": 1175,
    "likes": 3,
    "comments": 0,
    "published": "2026-12-29T21:00:09Z",
@@ -3051,7 +3063,7 @@
   {
    "id": "k9Jyr6xUsoQ",
    "title": "He Survived 214 G. Nobody Has Survived More.",
-   "views": 825,
+   "views": 985,
    "likes": 3,
    "comments": 0,
    "published": "2026-12-29T16:00:15Z",
@@ -3060,7 +3072,7 @@
   {
    "id": "QS0u5OLoRBs",
    "title": "You Hit Your Elbow. Why Does Your Pinky Buzz?",
-   "views": 1083,
+   "views": 1084,
    "likes": 2,
    "comments": 0,
    "published": "2026-12-29T00:00:32Z",
@@ -3078,7 +3090,7 @@
   {
    "id": "Y-_aQKc6WZk",
    "title": "Your Pimple Pops Inward Too",
-   "views": 1937,
+   "views": 1940,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-28T16:00:24Z",
@@ -3087,7 +3099,7 @@
   {
    "id": "AjXlN0t9OOA",
    "title": "Prune Fingers Aren't Soaked With Water",
-   "views": 1129,
+   "views": 1133,
    "likes": 2,
    "comments": 1,
    "published": "2026-12-28T00:00:17Z",
@@ -3101,15 +3113,6 @@
    "comments": 0,
    "published": "2026-12-27T21:00:33Z",
    "avp": 79.1
-  },
-  {
-   "id": "s1tm8GkB6u8",
-   "title": "A Mosquito Doesn't Have One Needle. It Has Six.",
-   "views": 1240,
-   "likes": 4,
-   "comments": 0,
-   "published": "2026-12-27T16:00:22Z",
-   "avp": 87.0
   }
  ]
 }
