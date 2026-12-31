@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T19:52:42Z",
+ "generated_at": "2026-12-31T23:38:05Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
-  "subs": 116,
+  "subs": 117,
   "views": 162932,
-  "videos": 172
+  "videos": 173
  },
  "queue": [
   {
@@ -2149,7 +2149,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1940,
-   "avp": 84.1
+   "avp": 85.0
   },
   {
    "id": "dont-blink",
@@ -2257,14 +2257,14 @@
    "notes": "",
    "privacy": "public",
    "views": 1269,
-   "avp": 95.9
+   "avp": 95.8
   },
   {
    "id": "toe-twice",
    "title": "Why Does a Stubbed Toe Hurt a Second Later?",
    "type": "MYTH",
    "topic": "toe-twice",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-31T21:00:00.000Z",
    "video_id": "V4TWXOJVSCg",
    "description": "Pain from a stubbed toe arrives twice. Thin insulated nerve fibers (A-delta) carry the first, sharp pain at roughly 5 to 30 meters a second. Bare C fibers carry the second, dull and throbbing pain at only about 0.5 to 2 meters a second, so it can reach your brain about a second later. Rubbing the spot may help: in the gate control theory, touch signals turn down pain signals in the spinal cord.\n\nSources:\nPurves et al., Neuroscience, \"Nociceptors\" (NCBI Bookshelf)\nPrice DD, Dubner R 1977, first and second pain\nMelzack R, Wall PD 1965, Science 150:971\n\n#shorts #body #science\n\nNew test every week on Stu Tests.",
@@ -2282,8 +2282,8 @@
    ],
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 784,
    "avp": null
   },
   {
@@ -2292,7 +2292,7 @@
    "type": "MYTH",
    "topic": "swear-ice",
    "status": "scheduled",
-   "publish_at": "2027-01-01T00:00:00.000Z",
+   "publish_at": "2027-01-05T21:00:00.000Z",
    "video_id": "-RioPcl8W5M",
    "description": "In a 2009 study, 67 students held a hand in 5 C water while repeating either a swear word or a neutral word. Swearing raised the average time for men from about 147 to 191 seconds and for women from about 83 to 120 seconds, and their heart rates went up. The authors suggest an emotional stress response, but the cause is not proven. It is not a replacement for real pain treatment.\n\nSource:\nStephens R, Atkins J, Kingston A. Swearing as a response to pain. NeuroReport 2009;20:1056-1060\n\n#shorts #science #pain\n\nNew test every week on Stu Tests.",
    "tags": [
@@ -2363,8 +2363,8 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1084,
-   "avp": 78.3
+   "views": 1082,
+   "avp": 78.6
   },
   {
    "id": "brain-freeze",
@@ -2390,7 +2390,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1175,
-   "avp": null
+   "avp": 123.2
   },
   {
    "id": "paper-cut",
@@ -2416,7 +2416,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1323,
-   "avp": null
+   "avp": 110.8
   },
   {
    "id": "foot-asleep",
@@ -2441,7 +2441,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 1062,
+   "views": 1073,
    "avp": null
   },
   {
@@ -2467,7 +2467,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 958,
+   "views": 962,
    "avp": null
   },
   {
@@ -2575,8 +2575,8 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1070,
-   "avp": 124.0
+   "views": 1071,
+   "avp": 124.2
   },
   {
    "id": "sneeze-hold",
@@ -2662,7 +2662,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1133,
+   "views": 1132,
    "avp": 124.8
   },
   {
@@ -2686,8 +2686,8 @@
    "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 985,
-   "avp": null
+   "views": 987,
+   "avp": 65.0
   },
   {
    "id": "limits-t1-steak",
@@ -2711,7 +2711,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 1036,
+   "views": 1037,
    "avp": null
   },
   {
@@ -2735,7 +2735,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 359,
+   "views": 753,
    "avp": null
   },
   {
@@ -3003,14 +3003,50 @@
    ],
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": ""
+  },
+  {
+   "id": "marathon",
+   "title": "He Finished First in the Olympic Marathon. By Car.",
+   "type": "STORY",
+   "topic": "marathon-1904",
+   "status": "scheduled",
+   "publish_at": "2027-01-01T00:00:00.000Z",
+   "video_id": "pT106_imKQU",
+   "description": "At the 1904 Olympic marathon in St. Louis, Fred Lorz crossed the line first after riding part of the course in a car. He was disqualified.\n\nLen Taunyane was chased about a mile off course by dogs and still finished ninth. Andarin Carvajal ate rotten apples from an orchard, lay down for a nap and finished fourth. Thomas Hicks was given strychnine, a poison also used to kill rats, mixed with egg white and brandy by his own trainers. He was hallucinating near the end, had to be held up on the way to the finish, and is still listed as the official winner in 3:28:53.\n\nWho would you have given the gold to?\n\nSources:\nWikipedia, Athletics at the 1904 Summer Olympics, Men's marathon\nOlympics.com, The strange case of the St Louis 1904 marathon\n\n#shorts #olympics #history\n\nNew test every week on Stu Tests.",
+   "tags": [
+    "1904 olympics",
+    "olympic marathon",
+    "1904 marathon",
+    "fred lorz",
+    "thomas hicks",
+    "weird olympics",
+    "olympic history",
+    "marathon",
+    "stu tests",
+    "history shorts"
+   ],
+   "approved_note": "01-01: foydalanuvchi Studio'da ko'rib 05:00 ga buyurdi; retention PASS, texnik QA 0 FAIL, varaq ko'rildi",
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   }
  ],
  "recent": [
   {
+   "id": "V4TWXOJVSCg",
+   "title": "Why Does a Stubbed Toe Hurt a Second Later?",
+   "views": 784,
+   "likes": 10,
+   "comments": 0,
+   "published": "2026-12-31T21:00:06Z",
+   "avp": null
+  },
+  {
    "id": "kJT7d_Y683E",
    "title": "His Suit Failed in a Vacuum. He Didn't Explode.",
-   "views": 359,
-   "likes": 1,
+   "views": 753,
+   "likes": 2,
    "comments": 0,
    "published": "2026-12-31T16:00:28Z",
    "avp": null
@@ -3018,7 +3054,7 @@
   {
    "id": "oIUMOZmreUY",
    "title": "Why Does Your Body Jump as You Fall Asleep?",
-   "views": 958,
+   "views": 962,
    "likes": 6,
    "comments": 0,
    "published": "2026-12-31T00:00:00Z",
@@ -3027,7 +3063,7 @@
   {
    "id": "QRCcy6NDh0E",
    "title": "Your Foot Falls Asleep. Why Does Waking Up Hurt?",
-   "views": 1062,
+   "views": 1073,
    "likes": 9,
    "comments": 0,
    "published": "2026-12-30T21:00:24Z",
@@ -3036,7 +3072,7 @@
   {
    "id": "m8qptzTSCUw",
    "title": "This Room Cooked a Steak. The Man Inside Was Fine.",
-   "views": 1036,
+   "views": 1037,
    "likes": 6,
    "comments": 0,
    "published": "2026-12-30T16:00:10Z",
@@ -3049,7 +3085,7 @@
    "likes": 3,
    "comments": 0,
    "published": "2026-12-30T00:00:13Z",
-   "avp": null
+   "avp": 110.8
   },
   {
    "id": "hx5-dxjc88g",
@@ -3058,25 +3094,25 @@
    "likes": 3,
    "comments": 0,
    "published": "2026-12-29T21:00:09Z",
-   "avp": null
+   "avp": 123.2
   },
   {
    "id": "k9Jyr6xUsoQ",
    "title": "He Survived 214 G. Nobody Has Survived More.",
-   "views": 985,
+   "views": 987,
    "likes": 3,
    "comments": 0,
    "published": "2026-12-29T16:00:15Z",
-   "avp": null
+   "avp": 65.0
   },
   {
    "id": "QS0u5OLoRBs",
    "title": "You Hit Your Elbow. Why Does Your Pinky Buzz?",
-   "views": 1084,
+   "views": 1082,
    "likes": 2,
    "comments": 0,
    "published": "2026-12-29T00:00:32Z",
-   "avp": 78.3
+   "avp": 78.6
   },
   {
    "id": "fHPTK8IZoCY",
@@ -3085,7 +3121,7 @@
    "likes": 7,
    "comments": 0,
    "published": "2026-12-28T21:00:21Z",
-   "avp": 95.9
+   "avp": 95.8
   },
   {
    "id": "Y-_aQKc6WZk",
@@ -3094,25 +3130,16 @@
    "likes": 4,
    "comments": 0,
    "published": "2026-12-28T16:00:24Z",
-   "avp": 84.1
+   "avp": 85.0
   },
   {
    "id": "AjXlN0t9OOA",
    "title": "Prune Fingers Aren't Soaked With Water",
-   "views": 1133,
+   "views": 1132,
    "likes": 2,
    "comments": 1,
    "published": "2026-12-28T00:00:17Z",
    "avp": 124.8
-  },
-  {
-   "id": "d8veBOjY1Cs",
-   "title": "This Animal Survived 10 Days in Open Space",
-   "views": 1080,
-   "likes": 7,
-   "comments": 0,
-   "published": "2026-12-27T21:00:33Z",
-   "avp": 79.1
   }
  ]
 }
