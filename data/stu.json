@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T23:38:05Z",
+ "generated_at": "2027-01-01T06:57:54Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 117,
-  "views": 162932,
-  "videos": 173
+  "views": 163715,
+  "videos": 174
  },
  "queue": [
   {
@@ -1015,7 +1015,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 105,
-   "avp": 0.0
+   "avp": null
   },
   {
    "id": "trieste-1960",
@@ -1267,7 +1267,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 771,
-   "avp": 55.0
+   "avp": 28.4
   },
   {
    "id": "glass-flows",
@@ -1317,7 +1317,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 613,
-   "avp": 44.2
+   "avp": 40.1
   },
   {
    "id": "chili-thermometer",
@@ -2065,7 +2065,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1080,
-   "avp": 79.1
+   "avp": 79.2
   },
   {
    "id": "wombat-inside",
@@ -2119,8 +2119,8 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1241,
-   "avp": 87.0
+   "views": 1242,
+   "avp": 86.2
   },
   {
    "id": "pimple-in",
@@ -2230,7 +2230,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1022,
-   "avp": 83.0
+   "avp": 82.9
   },
   {
    "id": "nail-boot",
@@ -2283,7 +2283,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 784,
+   "views": 1115,
    "avp": null
   },
   {
@@ -2441,7 +2441,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 1073,
+   "views": 1086,
    "avp": null
   },
   {
@@ -2467,7 +2467,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 962,
+   "views": 964,
    "avp": null
   },
   {
@@ -2633,7 +2633,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1005,
-   "avp": 135.4
+   "avp": 135.7
   },
   {
    "id": "prune-nerve",
@@ -2662,8 +2662,8 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1132,
-   "avp": 124.8
+   "views": 1133,
+   "avp": 124.4
   },
   {
    "id": "limits-t2-214g",
@@ -2686,7 +2686,7 @@
    "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 987,
+   "views": 992,
    "avp": 65.0
   },
   {
@@ -2711,7 +2711,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 1037,
+   "views": 1041,
    "avp": null
   },
   {
@@ -2735,7 +2735,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 753,
+   "views": 812,
    "avp": null
   },
   {
@@ -2791,7 +2791,7 @@
    "approved_note": "gate PASS 0 FAIL (12-25), 3 s varaq ko'rilgan; foydalanuvchi 'ok' 12-25: yuklash va 12-26 22:00 (+05) ga rejalash",
    "notes": "",
    "privacy": "unlisted",
-   "views": 19,
+   "views": 20,
    "avp": 26.1
   },
   {
@@ -2874,9 +2874,9 @@
    "title": "If You Cry in Space, the Tear Never Falls.",
    "type": "MYTH",
    "topic": "space-tear",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2027-01-03T21:00:00.000Z",
+   "video_id": "rkHG2CxlD6Y",
    "description": "Chris Hadfield, on his first spacewalk in April 2001, got something irritating in his left eye. Without gravity the tears did not fall. They formed a growing ball that spread to his other eye, and he was temporarily unable to see. After a while the tears diluted the irritant and he finished the job. The usual suspect is the anti-fog solution in the visor.\n\nSources:\nNPR, Chris Hadfield's lessons from life in orbit, 2013\nScienceABC, What happens to your tears if you cry in space\n\n#shorts #space #astronaut\n\nNew test every week on Stu Tests.",
    "tags": [
     "crying in space",
@@ -2890,7 +2890,10 @@
     "science shorts"
    ],
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "giraffe-drink",
@@ -3009,8 +3012,8 @@
    "title": "He Finished First in the Olympic Marathon. By Car.",
    "type": "STORY",
    "topic": "marathon-1904",
-   "status": "scheduled",
-   "publish_at": "2027-01-01T00:00:00.000Z",
+   "status": "published",
+   "publish_at": "2026-12-31T23:38:41.000Z",
    "video_id": "pT106_imKQU",
    "description": "At the 1904 Olympic marathon in St. Louis, Fred Lorz crossed the line first after riding part of the course in a car. He was disqualified.\n\nLen Taunyane was chased about a mile off course by dogs and still finished ninth. Andarin Carvajal ate rotten apples from an orchard, lay down for a nap and finished fourth. Thomas Hicks was given strychnine, a poison also used to kill rats, mixed with egg white and brandy by his own trainers. He was hallucinating near the end, had to be held up on the way to the finish, and is still listed as the official winner in 3:28:53.\n\nWho would you have given the gold to?\n\nSources:\nWikipedia, Athletics at the 1904 Summer Olympics, Men's marathon\nOlympics.com, The strange case of the St Louis 1904 marathon\n\n#shorts #olympics #history\n\nNew test every week on Stu Tests.",
    "tags": [
@@ -3027,17 +3030,26 @@
    ],
    "approved_note": "01-01: foydalanuvchi Studio'da ko'rib 05:00 ga buyurdi; retention PASS, texnik QA 0 FAIL, varaq ko'rildi",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 1034,
    "avp": null
   }
  ],
  "recent": [
   {
+   "id": "pT106_imKQU",
+   "title": "He Finished First in the Olympic Marathon. By Car.",
+   "views": 1034,
+   "likes": 4,
+   "comments": 0,
+   "published": "2026-12-31T23:39:40Z",
+   "avp": null
+  },
+  {
    "id": "V4TWXOJVSCg",
    "title": "Why Does a Stubbed Toe Hurt a Second Later?",
-   "views": 784,
-   "likes": 10,
+   "views": 1115,
+   "likes": 9,
    "comments": 0,
    "published": "2026-12-31T21:00:06Z",
    "avp": null
@@ -3045,8 +3057,8 @@
   {
    "id": "kJT7d_Y683E",
    "title": "His Suit Failed in a Vacuum. He Didn't Explode.",
-   "views": 753,
-   "likes": 2,
+   "views": 812,
+   "likes": 3,
    "comments": 0,
    "published": "2026-12-31T16:00:28Z",
    "avp": null
@@ -3054,7 +3066,7 @@
   {
    "id": "oIUMOZmreUY",
    "title": "Why Does Your Body Jump as You Fall Asleep?",
-   "views": 962,
+   "views": 964,
    "likes": 6,
    "comments": 0,
    "published": "2026-12-31T00:00:00Z",
@@ -3063,7 +3075,7 @@
   {
    "id": "QRCcy6NDh0E",
    "title": "Your Foot Falls Asleep. Why Does Waking Up Hurt?",
-   "views": 1073,
+   "views": 1086,
    "likes": 9,
    "comments": 0,
    "published": "2026-12-30T21:00:24Z",
@@ -3072,7 +3084,7 @@
   {
    "id": "m8qptzTSCUw",
    "title": "This Room Cooked a Steak. The Man Inside Was Fine.",
-   "views": 1037,
+   "views": 1041,
    "likes": 6,
    "comments": 0,
    "published": "2026-12-30T16:00:10Z",
@@ -3099,7 +3111,7 @@
   {
    "id": "k9Jyr6xUsoQ",
    "title": "He Survived 214 G. Nobody Has Survived More.",
-   "views": 987,
+   "views": 992,
    "likes": 3,
    "comments": 0,
    "published": "2026-12-29T16:00:15Z",
@@ -3131,15 +3143,6 @@
    "comments": 0,
    "published": "2026-12-28T16:00:24Z",
    "avp": 85.0
-  },
-  {
-   "id": "AjXlN0t9OOA",
-   "title": "Prune Fingers Aren't Soaked With Water",
-   "views": 1132,
-   "likes": 2,
-   "comments": 1,
-   "published": "2026-12-28T00:00:17Z",
-   "avp": 124.8
   }
  ]
 }
