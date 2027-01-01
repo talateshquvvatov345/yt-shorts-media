@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T06:57:54Z",
+ "generated_at": "2027-01-01T19:54:07Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
   "subs": 117,
-  "views": 163715,
-  "videos": 174
+  "views": 166048,
+  "videos": 175
  },
  "queue": [
   {
@@ -311,7 +311,7 @@
    "claim": "Vitomir Maricic (Croatia): 29 min 3 s (29:03.07), Guinness oxygen-assisted record, 14 June 2025, Opatija, in a 3 m hotel pool, 10 min of 100% oxygen beforehand. Previous: Budimir Sobat 24:37 (2021). Without oxygen pre-breathing the record is Branko Petrovic 11:35 (static apnea, secondary source). Typical untrained: roughly 60-90 s.",
    "size_mb": 1.5,
    "privacy": "public",
-   "views": 1398,
+   "views": 1400,
    "avp": 112.2
   },
   {
@@ -2119,7 +2119,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1242,
+   "views": 1244,
    "avp": 86.2
   },
   {
@@ -2148,7 +2148,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1940,
+   "views": 1941,
    "avp": 85.0
   },
   {
@@ -2283,7 +2283,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 1115,
+   "views": 1123,
    "avp": null
   },
   {
@@ -2415,7 +2415,7 @@
    "approved_note": "12-30: kichik vizual like/comment/subscribe; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 1323,
+   "views": 1326,
    "avp": 110.8
   },
   {
@@ -2441,7 +2441,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 1086,
+   "views": 1091,
    "avp": null
   },
   {
@@ -2467,7 +2467,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 964,
+   "views": 1033,
    "avp": null
   },
   {
@@ -2493,7 +2493,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1184,
+   "views": 1185,
    "avp": 104.3
   },
   {
@@ -2519,7 +2519,7 @@
    "approved_note": "gate PASS 0 FAIL, nutq 0.985, kontakt-varaq ko'rildi; 85-90% engaged maqsadi, tana sinovi 2/3",
    "notes": "",
    "privacy": "public",
-   "views": 1133,
+   "views": 1137,
    "avp": 100.8
   },
   {
@@ -2602,7 +2602,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1153,
+   "views": 1154,
    "avp": 108.4
   },
   {
@@ -2632,7 +2632,7 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1005,
+   "views": 1006,
    "avp": 135.7
   },
   {
@@ -2735,7 +2735,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 812,
+   "views": 825,
    "avp": null
   },
   {
@@ -2743,7 +2743,7 @@
    "title": "Day 11 Without Sleep: He Couldn't Count by Sevens",
    "type": "SURVIVAL",
    "topic": "limits-randy",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2027-01-01T16:00:00.000Z",
    "video_id": "8qRyY5EME1g",
    "description": "Randy Gardner, 17, stayed awake about 11 days (264 hours) for a science fair. On day 11 he lost track while counting down from 100 by sevens. Afterwards he slept just under 15 hours. Full list: 12 People Who Survived the Impossible (on this channel).\n\nSources:\nGulevich G, Dement W, Johnson L (1966) Psychiatric and EEG observations on a case of prolonged (264 hours) wakefulness. Arch Gen Psychiatry 15:29\nNPR Hidden Brain (2017) — Randy Gardner interview\n\n#shorts #science\n\nNew test every week on Stu Tests.",
@@ -2758,8 +2758,8 @@
    ],
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 229,
    "avp": null
   },
   {
@@ -2900,9 +2900,9 @@
    "title": "A Giraffe Bends Down to Drink. Why Doesn't It Pass Out?",
    "type": "MYTH",
    "topic": "giraffe-drink",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2027-01-04T00:00:00.000Z",
+   "video_id": "MJVKzrWOWKY",
    "description": "When a giraffe drinks, its head drops several meters below its heart. In one giraffe, the pressure in the neck artery went above 300 mmHg. Vessels in the head tighten, so the blood flow stays about the same. The neck veins can store more than a liter of blood, and it flows back to the heart when the head goes up, which helps keep the pressure from crashing. Part of this was measured in anesthetized animals.\n\nSources:\nAalkjaer C et al. Hemodynamics and drinking in the giraffe, 2025 (PMC12012874)\nAalkjaer C, Wang T. The remarkable cardiovascular system of giraffes. Annual Review of Physiology 2021;83:1-15\n\n#shorts #giraffe #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "giraffe",
@@ -2915,7 +2915,10 @@
     "science shorts"
    ],
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "baby-bones",
@@ -3037,6 +3040,15 @@
  ],
  "recent": [
   {
+   "id": "8qRyY5EME1g",
+   "title": "Day 11 Without Sleep: He Couldn't Count by Sevens",
+   "views": 229,
+   "likes": 1,
+   "comments": 0,
+   "published": "2027-01-01T16:00:18Z",
+   "avp": null
+  },
+  {
    "id": "pT106_imKQU",
    "title": "He Finished First in the Olympic Marathon. By Car.",
    "views": 1034,
@@ -3048,7 +3060,7 @@
   {
    "id": "V4TWXOJVSCg",
    "title": "Why Does a Stubbed Toe Hurt a Second Later?",
-   "views": 1115,
+   "views": 1123,
    "likes": 9,
    "comments": 0,
    "published": "2026-12-31T21:00:06Z",
@@ -3057,7 +3069,7 @@
   {
    "id": "kJT7d_Y683E",
    "title": "His Suit Failed in a Vacuum. He Didn't Explode.",
-   "views": 812,
+   "views": 825,
    "likes": 3,
    "comments": 0,
    "published": "2026-12-31T16:00:28Z",
@@ -3066,7 +3078,7 @@
   {
    "id": "oIUMOZmreUY",
    "title": "Why Does Your Body Jump as You Fall Asleep?",
-   "views": 964,
+   "views": 1033,
    "likes": 6,
    "comments": 0,
    "published": "2026-12-31T00:00:00Z",
@@ -3075,7 +3087,7 @@
   {
    "id": "QRCcy6NDh0E",
    "title": "Your Foot Falls Asleep. Why Does Waking Up Hurt?",
-   "views": 1086,
+   "views": 1091,
    "likes": 9,
    "comments": 0,
    "published": "2026-12-30T21:00:24Z",
@@ -3093,7 +3105,7 @@
   {
    "id": "zI09qn5kusc",
    "title": "Thin Paper Won't Cut You. Neither Will Thick.",
-   "views": 1323,
+   "views": 1326,
    "likes": 3,
    "comments": 0,
    "published": "2026-12-30T00:00:13Z",
@@ -3134,15 +3146,6 @@
    "comments": 0,
    "published": "2026-12-28T21:00:21Z",
    "avp": 95.8
-  },
-  {
-   "id": "Y-_aQKc6WZk",
-   "title": "Your Pimple Pops Inward Too",
-   "views": 1940,
-   "likes": 4,
-   "comments": 0,
-   "published": "2026-12-28T16:00:24Z",
-   "avp": 85.0
   }
  ]
 }
