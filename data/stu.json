@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T19:54:07Z",
+ "generated_at": "2027-01-02T06:21:50Z",
  "slot_hour_utc": 16,
  "buffer": 9,
  "paused": false,
  "channel": {
   "title": "Stu Tests",
-  "subs": 117,
-  "views": 166048,
-  "videos": 175
+  "subs": 118,
+  "views": 166373,
+  "videos": 177
  },
  "queue": [
   {
@@ -58,7 +58,7 @@
    "claim": "Randy Gardner, 17: awake 264 hours (11 days 25 minutes), Dec 1963 - 8 Jan 1964, broke Tom Rounds' 260 h. William Dement (Stanford) monitored; on day ten Gardner beat him at pinball. Recovery sleep about 14 hours, normal sleep returned after several nights.",
    "size_mb": 1.4,
    "privacy": "public",
-   "views": 1012,
+   "views": 1013,
    "avp": 90.6
   },
   {
@@ -1267,7 +1267,7 @@
    "size_mb": 1.4,
    "privacy": "public",
    "views": 771,
-   "avp": 28.4
+   "avp": 0.0
   },
   {
    "id": "glass-flows",
@@ -1317,7 +1317,7 @@
    "size_mb": 1.5,
    "privacy": "public",
    "views": 613,
-   "avp": 40.1
+   "avp": 39.9
   },
   {
    "id": "chili-thermometer",
@@ -2119,8 +2119,8 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1244,
-   "avp": 86.2
+   "views": 1251,
+   "avp": 86.0
   },
   {
    "id": "pimple-in",
@@ -2149,7 +2149,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1941,
-   "avp": 85.0
+   "avp": 84.8
   },
   {
    "id": "dont-blink",
@@ -2230,7 +2230,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1022,
-   "avp": 82.9
+   "avp": 82.8
   },
   {
    "id": "nail-boot",
@@ -2257,7 +2257,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1269,
-   "avp": 95.8
+   "avp": 95.9
   },
   {
    "id": "toe-twice",
@@ -2283,7 +2283,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 1123,
+   "views": 1125,
    "avp": null
   },
   {
@@ -2318,7 +2318,7 @@
    "title": "Cool + Warm = Burning. Nothing Here Is Hot.",
    "type": "MYTH",
    "topic": "grill-burn",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2027-01-01T21:00:00.000Z",
    "video_id": "yxmeiit5tHs",
    "description": "The thermal grill illusion: cool bars (about 20 C / 68 F) and warm bars (about 40 C / 104 F) feel harmless on their own, but touched together they can feel burning. Craig and Bushnell proposed that warmth reduces the activity of cool-sensing nerve cells, which unmasks a pain signal. Other studies place the effect in the brain, so the cause is still debated.\n\nSource:\nCraig AD, Bushnell MC. The thermal grill illusion: unmasking the burn of cold pain. Science 1994;265:252-255\n\n#shorts #illusion #science\n\nNew test every week on Stu Tests.",
@@ -2336,8 +2336,8 @@
    ],
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 351,
    "avp": null
   },
   {
@@ -2364,7 +2364,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1082,
-   "avp": 78.6
+   "avp": 78.7
   },
   {
    "id": "brain-freeze",
@@ -2389,8 +2389,8 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1175,
-   "avp": 123.2
+   "views": 1174,
+   "avp": 122.7
   },
   {
    "id": "paper-cut",
@@ -2415,7 +2415,7 @@
    "approved_note": "12-30: kichik vizual like/comment/subscribe; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 1326,
+   "views": 1327,
    "avp": 110.8
   },
   {
@@ -2441,8 +2441,8 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 1091,
-   "avp": null
+   "views": 1096,
+   "avp": 92.4
   },
   {
    "id": "sleep-jump",
@@ -2468,7 +2468,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1033,
-   "avp": null
+   "avp": 86.7
   },
   {
    "id": "foot-six",
@@ -2493,7 +2493,7 @@
    "approved_note": "<=20 s va javobda tugaydi (cut_shorts 12-25); gate PASS, kadrlar va miks ASR ko'rildi; foydalanuvchi buyrug'i 12-25",
    "notes": "",
    "privacy": "public",
-   "views": 1185,
+   "views": 1189,
    "avp": 104.3
   },
   {
@@ -2575,8 +2575,8 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1071,
-   "avp": 124.2
+   "views": 1074,
+   "avp": 124.1
   },
   {
    "id": "sneeze-hold",
@@ -2662,8 +2662,8 @@
    "approved_note": "gate PASS 0 FAIL (12-22/23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 1133,
-   "avp": 124.4
+   "views": 1134,
+   "avp": 124.7
   },
   {
    "id": "limits-t2-214g",
@@ -2686,8 +2686,8 @@
    "approved_note": "gate PASS 0 FAIL (12-23), fayl o'zgarmagan; foydalanuvchi ruxsati 12-25: server orqali qayta yuklash",
    "notes": "",
    "privacy": "public",
-   "views": 992,
-   "avp": 65.0
+   "views": 995,
+   "avp": 65.2
   },
   {
    "id": "limits-t1-steak",
@@ -2712,7 +2712,7 @@
    "notes": "",
    "privacy": "public",
    "views": 1041,
-   "avp": null
+   "avp": 84.9
   },
   {
    "id": "limits-t3-vacuum",
@@ -2735,7 +2735,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 825,
+   "views": 826,
    "avp": null
   },
   {
@@ -2759,7 +2759,7 @@
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 229,
+   "views": 318,
    "avp": null
   },
   {
@@ -2799,7 +2799,7 @@
    "title": "Penguins Stand on Ice for 2 Months. Why Don't Their Feet Freeze?",
    "type": "MYTH",
    "topic": "penguin-feet",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2027-01-02T00:00:00.000Z",
    "video_id": "wkVWv3x4z-0",
    "description": "A male emperor penguin holds an egg on his feet for about 64 days in the Antarctic winter. His feet are kept only slightly above freezing. In the legs, warm arteries run right beside cold veins, so the blood heading down gives much of its heat to the blood heading back up. This is called countercurrent heat exchange. Penguins also rock back on their heels and huddle to stay warm.\n\nSources:\nScienceABC, Why do penguins huddle together\nTryScience, How do penguins stay warm\nWildlifeDB, Emperor penguin\n\n#shorts #penguin #science\n\nNew test every week on Stu Tests.",
@@ -2815,8 +2815,8 @@
    ],
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
    "notes": "",
-   "privacy": "private",
-   "views": 0,
+   "privacy": "public",
+   "views": 865,
    "avp": null
   },
   {
@@ -2925,9 +2925,9 @@
    "title": "You Were Born With About 300 Bones. Now You Have 206.",
    "type": "MYTH",
    "topic": "baby-bones",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2027-01-04T16:00:00.000Z",
+   "video_id": "GMnKTM1eZKw",
    "description": "Newborns have roughly 270 to 300 bones and pieces of bone, depending on how you count. As we grow, many of them fuse, and most adults end up with 206. The two halves of the frontal bone join in early childhood, five sacral vertebrae become one sacrum, and the inner end of the collarbone is usually the last to finish, around ages 22 to 25.\n\nSource:\nAnatomy & Physiology, Anatomy of the Skeletal System (WTCS Pressbooks)\n\n#shorts #bones #body\n\nNew test every week on Stu Tests.",
    "tags": [
     "bones",
@@ -2941,16 +2941,19 @@
     "science shorts"
    ],
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "moth-memory",
    "title": "A Caterpillar Turns Into Soup. Does the Moth Remember?",
    "type": "MYTH",
    "topic": "moth-memory",
-   "status": "ready",
-   "publish_at": null,
-   "video_id": null,
+   "status": "scheduled",
+   "publish_at": "2027-01-04T21:00:00.000Z",
+   "video_id": "wodOntT6oPY",
    "description": "In a 2008 study, tobacco hornworm caterpillars learned to avoid a smell that came with a mild shock. About a month later, after rebuilding most of their bodies in the pupa, many of the adult moths still avoided it. \"Soup\" is the popular description: a lot of the tissue breaks down, but some of the nervous system survives, which is probably where the memory was kept. Caterpillars trained too young did not keep it.\n\nSource:\nBlackiston DJ, Silva Casey E, Weiss MR. Retention of memory through metamorphosis. PLoS ONE 2008;3(3):e1736\n\n#shorts #moth #science\n\nNew test every week on Stu Tests.",
    "tags": [
     "caterpillar",
@@ -2963,7 +2966,10 @@
     "science shorts"
    ],
    "approved_note": "12-30: savoldan keyingi izoh olindi / kichik vizual eslatma; gate PASS, varaq ko'rildi",
-   "notes": ""
+   "notes": "",
+   "privacy": "private",
+   "views": 0,
+   "avp": null
   },
   {
    "id": "one-nostril",
@@ -3034,16 +3040,34 @@
    "approved_note": "01-01: foydalanuvchi Studio'da ko'rib 05:00 ga buyurdi; retention PASS, texnik QA 0 FAIL, varaq ko'rildi",
    "notes": "",
    "privacy": "public",
-   "views": 1034,
+   "views": 1036,
    "avp": null
   }
  ],
  "recent": [
   {
+   "id": "wkVWv3x4z-0",
+   "title": "Penguins Stand on Ice for 2 Months. Why Don't Their Feet Freeze?",
+   "views": 865,
+   "likes": 3,
+   "comments": 0,
+   "published": "2027-01-02T00:00:13Z",
+   "avp": null
+  },
+  {
+   "id": "yxmeiit5tHs",
+   "title": "Cool + Warm = Burning. Nothing Here Is Hot.",
+   "views": 351,
+   "likes": 2,
+   "comments": 0,
+   "published": "2027-01-01T21:00:34Z",
+   "avp": null
+  },
+  {
    "id": "8qRyY5EME1g",
    "title": "Day 11 Without Sleep: He Couldn't Count by Sevens",
-   "views": 229,
-   "likes": 1,
+   "views": 318,
+   "likes": 2,
    "comments": 0,
    "published": "2027-01-01T16:00:18Z",
    "avp": null
@@ -3051,7 +3075,7 @@
   {
    "id": "pT106_imKQU",
    "title": "He Finished First in the Olympic Marathon. By Car.",
-   "views": 1034,
+   "views": 1036,
    "likes": 4,
    "comments": 0,
    "published": "2026-12-31T23:39:40Z",
@@ -3060,7 +3084,7 @@
   {
    "id": "V4TWXOJVSCg",
    "title": "Why Does a Stubbed Toe Hurt a Second Later?",
-   "views": 1123,
+   "views": 1125,
    "likes": 9,
    "comments": 0,
    "published": "2026-12-31T21:00:06Z",
@@ -3069,7 +3093,7 @@
   {
    "id": "kJT7d_Y683E",
    "title": "His Suit Failed in a Vacuum. He Didn't Explode.",
-   "views": 825,
+   "views": 826,
    "likes": 3,
    "comments": 0,
    "published": "2026-12-31T16:00:28Z",
@@ -3082,16 +3106,16 @@
    "likes": 6,
    "comments": 0,
    "published": "2026-12-31T00:00:00Z",
-   "avp": null
+   "avp": 86.7
   },
   {
    "id": "QRCcy6NDh0E",
    "title": "Your Foot Falls Asleep. Why Does Waking Up Hurt?",
-   "views": 1091,
+   "views": 1096,
    "likes": 9,
    "comments": 0,
    "published": "2026-12-30T21:00:24Z",
-   "avp": null
+   "avp": 92.4
   },
   {
    "id": "m8qptzTSCUw",
@@ -3100,12 +3124,12 @@
    "likes": 6,
    "comments": 0,
    "published": "2026-12-30T16:00:10Z",
-   "avp": null
+   "avp": 84.9
   },
   {
    "id": "zI09qn5kusc",
    "title": "Thin Paper Won't Cut You. Neither Will Thick.",
-   "views": 1326,
+   "views": 1327,
    "likes": 3,
    "comments": 0,
    "published": "2026-12-30T00:00:13Z",
@@ -3114,38 +3138,20 @@
   {
    "id": "hx5-dxjc88g",
    "title": "Ice in Your Mouth. So Why Does Your Head Hurt?",
-   "views": 1175,
+   "views": 1174,
    "likes": 3,
    "comments": 0,
    "published": "2026-12-29T21:00:09Z",
-   "avp": 123.2
+   "avp": 122.7
   },
   {
    "id": "k9Jyr6xUsoQ",
    "title": "He Survived 214 G. Nobody Has Survived More.",
-   "views": 992,
+   "views": 995,
    "likes": 3,
    "comments": 0,
    "published": "2026-12-29T16:00:15Z",
-   "avp": 65.0
-  },
-  {
-   "id": "QS0u5OLoRBs",
-   "title": "You Hit Your Elbow. Why Does Your Pinky Buzz?",
-   "views": 1082,
-   "likes": 2,
-   "comments": 0,
-   "published": "2026-12-29T00:00:32Z",
-   "avp": 78.6
-  },
-  {
-   "id": "fHPTK8IZoCY",
-   "title": "A Nail Went Through His Boot. What Was Inside?",
-   "views": 1269,
-   "likes": 7,
-   "comments": 0,
-   "published": "2026-12-28T21:00:21Z",
-   "avp": 95.8
+   "avp": 65.2
   }
  ]
 }
